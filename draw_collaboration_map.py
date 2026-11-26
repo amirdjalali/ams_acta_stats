@@ -175,4 +175,6 @@ if __name__ == "__main__":
     print("with creators.ror:", collection.count_documents({**types_dates, "creators.ror": {"$nin": [None, ""], "$exists": True}}))
     print("with creator.ror:", collection.count_documents({**types_dates, "creator.ror": {"$nin": [None, ""], "$exists": True}}))
     fig, df_map = plot_collaboration_map(df)
+    with open("collab_map.html", "w", encoding="utf-8") as f:
+        f.write(fig.to_html(full_html=True, include_plotlyjs="cdn"))
     fig.show()
