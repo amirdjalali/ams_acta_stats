@@ -1,857 +1,1677 @@
-subjectid;name
-BIO-02;BIO/02 Botanica sistematica
-BIO-03;BIO/03 Botanica ambientale e applicata
-BIO-04;BIO/04 Fisiologia vegetale
-BIO-05;BIO/05 Zoologia
-BIO-06;BIO/06 Anatomia comparata e citologia
-BIO-07;BIO/07 Ecologia
-BIO-08;BIO/08 Antropologia
-BIO-09;BIO/09 Fisiologia
-BIO-10;BIO/10 Biochimica
-BIO-11;BIO/11 Biologia molecolare
-BIO-12;BIO/12 Biochimica clinica e biologia molecolare e clinica
-BIO-13;BIO/13 Biologia applicata
-BIO-14;BIO/14 Farmacologia
-BIO-15;BIO/15 Biologia farmaceutica
-BIO-16;BIO/16 Anatomia umana
-BIO-17;BIO/17 Istologia
-BIO-18;BIO/18 Genetica
-BIO-19;BIO/19 Microbiologia
-CHIM;Area 03 - Scienze chimiche
-CHIM-01;CHIM/01 Chimica analitica
-CHIM-02;CHIM/02 Chimica fisica
-CHIM-03;CHIM/03 Chimica generale e inorganica
-CHIM-04;CHIM/04 Chimica industriale
-CHIM-05;CHIM/05 Scienza e tecnologia dei materiali polimerici
-CHIM-06;CHIM/06 Chimica organica
-CHIM-07;CHIM/07 Fondamenti chimici delle tecnologie
-CHIM-08;CHIM/08 Chimica farmaceutica
-CHIM-09;CHIM/09 Farmaceutico tecnologico applicativo
-CHIM-10;CHIM/10 Chimica degli alimenti
-CHIM-11;CHIM/11 Chimica e biotecnologia delle fermentazioni
-CHIM-12;CHIM/12 Chimica dell'ambiente e dei beni culturali
-FIS;Area 02 - Scienze fisiche
-FIS-01;FIS/01 Fisica sperimentale
-FIS-02;FIS/02 Fisica teorica, modelli e metodi matematici
-FIS-03;FIS/03 Fisica della materia
-FIS-04;FIS/04 Fisica nucleare e subnucleare
-FIS-05;FIS/05 Astronomia e astrofisica
-FIS-06;FIS/06 Fisica per il sistema terra e il mezzo circumterrestre
-FIS-07;FIS/07 Fisica applicata (a beni culturali, ambientali, biologia e medicina)
-FIS-08;FIS/08 Didattica e storia della fisica
-GEO;Area 04 - Scienze della terra
-GEO-01;GEO/01 Paleontologia e paleoecologia
-GEO-02;GEO/02 Geologia stratigrafica e sedimentologica
-GEO-03;GEO/03 Geologia strutturale
-GEO-04;GEO/04 Geografia fisica e geomorfologia
-GEO-05;GEO/05 Geologia applicata
-GEO-06;GEO/06 Mineralogia
-GEO-07;GEO/07 Petrologia e petrografia
-GEO-08;GEO/08 Geochimica e vulcanologia
-GEO-09;GEO/09 Georisorse minerarie e applicazioni mineralogico- petrografiche per l'ambiente ed i beni culturali
-GEO-10;GEO/10 Geofisica della terra solida
-GEO-11;GEO/11 Geofisica applicata
-GEO-12;GEO/12 Oceanografia e fisica dell'atmosfera
-ICAR;Area 08 - Ingegneria civile e Architettura
-ICAR-01;ICAR/01 Idraulica
-ICAR-02;ICAR/02 Costruzioni idrauliche e marittime e idrologia
-ICAR-03;ICAR/03 Ingegneria sanitaria-ambientale
-ICAR-04;ICAR/04 Strade, ferrovie ed aeroporti
-ICAR-05;ICAR/05 Trasporti
-ICAR-06;ICAR/06 Topografia e cartografia
-ICAR-07;ICAR/07 Geotecnica
-ICAR-08;ICAR/08 Scienza delle costruzioni
-ICAR-09;ICAR/09 Tecnica delle costruzioni
-ICAR-10;ICAR/10 Architettura tecnica
-ICAR-11;ICAR/11 Produzione edilizia
-ICAR-12;ICAR/12 Tecnologia dell'architettura
-ICAR-13;ICAR/13 Disegno industriale
-ICAR-14;ICAR/14 Composizione architettonica e urbana
-ICAR-15;ICAR/15 Architettura del paesaggio
-ICAR-16;ICAR/16 Architettura degli interni e allestimento
-ICAR-17;ICAR/17 Disegno
-ICAR-18;ICAR/18 Storia dell'architettura
-ICAR-19;ICAR/19 Restauro
-ICAR-20;ICAR/20 Tecnica e pianificazione urbanistica
-ICAR-21;ICAR/21 Urbanistica
-ICAR-22;ICAR/22 Estimo
-INF-01;INF/01 Informatica
-ING-IND;Area 09 - Ingegneria industriale e dell'informazione
-ING-IND-01;ING-IND/01 Architettura navale
-ING-IND-02;ING-IND/02 Costruzioni e impianti navali e marini
-ING-IND-03;ING-IND/03 Meccanica del volo
-ING-IND-04;ING-IND/04 Costruzioni e strutture aerospaziali
-ING-IND-05;ING-IND/05 Impianti e sistemi aerospaziali
-ING-IND-06;ING-IND/06 Fluidodinamica
-ING-IND-07;ING-IND/07 Propulsione aerospaziale
-ING-IND-08;ING-IND/08 Macchine a fluido
-ING-IND-09;ING-IND/09 Sistemi per l'energia e l'ambiente
-ING-IND-10;ING-IND/10 Fisica tecnica industriale
-ING-IND-11;ING-IND/11 Fisica tecnica ambientale
-ING-IND-12;ING-IND/12 Misure meccaniche e termiche
-ING-IND-13;ING-IND/13 Meccanica applicata alle macchine
-ING-IND-14;ING-IND/14 Progettazione meccanica e costruzione di macchine
-ING-IND-15;ING-IND/15 Disegno e metodi dell'ingegneria industriale
-ING-IND-16;ING-IND/16 Tecnologie e sistemi di lavorazione
-ING-IND-17;ING-IND/17 Impianti industriali meccanici
-ING-IND-18;ING-IND/18 Fisica dei reattori nucleari
-ING-IND-19;ING-IND/19 Impianti nucleari
-ING-IND-20;ING-IND/20 Misure e strumentazione nucleari
-ING-IND-21;ING-IND/21 Metallurgia
-ING-IND-22;ING-IND/22 Scienza e tecnologia dei materiali
-ING-IND-23;ING-IND/23 Chimica fisica applicata
-ING-IND-24;ING-IND/24 Principi di ingegneria chimica
-ING-IND-25;ING-IND/25 Impianti chimici
-ING-IND-26;ING-IND/26 Teoria dello sviluppo dei processi chimici
-ING-IND-27;ING-IND/27 Chimica industriale e tecnologica
-ING-IND-28;ING-IND/28 Ingegneria e sicurezza degli scavi
-ING-IND-29;ING-IND/29 Ingegneria delle materie prime
-ING-IND-30;ING-IND/30 Idrocarburi e fluidi del sottosuolo
-ING-IND-31;ING-IND/31 Elettrotecnica
-ING-IND-32;ING-IND/32 Convertitori, macchine e azionamenti elettrici
-ING-IND-33;ING-IND/33 Sistemi elettrici per l'energia
-ING-IND-34;ING-IND/34 Bioingegneria industriale
-ING-IND-35;ING-IND/35 Ingegneria economico-gestionale
-ING-INF-01;ING-INF/01 Elettronica
-ING-INF-02;ING-INF/02 Campi elettromagnetici
-ING-INF-03;ING-INF/03 Telecomunicazioni
-ING-INF-04;ING-INF/04 Automatica
-ING-INF-05;ING-INF/05 Sistemi di elaborazione delle informazioni
-ING-INF-06;ING-INF/06 Bioingegneria elettronica e informatica
-ING-INF-07;ING-INF/07 Misure elettriche e elettroniche
-IUS;Area 12 - Scienze giuridiche
-IUS-01;IUS/01 Diritto privato
-IUS-02;IUS/02 Diritto privato comparato
-IUS-03;IUS/03 Diritto agrario
-IUS-04;IUS/04 Diritto commerciale
-IUS-05;IUS/05 Diritto dell'economia
-IUS-06;IUS/06 Diritto della navigazione
-IUS-07;IUS/07 Diritto del lavoro
-IUS-08;IUS/08 Diritto costituzionale
-IUS-09;IUS/09 Istituzioni di diritto pubblico
-IUS-10;IUS/10 Diritto amministrativo
-IUS-11;IUS/11 Diritto ecclesiastico e canonico
-IUS-12;IUS/12 Diritto tributario
-IUS-13;IUS/13 Diritto internazionale
-IUS-14;IUS/14 Diritto dell'Unione Europea
-IUS-15;IUS/15 Diritto processuale civile
-IUS-16;IUS/16 Diritto processuale penale
-IUS-17;IUS/17 Diritto penale
-IUS-18;IUS/18 Diritto romano e diritti dell'antichità
-IUS-19;IUS/19 Storia del diritto medievale e moderno
-IUS-20;IUS/20 Filosofia del diritto
-IUS-21;IUS/21 Diritto pubblico comparato
-L-ANT;Area 10 - Scienze dell'antichità, filologico-letterarie e storico-artistiche
-L-ANT-01;L-ANT/01 Preistoria e protostoria
-L-ANT-02;L-ANT/02 Storia greca
-L-ANT-03;L-ANT/03 Storia romana
-L-ANT-04;L-ANT/04 Numismatica
-L-ANT-05;L-ANT/05 Papirologia
-L-ANT-06;L-ANT/06 Etruscologia e antichità italiche
-L-ANT-07;L-ANT/07 Archeologia classica
-L-ANT-08;L-ANT/08 Archeologia cristiana e medievale
-L-ANT-09;L-ANT/09 Topografia antica
-L-ANT-10;L-ANT/10 Metodologie della ricerca archeologica
-L-ART-01;L-ART/01 Storia dell'arte medievale
-L-ART-02;L-ART/02 Storia dell'arte moderna
-L-ART-03;L-ART/03 Storia dell'arte contemporanea
-L-ART-04;L-ART/04 Museologia e critica artistica e del restauro
-L-ART-05;L-ART/05 Discipline dello spettacolo
-L-ART-06;L-ART/06 Cinema, fotografia e televisione
-L-ART-07;L-ART/07 Musicologia e storia della musica
-L-ART-08;L-ART/08 Etnomusicologia
-L-FIL-LET-01;L-FIL-LET/01 Civiltà egee
-L-FIL-LET-02;L-FIL-LET/02 Lingua e letteratura greca
-L-FIL-LET-03;L-FIL-LET/03 Filologia italica, illirica, celtica
-L-FIL-LET-04;L-FIL-LET/04 Lingua e letteratura latina
-L-FIL-LET-05;L-FIL-LET/05 Filologia classica
-L-FIL-LET-06;L-FIL-LET/06 Letteratura cristiana antica
-L-FIL-LET-07;L-FIL-LET/07 Civiltà bizantina
-L-FIL-LET-08;L-FIL-LET/08 Letteratura latina medievale e umanistica
-L-FIL-LET-09;L-FIL-LET/09 Filologia e linguistica romanza
-L-FIL-LET-10;L-FIL-LET/10 Letteratura italiana
-L-FIL-LET-11;L-FIL-LET/11 Letteratura italiana contemporanea
-L-FIL-LET-12;L-FIL-LET/12 Linguistica italiana
-L-FIL-LET-13;L-FIL-LET/13 Filologia della letteratura italiana
-L-FIL-LET-14;L-FIL-LET/14 Critica letteraria e letterature comparate
-L-FIL-LET-15;L-FIL-LET/15 Filologia germanica
-L-LIN-01;L-LIN/01 Glottologia e linguistica
-L-LIN-02;L-LIN/02 Didattica delle lingue moderne
-L-LIN-03;L-LIN/03 Letteratura francese
-L-LIN-04;L-LIN/04 Lingua e traduzione - Lingua francese
-L-LIN-05;L-LIN/05 Letteratura spagnola
-L-LIN-06;L-LIN/06 Lingua e letterature ispano-americane
-L-LIN-07;L-LIN/07 Lingua e traduzione - Lingua spagnola
-L-LIN-08;L-LIN/08 Letteratura portoghese e brasiliana
-L-LIN-09;L-LIN/09 Lingua e traduzione - Lingue portoghese e brasiliana
-L-LIN-10;L-LIN/10 Letteratura inglese
-L-LIN-11;L-LIN/11 Lingue e letterature anglo-americane
-L-LIN-12;L-LIN/12 Lingua e traduzione - Lingua inglese
-L-LIN-13;L-LIN/13 Letteratura tedesca
-L-LIN-14;L-LIN/14 Lingua e traduzione - Lingua tedesca
-L-LIN-15;L-LIN/15 Lingue e letterature nordiche
-L-LIN-16;L-LIN/16 Lingua e letteratura nederlandese
-L-LIN-17;L-LIN/17 Lingua e letteratura romena
-L-LIN-18;L-LIN/18 Lingua e letteratura albanese
-L-LIN-19;L-LIN/19 Filologia ugro-finnica
-L-LIN-20;L-LIN/20 Lingua e letteratura neogreca
-L-LIN-21;L-LIN/21 Slavistica
-L-OR-01;L-OR/01 Storia del vicino oriente antico
-L-OR-02;L-OR/02 Egittologia e civiltà copta
-L-OR-03;L-OR/03 Assiriologia
-L-OR-04;L-OR/04 Anatolistica
-L-OR-05;L-OR/05 Archeologia e storia dell'arte del vicino oriente antico
-L-OR-06;L-OR/06 Archeologia fenicio-punica
-L-OR-07;L-OR/07 Semitistica - lingue e letterature dell'Etiopia
-L-OR-08;L-OR/08 Ebraico
-L-OR-09;L-OR/09 Lingue e letterature dell'Africa
-L-OR-10;L-OR/10 Storia dei paesi islamici
-L-OR-11;L-OR/11 Archeologia e storia dell'arte musulmana
-L-OR-12;L-OR/12 Lingua e letteratura araba
-L-OR-13;L-OR/13 Armenistica, caucasologia, mongolistica e turcologia
-L-OR-14;L-OR/14 Filologia, religioni e storia dell'Iran
-L-OR-15;L-OR/15 Lingua e letteratura persiana
-L-OR-16;L-OR/16 Archeologia e storia dell'arte dell'India e dell'Asia centrale
-L-OR-17;L-OR/17 Filosofie, religioni e storia dell'India e dell'Asia centrale
-L-OR-18;L-OR/18 Indologia e tibetologia
-L-OR-19;L-OR/19 Lingue e letterature moderne del subcontinente indiano
-L-OR-20;L-OR/20 Archeologia, storia dell'arte e filosofie dell'Asia orientale
-L-OR-21;L-OR/21 Lingue e letterature della Cina e dell'Asia sud-orientale
-L-OR-22;L-OR/22 Lingue e letterature del Giappone e della Corea
-L-OR-23;L-OR/23 Storia dell'Asia orientale e sud-orientale
-M-DEA-01;M-DEA/01 Discipline demoetnoantropologiche
-M-EDF-01;M-EDF/01 Metodi e didattiche delle attività motorie
-M-EDF-02;M-EDF/02 Metodi e didattiche delle attività sportive
-M-FIL-01;M-FIL/01 Filosofia teoretica
-M-FIL-02;M-FIL/02 Logica e filosofia della scienza
-M-FIL-03;M-FIL/03 Filosofia morale
-M-FIL-04;M-FIL/04 Estetica
-M-FIL-05;M-FIL/05 Filosofia e teoria dei linguaggi
-M-FIL-06;M-FIL/06 Storia della filosofia
-M-FIL-07;M-FIL/07 Storia della filosofia antica
-M-FIL-08;M-FIL/08 Storia della filosofia medievale
-M-GGR-01;M-GGR/01 Geografia
-M-GGR-02;M-GGR/02 Geografia economico-politica
-M-PED-01;M-PED/01 Pedagogia generale e sociale
-M-PED-02;M-PED/02 Storia della pedagogia
-M-PED-03;M-PED/03 Didattica e pedagogia speciale
-M-PED-04;M-PED/04 Pedagogia sperimentale
-M-PSI-01;M-PSI/01 Psicologia generale
-M-PSI-02;M-PSI/02 Psicobiologia e psicologia fisiologica
-000150.001;Medical Imaging Group
-180;Dipartimento di Protezione e Valorizzazione Agro Alimentare - DIPROVAL
-200;Dipartimento delle Arti Visive
-210;Dipartimento di Elettronica, Informatica, Sistemistica - DEIS
-220;Dipartimento di Lingue e Letterature Straniere Moderne
-000220.001;Centro di Studi Linguistico-Culturali: Ricerca-Prassi-Formazione
-235;Dipartimento di Scienze Aziendali
-380;Dipartimento di Discipline Giuridiche dell'Economia e dell'Azienda
-390;Dipartimento di Ingegneria delle Costruzioni Meccaniche, Nucleari, Aeronautiche e di Metallurgia - DIEM
-421;Dipartimento di Ingegneria Chimica, Mineraria e delle Tecnologie Ambientali - DICMA
-432;Dipartimento di Discipline della Comunicazione
-458;Dipartimento di Archeologia
-470;Dipartimento di Ingegneria Elettrica - DIE
-474;Dipartimento di Ingegneria delle Strutture, dei trasporti, delle acque, del rilevamento, del territorio - DISTART
-476;Dipartimento di Studi Linguistici e Orientali - DSLO
-478;Dipartimento di Storie e Metodi per la Conservazione dei Beni Culturali
-494;Dipartimento di Scienze Giuridiche
-532;"Centro Interdipartimentale di Ricerca in Storia del Diritto, Filosofia e Sociologia del Diritto e Informatica Giuridica ""Augusto Gaudenzi e Guido Fassò"" - CIRSFID"
-551;"Centro Interfacoltà di Linguistica Teorica e Applicata ""L. Heilmann"" - CILTA"
-71100;Centro Linguistico dei Poli Scientifico-Didattici della Romagna - CLIRO
-1468;Dipartimento di Architettura e Pianificazione Territoriale - DAPT
-310;Dipartimento di Storia Antica
-375;Dipartimento di Ingegneria Civile, Ambientale e dei Materiali - DICAM
-490;Dipartimento di Studi Interdisciplinari su Traduzione, Lingue e Culture
-50;Dipartimento di Filologia Classica e Medioevale
-59;Centro Inter-Bibliotecario - CIB
-75500;Sistema Bibliotecario d'Ateneo - SBA
-81706;Polo Scientifico - Didattico di Rimini - Biblioteca Centralizzata
-82139;Centro E-Learning d'Ateneo - CELAB
-90;Dipartimento di Politica, Istituzioni, Storia
-951;Dipartimento di Architettura - DA
-952;Dipartimento Delle Arti - DAR
-953;"Dipartimento di Chimica ""Giacomo Ciamician"" - CHIM"
-954;Dipartimento di Farmacia e Biotecnologie - FaBiT
-955;Dipartimento di Filologia classica e Italianistica - FICLIT
-956;Dipartimento di Filosofia e Comunicazione - FILCOM
-957;Dipartimento di Fisica e Astronomia - DIFA
-958;Dipartimento di Informatica - Scienza e Ingegneria - DISI
-959;Dipartimento di Ingegneria civile, chimica, ambientale e dei Materiali - DICAM
-960;"Dipartimento di Ingegneria dell' Energia elettrica e dell'Informazione ""Guglielmo Marconi"" - DEI"
-961;Dipartimento di Ingegneria industriale - DIN
-962;Dipartimento di Lingue, Letterature e Culture moderne - LILEC
-963;Dipartimento di Matematica - MAT
-964;Dipartimento di Medicina specialistica, diagnostica e sperimentale - DIMES
-965;Dipartimento di Psicologia - PSI
-966;Dipartimento di Scienze agrarie - DipSA
-967;Dipartimento di Scienze aziendali - DiSA
-968;Dipartimento di Scienze biologiche, geologiche e ambientali - BiGeA
-969;Dipartimento di Scienze biomediche e neuromotorie - DIBINEM
-970;"Dipartimento di Scienze dell’Educazione ""Giovanni Maria Bertin"" - EDU"
-971;Dipartimento di Scienze e Tecnologie agro-alimentari - DISTAL
-972;"Dipartimento di Chimica industriale ""Toso Montanari"" - CHIMIND"
-973;Dipartimento di Scienze economiche - DSE
-974;Dipartimento di Scienze giuridiche - DSG
-975;Dipartimento di Scienze mediche e chirurgiche - DIMEC
-976;Dipartimento di Scienze mediche veterinarie - DIMEVET
-977;Dipartimento di Scienze per la Qualità della Vita - QUVI
-978;Dipartimento di Scienze politiche e sociali - SPS
-979;"Dipartimento di Scienze statistiche ""Paolo Fortunati"" - STAT"
-980;Dipartimento di Sociologia e Diritto dell’Economia - SDE
-981;Dipartimento di Storia Culture Civiltà - DiSCi
-982;Dipartimento dei Beni culturali - DBC
-983;Dipartimento di Interpretazione e Traduzione - DIT
-AGR;Area 07 - Scienze agrarie e veterinarie
-AGR-01;AGR/01 Economia ed estimo rurale
-AGR-02;AGR/02 Agronomia e coltivazioni erbacee
-AGR-03;AGR/03 Arboricoltura generale e coltivazioni arboree
-AGR-04;AGR/04 Orticoltura e floricoltura
-AGR-05;AGR/05 Assestamento forestale e selvicoltura
-AGR-06;AGR/06 Tecnologia del legno e utilizzazioni forestali
-AGR-07;AGR/07 Genetica agraria
-AGR-08;AGR/08 Idraulica agraria e sistemazioni idraulico-forestali
-AGR-09;AGR/09 Meccanica agraria
-AGR-10;AGR/10 Costruzioni rurali e territorio agroforestale
-AGR-11;AGR/11 Entomologia generale e applicata
-AGR-12;AGR/12 Patologia vegetale
-AGR-13;AGR/13 Chimica agraria
-AGR-14;AGR/14 Pedologia
-AGR-15;AGR/15 Scienze e tecnologie alimentari
-AGR-16;AGR/16 Microbiologia agraria
-AGR-17;AGR/17 Zootecnica generale e miglioramento genetico
-AGR-18;AGR/18 Nutrizione e alimentazione animale
-AGR-19;AGR/19 Zootecnica speciale
-AGR-20;AGR/20 Zoocolture
-ARCES;"Centro di Ricerca Avanzato sui Sistemi Elettronici per l'Ingegneria dell'Informazione e delle Telecomunicazioni ""Ercole De Castro"" (ARCES)"
-BIO;Area 05 - Scienze biologiche
-BIO-01;BIO/01 Botanica generale
-60;Dipartimento di Paleografia e Medievistica
-80;Dipartimento di Discipline Storiche
-100;Dipartimento di Musica e Spettacolo - MUSPE
-120;Dipartimento di Scienze Economiche
-150;Dipartimento di Fisica
-20;Dipartimento di Scienze Statistiche
-10;Dipartimento di Matematica
-M-PSI-03;M-PSI/03 Psicometria
-M-PSI-04;M-PSI/04 Psicologia dello sviluppo e psicologia dell'educazione
-M-PSI-05;M-PSI/05 Psicologia sociale
-M-PSI-06;M-PSI/06 Psicologia del lavoro e delle organizzazioni
-M-PSI-07;M-PSI/07 Psicologia dinamica
-M-PSI-08;M-PSI/08 Psicologia clinica
-M-STO;Area 11 - Scienze storiche, filosofiche, pedagogiche e psicologiche
-M-STO-01;M-STO/01 Storia medievale
-M-STO-02;M-STO/02 Storia moderna
-M-STO-03;M-STO/03 Storia dell'Europa orientale
-M-STO-04;M-STO/04 Storia contemporanea
-M-STO-05;M-STO/05 Storia della scienza e delle tecniche
-M-STO-06;M-STO/06 Storia delle religioni
-M-STO-07;M-STO/07 Storia del Cristianesimo e delle Chiese
-M-STO-08;M-STO/08 Archivistica, bibliografia e biblioteconomia
-M-STO-09;M-STO/09 Paleografia
-MAT;Area 01 - Scienze matematiche e informatiche
-MAT-01;MAT/01 Logica matematica
-MAT-02;MAT/02 Algebra
-MAT-03;MAT/03 Geometria
-MAT-04;MAT/04 Matematiche complementari
-MAT-05;MAT/05 Analisi matematica
-MAT-06;MAT/06 Probabilità e statistica matematica
-MAT-07;MAT/07 Fisica matematica
-MAT-08;MAT/08 Analisi numerica
-MAT-09;MAT/09 Ricerca operativa
-MC;Dipartimento di Medicina Clinica
-MED;Area 06 - Scienze mediche
-MED-01;MED/01 Statistica medica
-MED-02;MED/02 Storia della medicina
-MED-03;MED/03 Genetica medica
-MED-04;MED/04 Patologia generale
-MED-05;MED/05 Patologia clinica
-MED-06;MED/06 Oncologia medica
-MED-07;MED/07 Microbiologia e microbiologia clinica
-MED-08;MED/08 Anatomia patologica
-MED-09;MED/09 Medicina interna
-MED-10;MED/10 Malattie dell'apparato respiratorio
-MED-11;MED/11 Malattie dell'apparato cardiovascolare
-MED-12;MED/12 Gastroenterologia
-MED-13;MED/13 Endocrinologia
-MED-14;MED/14 Nefrologia
-MED-15;MED/15 Malattie del sangue
-MED-16;MED/16 Reumatologia
-MED-17;MED/17 Malattie infettive
-MED-18;MED/18 Chirurgia generale
-MED-19;MED/19 Chirurgia plastica
-MED-20;MED/20 Chirurgia pediatrica e infantile
-MED-21;MED/21 Chirurgia toracica
-MED-22;MED/22 Chirurgia vascolare
-MED-23;MED/23 Chirurgia cardiaca
-MED-24;MED/24 Urologia
-MED-25;MED/25 Pschiatria
-MED-26;MED/26 Neurologia
-MED-27;MED/27 Neurochirurgia
-MED-28;MED/28 Malattie odontostomatologiche
-MED-29;MED/29 Chirurgia maxillofacciale
-MED-30;MED/30 Malattie apparato visivo
-MED-31;MED/31 Otorinolaringoiatria
-MED-32;MED/32 Audiologia
-MED-33;MED/33 Malattie apparato locomotore
-MED-34;MED/34 Medicina fisica e riabilitativa
-MED-35;MED/35 Malattie cutanee e veneree
-MED-36;MED/36 Diagnostica per immagini e radioterapia
-MED-37;MED/37 Neuroradiologia
-MED-38;MED/38 Pediatria generale e specialistica
-MED-39;MED/39 Neuropsichiatria infantile
-MED-40;MED/40 Ginecologia e ostetricia
-MED-41;MED/41 Anestesiologia
-MED-42;MED/42 Igiene generale e applicata
-MED-43;MED/43 Medicina legale
-MED-44;MED/44 Medicina del lavoro
-MED-45;MED/45 Scienze infermieristiche generali, cliniche e pediatriche
-MED-46;MED/46 Scienze tecniche di medicina di laboratorio
-MED-47;MED/47 Scienze infermieristiche ostetrico-ginecologiche
-MED-48;MED/48 Scienze infermieristiche e tecniche neuro-psichiatriche e riabilitative
-MED-49;MED/49 Scienze tecniche dietetiche applicate
-MED-50;MED/50 Scienze tecniche mediche applicate
-MT;Dipartimento di Matematica per le Scienze Economiche e Sociali — MATEMATES
-SECS;Area 13 - Scienze economiche e statistiche
-SECS-P-01;SECS-P/01 Economia politica
-SECS-P-02;SECS-P/02 Politica economica
-SECS-P-03;SECS-P/03 Scienza delle finanze
-SECS-P-04;SECS-P/04 Storia del pensiero economico
-SECS-P-05;SECS-P/05 Econometria
-SECS-P-06;SECS-P/06 Economia applicata
-SECS-P-07;SECS-P/07 Economia aziendale
-SECS-P-08;SECS-P/08 Economia e gestione delle imprese
-SECS-P-09;SECS-P/09 Finanza aziendale
-SECS-P-10;SECS-P/10 Organizzazione aziendale
-SECS-P-11;SECS-P/11 Economia degli intermediari finanziari
-SECS-P-12;SECS-P/12 Storia economica
-SECS-P-13;SECS-P/13 Scienze merceologiche
-SECS-S-01;SECS-S/01 Statistica
-SECS-S-02;SECS-S/02 Statistica per la ricerca sperimentale e tecnologica
-SECS-S-03;SECS-S/03 Statistica economica
-SECS-S-04;SECS-S/04 Demografia
-SECS-S-05;SECS-S/05 Statistica sociale
-SECS-S-06;SECS-S/06 Metodi matematici dell'economia e delle scienze attuariali e finanziarie
-SPS;Area 14 - Scienze politiche e sociali
-SPS-01;SPS/01 Filosofia politica
-SPS-02;SPS/02 Storia delle dottrine politiche
-SPS-03;SPS/03 Storia delle istituzioni politiche
-SPS-04;SPS/04 Scienza politica
-SPS-05;SPS/05 Storia e istituzioni delle Americhe
-SPS-06;SPS/06 Storia delle relazioni internazionali
-SPS-07;SPS/07 Sociologia generale
-SPS-08;SPS/08 Sociologia dei processi culturali e comunicativi
-SPS-09;SPS/09 Sociologia dei processi economici e del lavoro
-SPS-10;SPS/10 Sociologia dell'ambiente e del territorio
-SPS-11;SPS/11 Sociologia dei fenomeni politici
-SPS-12;SPS/12 Sociologia giuridica, della devianza e mutamento sociale
-SPS-13;SPS/13 Storia e istituzioni dell'Africa
-SPS-14;SPS/14 Storia e istituzioni dell'Asia
-SSLMIT;Scuola Superiore di Lingue Moderne per Interpreti e Traduttori
-TAO;TAO Research Programs
-VET-01;VET/01 Anatomia degli animali domestici
-VET-02;VET/02 Fisiologia veterinaria
-VET-03;VET/03 Patologia generale e anatomia patologica veterinaria
-VET-04;VET/04 Ispezione degli alimenti di origine animale
-VET-05;VET/05 Malattie infettive degli animali domestici
-VET-06;VET/06 Parassitologia e malattie parassitarie degli animali
-VET-07;VET/07 Farmacologia e tossicologia veterinaria
-VET-08;VET/08 Clinica medica veterinaria
-VET-09;VET/09 Clinica chirurgica veterinaria
-VET-10;VET/10 Clinica ostetrica e ginecologia veterinaria
-2012;Biblioteca interdipartimentale di chimica
-cirsil;Centro Interuniversitario di Ricerca sulla Storia degli Insegnamenti Linguistici - CIRSIL
-departments;Dipartimenti (fino al 16/10/2012)
-departments2013;Dipartimenti
-gaas;GAAS
-sis;Società Italiana di Statistica
-sistemi;Sistemi
-socsci;Società Scientifiche
-subjects;Settori scientifico-disciplinari
-structures;Strutture
-ASDD;Area Sistemi Dipartimentali e Documentali - ASDD
-CRIFSP;Centro di Ricerca e Formazione sul Settore Pubblico - C.RI.F.S.P.
-SH1;SH1 - Individuals, Institutions and Markets: Economics, finance and management
-SH1_1;SH1_1 Macroeconomics
-SH1_2;SH1_2 Development, economic growth
-SH1_3;SH1_3 Microeconomics, behavioural economics
-SH1_4;SH1_4 Marketing
-SH1_5;SH1_5 Political economy, institutional economics, law and economics
-SH1_6;SH1_6 Econometrics, statistical methods
-SH1_7;SH1_7 Financial markets, asset prices, international finance
-SH1_8;SH1_8 Banking, corporate finance, accounting
-SH1_9;SH1_9 Competitiveness, innovation, research and development
-SH1_10;SH1_10 Organization studies: theory & strategy, industrial organization
-SH1_11;SH1_11 Labour economics, income distribution and poverty
-SH1_12;SH1_12 Public economics
-SH1_13;SH1_13 International trade
-SH1_14;SH1_14 History of economic thought and quantitative economic history
-SH2;SH2 - Institutions, Values, Beliefs and Behaviour: Sociology, social anthropology, political science, law, communication, social studies of science and technology
-SH2_1;SH2_1 Social structure, inequalities, social mobility, interethnic relations
-SH2_2;SH2_2 Social policies, work and welfare
-SH2_3;SH2_3 Kinship, cultural dimensions of classification and cognition, identity, gender
-SH2_4;SH2_4 Myth, ritual, symbolic representations, religious studies
-SH2_5;SH2_5 Democratization, social movements
-SH2_6;SH2_6 Violence, conflict and conflict resolution
-SH2_7;SH2_7 Political systems and institutions, governance
-SH2_8;SH2_8 Legal studies, constitutions, comparative law, human rights
-SH2_9;SH2_9 Global and transnational governance, international studies
-SH2_10;SH2_10 Communication networks, media, information society
-SH2_11;SH2_11 Social studies of science and technology
-SH3;SH3 - Environment, Space and Population: Environmental studies, geography, demography, migration, regional and urban studies
-SH3_1;SH3_1 Environment, resources and sustainability
-SH3_2;SH3_2 Environmental change and society
-SH3_3;SH3_3 Environmental regulations and climate negotiations
-SH3_4;SH3_4 Social and industrial ecology
-SH3_5;SH3_5 Population dynamics, aging, health and society
-SH3_6;SH3_6 Households, family and fertility
-SH3_7;SH3_7 Migration
-SH3_8;SH3_8 Mobility, tourism, transportation and logistics
-SH3_9;SH3_9 Spatial development and architecture, land use, regional planning
-SH3_10;SH3_10 Urban studies, regional studies
-SH3_11;SH3_11 Social geography, infrastructure,
-SH3_12;SH3_12 Geo-information and spatial data analysis
-SH4;SH4 - The Human Mind and Its Complexity: Cognitive science, psychology, linguistics, education
-SH4_1;SH4_1 Evolution of mind and cognitive functions, animal communication
-SH4_2;SH4_2 Human life-span development
-SH4_3;SH4_3 Neuropsychology
-SH4_4;SH4_4 Cognitive and experimental psychology: perception, action, and higher cognitive processes
-SH4_5;SH4_5 Social and clinical psychology
-SH4_6;SH4_6 Linguistics: formal, cognitive, functional and computational linguistics
-SH4_7;SH4_7 Linguistics: typological, historical and comparative linguistics
-SH4_8;SH4_8 Psycholinguistics and neurolinguistics: acquisition and knowledge of language, language pathologies
-SH4_9;SH4_9 Use of language: pragmatics, sociolinguistics, discourse analysis, second language teaching and learning, lexicography, terminology
-SH4_10;SH4_10 Philosophy of mind, epistemology and logic
-SH4_11;SH4_11 Education: systems and institutions, teaching and learning Environmental studies, geography, demography, migration, regional and urban studies
-SH5;SH5 - Cultures and Cultural Production: Literature and philosophy, visual and performing arts, music, cultural and comparative studies
-SH5_1;SH5_1 Classics, ancient Greek and Latin literature and art
-SH5_2;SH5_2 History of literature
-SH5_3;SH5_3 Literary theory and comparative literature, literary styles
-SH5_4;SH5_4 Textual philology, palaeography and epigraphy
-SH5_5;SH5_5 Visual arts, performing arts, design
-SH5_6;SH5_6 Philosophy, history of philosophy
-SH5_7;SH5_7 Museums and exhibitions
-SH5_8;SH5_8 Music and musicology, history of music
-SH5_9;SH5_9 History of art and architecture
-SH5_10;SH5_10 Cultural studies, cultural diversity
-SH5_11;SH5_11 Cultural heritage, cultural memory
-SH6;SH6 - The Study of the Human Past: Archaeology, history and memory
-SH6_1;SH6_1 Archaeology, archaeometry, landscape archaeology
-SH6_2;SH6_2 Prehistory and protohistory
-SH6_3;SH6_3 Ancient history
-SH6_4;SH6_4 Medieval history
-SH6_5;SH6_5 Early modern history
-SH6_6;SH6_6 Modern and contemporary history
-SH6_7;SH6_7 Colonial and post-colonial history, global and transnational history, entangled histories
-SH6_8;SH6_8 Social and economic history
-SH6_9;SH6_9 gender history
-SH6_10;SH6_10 History of ideas, intellectual history, history of sciences and techniques
-SH6_11;SH6_11 Cultural history, history of collective identities and memories
-SH6_12;SH6_12 Historiography, theory and methods of history
-PE1;PE1 - Mathematics: All areas of mathematics, pure and applied, plus mathematical foundations of computer science, mathematical physics and statistics
-PE1_1;PE1_1 Logic and foundations
-PE1_2;PE1_2 Algebra
-PE1_3;PE1_3 Number theory
-PE1_4;PE1_4 Algebraic and complex geometry
-PE1_5;PE1_5 Geometry
-PE1_6;PE1_6 Topology
-PE1_7;PE1_7 Lie groups, Lie algebras
-PE1_8;PE1_8 Analysis
-PE1_9;PE1_9 Operator algebras and functional analysis
-PE1_10;PE1_10 ODE and dynamical systems
-PE1_11;PE1_11 Theoretical aspects of partial differential equations
-PE1_12;PE1_12 Mathematical physics
-PE1_13;PE1_13 Probability
-PE1_14;PE1_14 Statistics
-PE1_15;PE1_15 Discrete mathematics and combinatorics
-PE1_16;PE1_16 Mathematical aspects of computer science
-PE1_17;PE1_17 Numerical analysis
-PE1_18;PE1_18 Scientific computing and data processing
-PE1_19;PE1_19 Control theory and optimization
-PE1_20;PE1_20 Application of mathematics in sciences
-PE1_21;PE1_21 Application of mathematics in industry and society
-PE2;PE2 - Fundamental Constituents of Matter: Particle, nuclear, plasma, atomic,molecular, gas, and optical physics
-PE2_1;PE2_1 Fundamental interactions and fields
-PE2_2;PE2_2 Particle physics
-PE2_3;PE2_3 Nuclear physics
-PE2_4;PE2_4 Nuclear astrophysics
-PE2_5;PE2_5 Gas and plasma physics
-PE2_6;PE2_6 Electromagnetism
-PE2_7;PE2_7 Atomic, molecular physics
-PE2_8;PE2_8 Ultra-cold atoms and molecules
-PE2_9;PE2_9 Optics, non-linear optics and nano-optics
-PE2_10;PE2_10 Quantum optics and quantum information
-PE2_11;PE2_11 Lasers, ultra-short lasers and laser physics
-PE2_12;PE2_12 Acoustics
-PE2_13;PE2_13 Relativity
-PE2_14;PE2_14 Thermodynamics
-PE2_15;PE2_15 Non-linear physics
-PE2_16;PE2_16 General physics
-PE2_17;PE2_17 Metrology and measurement
-PE2_18;PE2_18 Statistical physics (gases)
-PE3;PE3 - Condensed Matter Physics: Structure, electronic properties, fluids, nanosciences, biophysics
-PE3_1;PE3_1 Structure of solids and liquids
-PE3_2;PE3_2 Mechanical and acoustical properties of condensed matter, Lattice dynamics
-PE3_3;PE3_3 Transport properties of condensed matter
-PE3_4;PE3_4 Electronic properties of materials, surfaces, interfaces, nanostructures…
-PE3_5;PE3_5 Semiconductors and insulators: material growth, physical properties
-PE3_6;PE3_6 Macroscopic quantum phenomena: superconductivity, superfluidity…
-PE3_7;PE3_7 Spintronics
-PE3_8;PE3_8 Magnetism and strongly correlated systems
-PE3_9;PE3_9 Condensed matter – beam interactions (photons, electrons…)
-PE3_10;PE3_10 Nanophysics: nanoelectronics, nanophotonics, nanomagnetism, nanoelectromechanics…
-PE3_12;PE3_12 Molecular electronics
-PE3_11;PE3_11 Mesoscopic physics
-PE3_13;PE3_13 Structure and dynamics of disordered systems: soft matter (gels, colloids, liquid crystals…), glasses, defects…
-PE3_14;PE3_14 Fluid dynamics (physics)
-PE3_15;PE3_15 Statistical physics: phase transitions, noise and fluctuations, models of complex systems…
-PE3_16;PE3_16 Physics of biological systems
-PE4;PE4 - Physical and Analytical Chemical Sciences: Analytical chemistry, chemical theory, physical chemistry/chemical physics
-PE4_1;PE4_1 Physical chemistry
-PE4_2;PE4_2 Spectroscopic and spectrometric techniques
-PE4_3;PE4_3 Molecular architecture and Structure
-PE4_4;PE4_4 Surface science and nanostructures
-PE4_5;PE4_5 Analytical chemistry
-PE4_6;PE4_6 Chemical physics
-PE4_7;PE4_7 Chemical instrumentation
-PE4_8;PE4_8 Electrochemistry, electrodialysis, microfluidics, sensors
-PE4_9;PE4_9 Method development in chemistry
-PE4_10;PE4_10 Heterogeneous catalysis
-PE4_11;PE4_11 Physical chemistry of biological systems
-PE4_12;PE4_12 Chemical reactions: mechanisms, dynamics, kinetics and catalytic reactions
-PE4_13;PE4_13 Theoretical and computational chemistry
-PE4_14;PE4_14 Radiation and Nuclear chemistry
-PE4_15;PE4_15 Photochemistry
-PE4_16;PE4_16 Corrosion
-PE4_17;PE4_17 Characterization methods of materials
-PE4_18;PE4_18 Environment chemistry
-PE5;PE5 - Synthetic Chemistry and Materials: Materials synthesis, structure-properties relations, functional and advanced materials, molecular architecture, organic chemistry
-PE5_1;PE5_1 Structural properties of materials
-PE5_2;PE5_2 Solid state materials
-PE5_3;PE5_3 Surface modification
-PE5_4;PE5_4 Thin films
-PE5_5;PE5_5 Ionic liquids
-PE5_6;PE5_6 New materials: oxides, alloys, composite, organic-inorganic hybrid, nanoparticles
-PE5_7;PE5_7 Biomaterials synthesis
-PE5_8;PE5_8 Intelligent materials – self assembled materials
-PE5_9;PE5_9 Coordination chemistry
-PE5_10;PE5_10 Colloid chemistry
-PE5_11;PE5_11 Biological chemistry
-PE5_12;PE5_12 Chemistry of condensed matter
-PE5_13;PE5_13 Homogeneous catalysis
-PE5_14;PE5_14 Macromolecular chemistry
-PE5_15;PE5_15 Polymer chemistry
-PE5_16;PE5_16 Supramolecular chemistry
-PE5_17;PE5_17 Organic chemistry
-PE5_18;PE5_18 Molecular chemistry
-PE5_19;PE5_19 Combinatorial chemistry
-PE6;PE6 - Computer Science and Informatics: Informatics and information systems, computer science, scientific computing, intelligent systems
-PE6_1;PE6_1 Computer architecture, pervasive computing, ubiquitous computing
-PE6_2;PE6_2 Computer systems, parallel/distributed systems, sensor networks, embedded systems, cyber-physical systems
-PE6_3;PE6_3 Software engineering, operating systems, computer languages
-PE6_4;PE6_4 Theoretical computer science, formal methods, and quantum computing
-PE6_5;PE6_5 Cryptology, security, privacy, quantum crypto
-PE6_6;PE6_6 Algorithms, distributed, parallel and network algorithms, algorithmic game theory
-PE6_7;PE6_7 Artificial intelligence, intelligent systems, multi agent systems
-PE6_8;PE6_8 Computer graphics, computer vision, multi media, computer games
-PE6_9;PE6_9 Human computer interaction and interface, visualization and natural language processing
-PE6_10;PE6_10 Web and information systems, database systems, information retrieval and digital libraries, data fusion
-PE6_11;PE6_11 Machine learning, statistical data processing and applications using signal processing (e.g. speech, image, video)
-PE6_12;PE6_12 Scientific computing, simulation and modelling tools
-PE6_13;PE6_13 Bioinformatics, biocomputing, and DNA and molecular computation
-PE7;PE7 - Systems and Communication Engineering: Electronic, communication, optical and systems engineering
-PE7_1;PE7_1 Control engineering
-PE7_2;PE7_2 Electrical and electronic engineering: semiconductors, components, systems
-PE7_3;PE7_3 Simulation engineering and modelling
-PE7_4;PE7_4 Systems engineering, sensorics, actorics, automation
-PE7_5;PE7_5 Micro- and nanoelectronics, optoelectronics
-PE7_6;PE7_6 Communication technology, high-frequency technology
-PE7_7;PE7_7 Signal processing
-PE7_8;PE7_8 Networks (communication networks, sensor networks, networks of robots...)
-PE7_9;PE7_9 Man-machine-interfaces
-PE7_10;PE7_10 Robotics
-PE8;PE8 - Products and Processes Engineering: Product design, proces s design and control, construction methods, civil engineering, energy systems, material engineering
-PE8_1;PE8_1 Aerospace engineering
-PE8_2;PE8_2 Chemical engineering, technical chemistry
-PE8_3;PE8_3 Civil engineering, maritime/hydraulic engineering, geotechnics, waste treatment
-PE8_4;PE8_4 Computational engineering
-PE8_5;PE8_5 Fluid mechanics, hydraulic-, turbo-, and piston engines
-PE8_6;PE8_6 Energy systems (production, distribution, application)
-PE8_7;PE8_7 Micro (system) engineering
-PE8_8;PE8_8 Mechanical and manufacturing engineering (shaping, mounting, joining, separation)
-PE8_9;PE8_9 Materials engineering (biomaterials, metals, ceramics, polymers, composites…)
-PE8_10;PE8_10 Production technology, process engineering
-PE8_11;PE8_11 Industrial design (product design, ergonomics, man-machine interfaces…)
-PE8_12;PE8_12 Sustainable design (for recycling, for environment, eco-design)
-PE8_13;PE8_13 Lightweight construction, textile technology
-PE8_14;PE8_14 Industrial bioengineering
-PE8_15;PE8_15 Industrial biofuel production
-PE8_16;PE8_16 Architectural engineering
-PE9;"PE9 - Universe Sciences: Astro-physics/chemistry/biology; solar system; stellar, galactic and extragalactic astronomy, planetary systems, cosmology, space science, instrumentation"
-PE9_1;PE9_1 Solar and interplanetary physics
-PE9_2;PE9_2 Planetary systems sciences
-PE9_3;PE9_3 Interstellar medium
-PE9_4;PE9_4 Formation of stars and planets
-PE9_5;PE9_5 Astrobiology
-PE9_6;PE9_6 Stars and stellar systems
-PE9_7;PE9_7 The Galaxy
-PE9_8;PE9_8 Formation and evolution of galaxies
-PE9_9;PE9_9 Clusters of galaxies and large scale structures
-PE9_10;PE9_10 High energy and particles astronomy – X-rays, cosmic rays, gamma rays, neutrinos
-PE9_11;PE9_11 Relativistic astrophysics
-PE9_12;PE9_12 Dark matter, dark energy
-PE9_13;PE9_13 Gravitational astronomy
-PE9_14;PE9_14 Cosmology
-PE9_15;PE9_15 Space Sciences
-PE9_16;PE9_16 Very large data bases: archiving, handling and analysis
-PE9_17;PE9_17 Instrumentation - telescopes, detectors and techniques
-PE10;PE10 - Earth System Science: Physical geography, geology, geophysics, atmospheric sciences, oceanography, climatology, ecology, global environmental change, biogeochemical cycles, natural resources management
-PE10_1;PE10_1 Atmospheric chemistry, atmospheric composition, air pollution
-PE10_2;PE10_2 Meteorology, atmospheric physics and dynamics
-PE10_3;PE10_3 Climatology and climate change
-PE10_4;PE10_4 Terrestrial ecology, land cover change
-PE10_5;PE10_5 Geology, tectonics, volcanology
-PE10_6;PE10_6 Paleoclimatology, paleoecology
-PE10_7;PE10_7 Physics of earth’s interior, seismology, volcanology
-PE10_8;PE10_8 Oceanography (physical, chemical, biological, geological)
-PE10_9;PE10_9 Biogeochemistry, biogeochemical cycles, environmental chemistry
-PE10_10;PE10_10 Mineralogy, petrology, igneous petrology, metamorphic petrology
-PE10_11;PE10_11 Geochemistry, crystal chemistry, isotope geochemistry, thermodynamics
-PE10_12;PE10_12 Sedimentology, soil science, palaeontology, earth evolution
-PE10_13;PE10_13 Physical geography
-PE10_14;PE10_14 Earth observations from space/remote sensing
-PE10_15;PE10_15 Geomagnetism, paleomagnetism
-PE10_16;PE10_16 Ozone, upper atmosphere, ionosphere
-PE10_17;PE10_17 Hydrology, water and soil pollution
-PE10_18;PE10_18 Cryosphere, dynamics of snow and ice cover, sea ice, permafrosts and ice sheets
-LS1;LS1 - Molecular and Structural Biology and Biochemistry: Molecular synthesis, modification and interaction, biochemistry, biophysics, structural biology, metabolism, signal transduction
-LS1_1;LS1_1 Molecular interactions
-LS1_2;LS1_2 General biochemistry and metabolism
-LS1_3;LS1_3 DNA synthesis, modification, repair, recombination and degradation
-LS1_4;LS1_4 RNA synthesis, processing, modification and degradation
-LS1_5;LS1_5 Protein synthesis, modification and turnover
-LS1_6;LS1_6 Lipid synthesis, modification and turnover
-LS1_7;LS1_7 Carbohydrate synthesis, modification and turnover
-LS1_8;LS1_8 Biophysics (e.g. transport mechanisms, bioenergetics, fluorescence)
-LS1_9;LS1_9 Structural biology (crystallography and EM)
-LS1_10;LS1_10 Structural biology (NMR)
-LS1_11;LS1_11 Biochemistry and molecular mechanisms of signal transduction
-LS2;LS2 - Genetics, Genomics, Bioinformatics and Systems Biology: Molecular and population genetics, genomics, transcriptomics, proteomics, metabolomics, bioinformatics, computational biology, biostatistics, biological modelling and simulation, systems biolog
-LS2_1;LS2_1 Genomics, comparative genomics, functional genomics
-LS2_2;LS2_2 Transcriptomics
-LS2_3;LS2_3 Proteomics
-LS2_4;LS2_4 Metabolomics
-LS2_5;LS2_5 Glycomics
-LS2_6;LS2_6 Molecular genetics, reverse genetics and RNAi
-LS2_7;LS2_7 Quantitative genetics
-LS2_8;LS2_8 Epigenetics and gene regulation
-LS2_9;LS2_9 Genetic epidemiology
-LS2_10;LS2_10 Bioinformatics
-LS2_11;LS2_11 Computational biology
-LS2_12;LS2_12 Biostatistics
-LS2_13;LS2_13 Systems biology
-LS2_14;LS2_14 Biological systems analysis, modelling and simulation
-LS3;LS3 - Cellular and Developmental Biology: Cell biology, cell physiology, signal transduction, organogenesis, developmental genetics, pattern formation in plants and animals, stem cell biology
-LS3_1;LS3_1 Morphology and functional imaging of cells
-LS3_2;LS3_2 Cell biology and molecular transport mechanisms
-LS3_3;LS3_3 Cell cycle and division
-LS3_4;LS3_4 Apoptosis
-LS3_5;LS3_5 Cell differentiation, physiology and dynamics
-LS3_6;LS3_6 Organelle biology
-LS3_7;LS3_7 Cell signalling and cellular interactions
-LS3_8;LS3_8 Signal transduction
-LS3_9;LS3_9 Development, developmental genetics, pattern formation and embryology in animals
-LS3_10;LS3_10 Development, developmental genetics, pattern formation and embryology in plants
-LS3_11;LS3_11 Cell genetics
-LS3_12;LS3_12 Stem cell biology
-LS4;LS4 - Physiology, Pathophysiology and Endocrinology: Organ physiology, pathophysiology, endocrinology, metabolism, ageing, tumorigenesis, cardiovascular disease, metabolic syndrome
-LS4_1;LS4_1 Organ physiology and pathophysiology
-LS4_2;LS4_2 Comparative physiology and pathophysiology
-LS4_3;LS4_3 Endocrinology
-LS4_4;LS4_4 Ageing
-LS4_5;LS4_5 Metabolism, biological basis of metabolism related disorders
-LS4_6;LS4_6 Cancer and its biological basis
-LS4_7;LS4_7 Cardiovascular diseases
-LS4_8;LS4_8 Non-communicable diseases (except for neural/psychiatric, immunity-related, metabolism-related disorders, cancer and cardiovascular diseases)
-LS5;LS5 - Neurosciences and Neural Disorders: Neurobiology, neuroanatomy, neurophysiology, neurochemistry, neuropharmacology, neuroimaging, systems neuroscience, neurological a nd psychiatric disorders
-LS5_1;LS5_1 Neuroanatomy and neurophysiology
-LS5_2;LS5_2 Molecular and cellular neuroscience
-LS5_3;LS5_3 Neurochemistry and neuropharmacology
-LS5_4;LS5_4 Sensory systems (e.g. visual system, auditory system)
-LS5_5;LS5_5 Mechanisms of pain
-LS5_6;LS5_6 Developmental neurobiology
-LS5_7;LS5_7 Cognition (e.g. learning, memory, emotions, speech)
-LS5_8;LS5_8 Behavioural neuroscience (e.g. sleep, consciousness, handedness)
-LS5_9;LS5_9 Systems neuroscience
-LS5_10;LS5_10 Neuroimaging and computational neuroscience
-LS5_11;LS5_11 Neurological disorders (e.g. Alzheimer’s disease, Huntington’s disease, Parkinson’s disease)
-LS5_12;LS5_12 Psychiatric disorders (e.g. schizophrenia, autism, Tourette’s syndrome, obsessive compulsive disorder, depression, bipolar disorder, attention deficit hyperactivity disorder)
-LS6;LS6 - Immunity and Infection: The immune system and related disorders, infectious agents and diseases, prevention and treatment of infection
-LS6_1;LS6_1 Innate immunity and inflammation
-LS6_2;LS6_2 Adaptive immunity
-LS6_3;LS6_3 Phagocytosis and cellular immunity
-LS6_4;LS6_4 Immunosignalling
-LS6_5;LS6_5 Immunological memory and tolerance
-LS6_6;LS6_6 Immunogenetics
-LS6_7;LS6_7 Microbiology
-LS6_8;LS6_8 Virology
-LS6_9;LS6_9 Bacteriology
-LS6_10;LS6_10 Parasitology
-LS6_11;LS6_11 Prevention and treatment of infection by pathogens (e.g. vaccination, antibiotics, fungicide)
-LS6_12;LS6_12 Biological basis of immunity related disorders (e.g. autoimmunity)
-LS6_13;LS6_13 Veterinary medicine and infectious diseases in animals
-LS7;LS7 - Diagnostic Tools, Therapies and Public Health: Aetiology, diagnosis and treatment of disease, public health, epidemiology, pharmacology, clinical medicine, regenerative medicine, medical ethics
-LS7_1;LS7_1 Medical engineering and technology
-LS7_2;LS7_2 Diagnostic tools (e.g. genetic, imaging)
-LS7_3;LS7_3 Pharmacology, pharmacogenomics, drug discovery and design, drug therapy
-LS7_4;LS7_4 Analgesia and Surgery
-LS7_5;LS7_5 Toxicology
-LS7_6;LS7_6 Gene therapy, cell therapy, regenerative medicine
-LS7_7;LS7_7 Radiation therapy
-LS7_8;LS7_8 Health services, health care research metabolism-related disorders, cancer and cardiovascular diseases)
-LS7_9;LS7_9 Public health and epidemiology
-LS7_10;LS7_10 Environment and health risks, occupational medicine
-LS7_11;LS7_11 Medical ethics
-LS8;LS8 - Evolutionary, Population and Environmental Biology: Evolution, ecology, animal behaviour ,
-LS8_1;"LS8_1 Ecology (theoretical and experimental; population, species and community level)"
-LS8_2;LS8_2 Population biology, population dynamics, population genetics
-LS8_3;LS8_3 Systems evolution, biological adaptation, phylogenetics, systematics, comparative biology
-LS8_4;LS8_4 Biodiversity, conservation biology, conservation genetics, invasion biology
-LS8_5;LS8_5 Evolutionary biology: evolutionary ecology and genetics, co-evolution
-LS8_6;LS8_6 Biogeography, macro-ecology
-LS8_7;LS8_7 Animal behaviour
-LS8_8;LS8_8 Environmental and marine biology
-LS8_9;LS8_9 Environmental toxicology at the population and ecosystems level
-LS8_10;LS8_10 Microbial ecology and evolution
-LS8_11;LS8_11 Species interactions (e.g. food-webs, symbiosis, parasitism, mutualism)
-LS9;"LS9 - Applied life Sciences and Non-Medical Biotechnology: Agricultural, animal, fishery, forestry and food sciences; biotechnology, genetic engineering, synthetic and chemical biology, industrial biosciences; environmental biotechnology and remediation"
-LS9_1;LS9_1 Applied genetic engineering, transgenic organisms, recombinant proteins,biosensors
-LS9_2;LS9_2 Synthetic biology, chemical biology and new bio-engineering concepts
-LS9_3;LS9_3 Agriculture related to animal husbandry, dairying, livestock raising
-LS9_4;LS9_4 Aquaculture, fisheries
-LS9_5;LS9_5 Agriculture related to crop production, soil biology and cultivation, applied plant biology
-LS9_6;LS9_6 Food sciences
-LS9_7;LS9_7 Forestry, biomass production (e.g. for biofuels)
-LS9_8;LS9_8 Environmental biotechnology, bioremediation, biodegradation
-LS9_9;LS9_9 Applied biotechnology (non-medical), bioreactors, applied microbiology
-LS9_10;LS9_10 Biomimetics
-LS9_11;LS9_11 Biohazards, biological containment, biosafety, biosecurity
-ACCF;ACCF - Settore Servizi bibliotecari Cesena e Forlì
-ACRA;ACRA - Settore Biblioteca centrale Ravenna
-ACRN;ACRN - Settore Biblioteca centrale Rimini
-2022;Biblioteca di Ingegneria e Architettura
-2026;"Biblioteca interdipartimentale di Agraria ""Gabriele Goidanich"""
-Organi;Organi
-CUG;Comitato Unico di Garanzia per le pari opportunità, la valorizzazione del benessere di chi lavora e contro le discriminazioni nel lavoro
-AreeAmministrative;Aree Amministrative
-ABIS-AreaBibliotecheeServizialloStudio;Area Biblioteche e Servizi allo Studio - ABIS
-Eco;Centro Internazionale di Studi Umanistici 'Umberto Eco'
-CAST;Centro di Studi Avanzati sul Turismo - CAST
-BO213;"Biblioteca Umanistica ""Ezio Raimondi"""
-biblioteche;Biblioteche
-ARPAC;ARPAC - Area Patrimonio Culturale
-4082;ARIC - Area Ricerca
-4744;Centro di Ateneo per la tutela e promozione della salute e sicurezza - Ufficio Formazione sicurezza
-SIAMOC;Società Italiana di Analisi del Movimento in Clinica
-795400;Dipartimento di Filosofia - FILO
-centri;Centri
-BUB;Biblioteca Universitaria di Bologna - BUB
+,subjectid,name,parent_id
+0,structures,Strutture,
+1,AreeAmministrative,Aree Amministrative,structures
+2,4082,ARIC - Area Ricerca,AreeAmministrative
+3,ABIS-AreaBibliotecheeServizialloStudio,Area Biblioteche e Servizi allo Studio - ABIS,AreeAmministrative
+4,ACCF,ACCF - Settore Servizi bibliotecari Cesena e Forlì,AreeAmministrative
+5,ACRA,ACRA - Settore Biblioteca centrale Ravenna,AreeAmministrative
+6,ACRN,ACRN - Settore Biblioteca centrale Rimini,AreeAmministrative
+7,ARPAC,ARPAC - Area Patrimonio Culturale,AreeAmministrative
+8,ASDD,Area Sistemi Dipartimentali e Documentali - ASDD,AreeAmministrative
+9,Organi,Organi,structures
+10,CUG,"Comitato Unico di Garanzia per le pari opportunità, la valorizzazione del benessere di chi lavora e contro le discriminazioni nel lavoro",Organi
+11,biblioteche,Biblioteche,structures
+12,2012,Biblioteca interdipartimentale di chimica,biblioteche
+13,2022,Biblioteca di Ingegneria e Architettura,biblioteche
+14,2026,"Biblioteca interdipartimentale di Agraria ""Gabriele Goidanich""",biblioteche
+15,81706,Polo Scientifico - Didattico di Rimini - Biblioteca Centralizzata,biblioteche
+16,BO213,"Biblioteca Umanistica ""Ezio Raimondi""",biblioteche
+17,BUB,Biblioteca Universitaria di Bologna - BUB,biblioteche
+18,centri,Centri,structures
+19,000220.001,Centro di Studi Linguistico-Culturali: Ricerca-Prassi-Formazione,centri
+20,000532,"Centro Interdipartimentale di Ricerca in Storia del Diritto, Filosofia e Sociologia del Diritto e Informatica Giuridica ""Augusto Gaudenzi e Guido Fassò"" - CIRSFID",centri
+21,000551,"Centro Interfacoltà di Linguistica Teorica e Applicata ""L. Heilmann"" - CILTA",centri
+22,071100,Centro Linguistico dei Poli Scientifico-Didattici della Romagna - CLIRO,centri
+23,4744,Centro di Ateneo per la tutela e promozione della salute e sicurezza - Ufficio Formazione sicurezza,centri
+24,59,Centro Inter-Bibliotecario - CIB,centri
+25,82139,Centro E-Learning d'Ateneo - CELAB,centri
+26,ARCES,"Centro di Ricerca Avanzato sui Sistemi Elettronici per l'Ingegneria dell'Informazione e delle Telecomunicazioni ""Ercole De Castro"" (ARCES)",centri
+27,CAST,Centro di Studi Avanzati sul Turismo - CAST,centri
+28,CRIFSP,Centro di Ricerca e Formazione sul Settore Pubblico - C.RI.F.S.P.,centri
+29,Eco,Centro Internazionale di Studi Umanistici 'Umberto Eco',centri
+30,SSLMIT,Scuola Superiore di Lingue Moderne per Interpreti e Traduttori,centri
+31,TAO,TAO Research Programs,centri
+32,cirsil,Centro Interuniversitario di Ricerca sulla Storia degli Insegnamenti Linguistici - CIRSIL,centri
+33,departments,Dipartimenti (fino al 16/10/2012),structures
+34,000010,Dipartimento di Matematica,departments
+35,000020,Dipartimento di Scienze Statistiche,departments
+36,000060,Dipartimento di Paleografia e Medievistica,departments
+37,000080,Dipartimento di Discipline Storiche,departments
+38,000100,Dipartimento di Musica e Spettacolo - MUSPE,departments
+39,000120,Dipartimento di Scienze Economiche,departments
+40,000150,Dipartimento di Fisica,departments
+41,000150.001,Medical Imaging Group,000150
+42,000180,Dipartimento di Protezione e Valorizzazione Agro Alimentare - DIPROVAL,departments
+43,000200,Dipartimento delle Arti Visive,departments
+44,000210,"Dipartimento di Elettronica, Informatica, Sistemistica - DEIS",departments
+45,000220,Dipartimento di Lingue e Letterature Straniere Moderne,departments
+46,000235,Dipartimento di Scienze Aziendali,departments
+47,000380,Dipartimento di Discipline Giuridiche dell'Economia e dell'Azienda,departments
+48,000390,"Dipartimento di Ingegneria delle Costruzioni Meccaniche, Nucleari, Aeronautiche e di Metallurgia - DIEM",departments
+49,000421,"Dipartimento di Ingegneria Chimica, Mineraria e delle Tecnologie Ambientali - DICMA",departments
+50,000432,Dipartimento di Discipline della Comunicazione,departments
+51,000458,Dipartimento di Archeologia,departments
+52,000470,Dipartimento di Ingegneria Elettrica - DIE,departments
+53,000474,"Dipartimento di Ingegneria delle Strutture, dei trasporti, delle acque, del rilevamento, del territorio - DISTART",departments
+54,000476,Dipartimento di Studi Linguistici e Orientali - DSLO,departments
+55,000478,Dipartimento di Storie e Metodi per la Conservazione dei Beni Culturali,departments
+56,000494,Dipartimento di Scienze Giuridiche,departments
+57,1468,Dipartimento di Architettura e Pianificazione Territoriale - DAPT,departments
+58,310,Dipartimento di Storia Antica,departments
+59,375,"Dipartimento di Ingegneria Civile, Ambientale e dei Materiali - DICAM",departments
+60,490,"Dipartimento di Studi Interdisciplinari su Traduzione, Lingue e Culture",departments
+61,50,Dipartimento di Filologia Classica e Medioevale,departments
+62,90,"Dipartimento di Politica, Istituzioni, Storia",departments
+63,MC,Dipartimento di Medicina Clinica,departments
+64,MT,Dipartimento di Matematica per le Scienze Economiche e Sociali — MATEMATES,departments
+65,departments2013,Dipartimenti,structures
+66,795400,Dipartimento di Filosofia - FILO,departments2013
+67,951,Dipartimento di Architettura - DA,departments2013
+68,952,Dipartimento Delle Arti - DARvipem,departments2013
+69,952-1,Dipartimento Delle Arti - DAR,departments2013
+70,953,"Dipartimento di Chimica ""Giacomo Ciamician"" - CHIM",departments2013
+71,954,Dipartimento di Farmacia e Biotecnologie - FaBiT,departments2013
+72,955,Dipartimento di Filologia classica e Italianistica - FICLIT,departments2013
+73,956,Dipartimento di Filosofia e Comunicazione - FILCOM,departments2013
+74,957,Dipartimento di Fisica e Astronomia - DIFA,departments2013
+75,958,Dipartimento di Informatica - Scienza e Ingegneria - DISI,departments2013
+76,959,"Dipartimento di Ingegneria civile, chimica, ambientale e dei Materiali - DICAM",departments2013
+77,960,"Dipartimento di Ingegneria dell' Energia elettrica e dell'Informazione ""Guglielmo Marconi"" - DEI",departments2013
+78,961,Dipartimento di Ingegneria industriale - DIN,departments2013
+79,962,"Dipartimento di Lingue, Letterature e Culture moderne - LILEC",departments2013
+80,963,Dipartimento di Matematica - MAT,departments2013
+81,964,"Dipartimento di Medicina specialistica, diagnostica e sperimentale - DIMES",departments2013
+82,965,Dipartimento di Psicologia - PSI,departments2013
+83,966,Dipartimento di Scienze agrarie - DipSA,departments2013
+84,967,Dipartimento di Scienze aziendali - DiSA,departments2013
+85,968,"Dipartimento di Scienze biologiche, geologiche e ambientali - BiGeA",departments2013
+86,969,Dipartimento di Scienze biomediche e neuromotorie - DIBINEM,departments2013
+87,970,"Dipartimento di Scienze dell’Educazione ""Giovanni Maria Bertin"" - EDU",departments2013
+88,971,Dipartimento di Scienze e Tecnologie agro-alimentari - DISTAL,departments2013
+89,972,"Dipartimento di Chimica industriale ""Toso Montanari"" - CHIMIND",departments2013
+90,973,Dipartimento di Scienze economiche - DSE,departments2013
+91,974,Dipartimento di Scienze giuridiche - DSG,departments2013
+92,975,Dipartimento di Scienze mediche e chirurgiche - DIMEC,departments2013
+93,976,Dipartimento di Scienze mediche veterinarie - DIMEVET,departments2013
+94,977,Dipartimento di Scienze per la Qualità della Vita - QUVI,departments2013
+95,978,Dipartimento di Scienze politiche e sociali – SPS,departments2013
+96,979,"Dipartimento di Scienze statistiche ""Paolo Fortunati"" - STAT",departments2013
+97,980,Dipartimento di Sociologia e Diritto dell’Economia - SDE,departments2013
+98,981,Dipartimento di Storia Culture Civiltà - DiSCi,departments2013
+99,982,Dipartimento dei Beni culturali - DBC,departments2013
+100,983,Dipartimento di Interpretazione e Traduzione - DIT,departments2013
+101,sistemi,Sistemi,structures
+102,75500,Sistema Bibliotecario d'Ateneo - SBA,sistemi
+103,socsci,Società Scientifiche,structures
+104,SIAMOC,Società Italiana di Analisi del Movimento in Clinica,socsci
+105,gaas,GAAS,socsci
+106,sis,Società Italiana di Statistica,socsci
+107,subjects,Settori scientifico-disciplinari,
+108,old_subjects,Settori Scientifico Disciplinari e ERC Panels prima del 2024 (dismessi),subjects
+109,AGR,Area 07 - Scienze agrarie e veterinarie,old_subjects
+110,AGR-01,"AGRI-01/A Economia agraria, alimentare ed estimo rurale",AGR
+111,AGR-02,AGRI-02/A Agronomia e coltivazioni erbacee,AGR
+112,AGR-03,AGRI-03/A Arboricoltura generale e coltivazioni arboree,AGR
+113,AGR-04,AGRI-02/B Orticoltura e floricoltura,AGR
+114,AGR-05,"AGRI-03/B Selvicoltura, pianificazione ed ecologia forestale",AGR
+115,AGR-06,AGRI-03/C Tecnologia del legno e utilizzazioni forestali,AGR
+116,AGR-07,AGRI-06/A Genetica agraria,AGR
+117,AGR-08,AGRI-04/A Idraulica agraria e sistemazioni idraulico-forestali,AGR
+118,AGR-09,AGRI-04/B Meccanica agraria,AGR
+119,AGR-10,AGRI-04/C Costruzioni rurali e territorio agroforestale,AGR
+120,AGR-11,AGRI-05/A Entomologia generale e applicata,AGR
+121,AGR-12,AGRI-05/B Patologia vegetale,AGR
+122,AGR-13,AGRI-06/B Chimica agraria,AGR
+123,AGR-14,AGRI-06/C Pedologia,AGR
+124,AGR-15,AGRI-07/A Scienze e tecnologie alimentari,AGR
+125,AGR-16,"AGRI-08/A Microbiologia agraria, alimentare e ambientale",AGR
+126,AGR-17,AGRI-09/A Zootecnia generale e miglioramento genetico,AGR
+127,AGR-18,AGRI-09/B Nutrizione e alimentazione animale,AGR
+128,AGR-19,AGRI-09/C Zootecnia speciale,AGR
+129,AGR-20,AGRI-09/D Zoocolture,AGR
+130,VET-01,MVET-01/A Anatomia veterinaria,AGR
+131,VET-02,MVET-01/B Fisiologia veterinaria,AGR
+132,VET-03,MVET-02/A Patologia generale e anatomia patologica veterinaria,AGR
+133,VET-04,MVET-02/B Ispezione degli alimenti di origine animale,AGR
+134,VET-05,MVET-03/A Malattie infettive degli animali,AGR
+135,VET-06,MVET-03/B Parassitologia e malattie parassitarie degli animali e dell'uomo,AGR
+136,VET-07,MVET-04/A Farmacologia e tossicologia veterinaria,AGR
+137,VET-08,MVET-04/B Clinica medica veterinaria,AGR
+138,VET-09,MVET-05/A Clinica chirurgica veterinaria,AGR
+139,VET-10,"MVET-05/B Clinica ostetrica, ginecologica, andrologica e neonatologia veterinaria",AGR
+140,BIO,Area 05 - Scienze biologiche,old_subjects
+141,BIO-01,BIOS-01/A Botanica generale,BIO
+142,BIO-02,BIOS-01/B Botanica sistematica,BIO
+143,BIO-03,BIOS-01/C Botanica ambientale e applicata,BIO
+144,BIO-04,BIOS-02/A Fisiologia vegetale,BIO
+145,BIO-05,BIOS-03/A Zoologia,BIO
+146,BIO-06,"BIOS-04/A Anatomia, biologia cellulare e biologia dello sviluppo comparate",BIO
+147,BIO-07,BIOS-05/A Ecologia,BIO
+148,BIO-08,BIOS-03/B Antropologia,BIO
+149,BIO-09,BIOS-06/A Fisiologia,BIO
+150,BIO-10,BIOS-07/A Biochimica,BIO
+151,BIO-11,BIOS-08/A Biologia molecolare,BIO
+152,BIO-12,BIOS-09/A Biochimica clinica e biologia molecolare clinica,BIO
+153,BIO-13,BIOS-10/A Biologia cellulare e applicata,BIO
+154,BIO-14,BIOS-11/A Farmacologia,BIO
+155,BIO-15,BIOS-01/D Biologia farmaceutica,BIO
+156,BIO-16,BIOS-12/A Anatomia umana,BIO
+157,BIO-17,BIOS-13/A Istologia ed embriologia umana,BIO
+158,BIO-18,BIOS-14/A Genetica,BIO
+159,BIO-19,BIOS-15/A Microbiologia,BIO
+160,CHIM,Area 03 - Scienze chimiche,old_subjects
+161,CHIM-01,CHEM-01/A Chimica analitica,CHIM
+162,CHIM-02,CHEM-02/A Chimica fisica,CHIM
+163,CHIM-03,CHEM-03/A Chimica generale e inorganica,CHIM
+164,CHIM-04,CHEM-04/A Chimica industriale,CHIM
+165,CHIM-05,CHIM/05 Scienza e tecnologia dei materiali polimerici,CHIM
+166,CHIM-06,CHEM-05/A Chimica organica,CHIM
+167,CHIM-07,CHEM-06/A Fondamenti chimici delle tecnologie,CHIM
+168,CHIM-08,CHEM-07/A Chimica farmaceutica,CHIM
+169,CHIM-09,"CHEM-08/A Tecnologia, socioeconomia e normativa dei medicinali e dei prodotti per il benessere e per la salute",CHIM
+170,CHIM-10,CHEM-07/B Chimica degli alimenti,CHIM
+171,CHIM-11,CHEM-07/C Chimica e biotecnologia delle fermentazioni,CHIM
+172,CHIM-12,CHEM-01/B Chimica dell'ambiente e dei beni culturali,CHIM
+173,FIS,Area 02 - Scienze fisiche,old_subjects
+174,FIS-01,PHYS-01/A Fisica sperimentale delle interazioni fondamentali e applicazioni,FIS
+175,FIS-01,PHYS-03/A Fisica sperimentale della materia e applicazioni,FIS
+176,FIS-02,"PHYS-02/A Fisica teorica delle interazioni fondamentali, modelli, metodi matematici e applicazioni",FIS
+177,FIS-02,"PHYS-04/A Fisica teorica della materia, modelli, metodi matematici e applicazioni",FIS
+178,FIS-03,FIS/03 Fisica della materia,FIS
+179,FIS-04,FIS/04 Fisica nucleare e subnucleare,FIS
+180,FIS-05,"PHYS-05/A Astrofisica, cosmologia e scienza dello spazio",FIS
+181,FIS-06,"PHYS-05/B Fisica del sistema Terra, dei pianeti, dello spazio e del clima",FIS
+182,FIS-07,"PHYS-06/A Fisica per le scienze della vita, l'ambiente e i beni culturali",FIS
+183,FIS-08,PHYS-06/B Didattica e storia della fisica,FIS
+184,GEO,Area 04 - Scienze della terra,old_subjects
+185,GEO-01,GEOS-02/A Paleontologia e paleoecologia,GEO
+186,GEO-02,GEOS-02/B Geologia stratigrafica e sedimentologia,GEO
+187,GEO-03,GEOS-02/C Geologia strutturale e tettonica,GEO
+188,GEO-04,GEOS-03/A Geografia fisica e geomorfologia,GEO
+189,GEO-05,GEOS-03/B Geologia applicata,GEO
+190,GEO-06,GEOS-01/A Mineralogia,GEO
+191,GEO-07,GEOS-01/B Petrologia,GEO
+192,GEO-08,GEOS-01/C Geochimica e vulcanologia,GEO
+193,GEO-09,GEOS-01/D Georisorse minerarie e applicazioni mineralogico-petrografiche per l'ambiente e per i beni culturali,GEO
+194,GEO-10,GEOS-04/A Geofisica della Terra solida,GEO
+195,GEO-11,GEOS-04/B Geofisica applicata,GEO
+196,GEO-12,"GEOS-04/C Oceanografia, meteorologia e climatologia",GEO
+197,ICAR,Area 08 - Ingegneria civile e Architettura,old_subjects
+198,ICAR-01,CEAR-01/A Idraulica,ICAR
+199,ICAR-02,CEAR-01/B Costruzioni idrauliche e marittime e idrologia,ICAR
+200,ICAR-03,CEAR-02/A Ingegneria sanitaria-ambientale,ICAR
+201,ICAR-04,"CEAR-03/A Strade, ferrovie e aeroporti",ICAR
+202,ICAR-05,CEAR-03/B Trasporti,ICAR
+203,ICAR-06,CEAR-04/A Geomatica,ICAR
+204,ICAR-07,CEAR-05/A Geotecnica,ICAR
+205,ICAR-08,CEAR-06/A Scienza delle costruzioni,ICAR
+206,ICAR-09,CEAR-07/A Tecnica delle costruzioni,ICAR
+207,ICAR-10,CEAR-08/A Architettura tecnica,ICAR
+208,ICAR-11,CEAR-08/B Produzione e gestione dell'ambiente costruito,ICAR
+209,ICAR-12,CEAR-08/C Progettazione tecnologica e ambientale dell'architettura,ICAR
+210,ICAR-13,CEAR-08/D Design,ICAR
+211,ICAR-14,CEAR-09/A Composizione architettonica e urbana,ICAR
+212,ICAR-15,CEAR-09/B Architettura del paesaggio,ICAR
+213,ICAR-16,CEAR-09/C Architettura degli interni e allestimento,ICAR
+214,ICAR-17,CEAR-10/A Disegno,ICAR
+215,ICAR-18,CEAR-11/A Storia dell'architettura,ICAR
+216,ICAR-19,CEAR-11/B Restauro dell'architettura,ICAR
+217,ICAR-20,CEAR-12/A Tecnica e pianificazione urbanistica,ICAR
+218,ICAR-21,CEAR-12/B Urbanistica,ICAR
+219,ICAR-22,CEAR-03/C Estimo e valutazione,ICAR
+220,ING-IND,Area 09 - Ingegneria industriale e dell'informazione,old_subjects
+221,ING-IND-01,IIND-01/A Architettura navale,ING-IND
+222,ING-IND-02,IIND-01/B Costruzioni e impianti navali,ING-IND
+223,ING-IND-03,IIND-01/C Meccanica del volo,ING-IND
+224,ING-IND-04,IIND-01/D Costruzioni e strutture aerospaziali,ING-IND
+225,ING-IND-05,IIND-01/E Impianti e sistemi aerospaziali,ING-IND
+226,ING-IND-06,IIND-01/F Fluidodinamica,ING-IND
+227,ING-IND-07,IIND-01/G Propulsione aerospaziale,ING-IND
+228,ING-IND-08,IIND-06/A Macchine a fluido,ING-IND
+229,ING-IND-09,IIND-06/B Sistemi per l'energia e l'ambiente,ING-IND
+230,ING-IND-10,IIND-07/A Fisica tecnica industriale,ING-IND
+231,ING-IND-11,IIND-07/B Fisica tecnica ambientale,ING-IND
+232,ING-IND-12,IMIS-01/A Misure meccaniche e termiche,ING-IND
+233,ING-IND-13,IIND-02/A Meccanica applicata alle macchine,ING-IND
+234,ING-IND-14,IIND-03/A Progettazione meccanica e costruzione di macchine,ING-IND
+235,ING-IND-15,IIND-03/B Disegno e metodi dell'ingegneria industriale,ING-IND
+236,ING-IND-16,IIND-04/A Tecnologie e sistemi di lavorazione,ING-IND
+237,ING-IND-17,IIND-05/A Impianti industriali meccanici,ING-IND
+238,ING-IND-18,IIND-07/C Fisica dei reattori nucleari,ING-IND
+239,ING-IND-19,IIND-07/D Impianti nucleari,ING-IND
+240,ING-IND-20,IIND-07/E Misure e strumentazione nucleari,ING-IND
+241,ING-IND-21,IIND-03/C Metallurgia,ING-IND
+242,ING-IND-22,IMAT-01/A Scienza e tecnologia dei materiali,ING-IND
+243,ING-IND-23,ICHI-01/A Chimica fisica applicata,ING-IND
+244,ING-IND-24,ICHI-01/B Principi di ingegneria chimica,ING-IND
+245,ING-IND-25,ICHI-02/A Impianti chimici,ING-IND
+246,ING-IND-26,ICHI-01/C Teoria dello sviluppo dei processi chimici,ING-IND
+247,ING-IND-27,ICHI-02/B Chimica industriale tecnologica,ING-IND
+248,ING-IND-28,CEAR-02/B Ingegneria e sicurezza degli scavi,ING-IND
+249,ING-IND-29,CEAR-02/C Ingegneria delle materie prime,ING-IND
+250,ING-IND-30,CEAR-02/D Idrocarburi e fluidi nel sottosuolo,ING-IND
+251,ING-IND-31,IIET-01/A Elettrotecnica,ING-IND
+252,ING-IND-32,"IIND-08/A Convertitori, macchine e azionamenti elettrici",ING-IND
+253,ING-IND-33,IIND-08/B Sistemi elettrici per l'energia,ING-IND
+254,ING-IND-34,ING-IND/34 Bioingegneria industriale,ING-IND
+255,ING-IND-35,IEGE-01/A Ingegneria economico-gestionale,ING-IND
+256,ING-INF-01,IINF-01/A Elettronica,ING-IND
+257,ING-INF-02,IINF-02/A Campi elettromagnetici,ING-IND
+258,ING-INF-03,IINF-03/A Telecomunicazioni,ING-IND
+259,ING-INF-04,IINF-04/A Automatica,ING-IND
+260,ING-INF-05,IINF-05/A Sistemi di elaborazione delle informazioni,ING-IND
+261,ING-INF-06,IBIO-01/A Bioingegneria,ING-IND
+262,ING-INF-07,IMIS-01/B Misure elettriche ed elettroniche,ING-IND
+263,IUS,Area 12 - Scienze giuridiche,old_subjects
+264,IUS-01,GIUR-01/A Diritto privato,IUS
+265,IUS-02,GIUR-11/A Diritto privato comparato,IUS
+266,IUS-03,GIUR-03/B Diritto agrario e alimentare,IUS
+267,IUS-04,GIUR-02/A Diritto commerciale,IUS
+268,IUS-05,GIUR-03/A Diritto dell'economia,IUS
+269,IUS-06,GIUR-02/B Diritto della navigazione e dei trasporti,IUS
+270,IUS-07,GIUR-04/A Diritto del lavoro,IUS
+271,IUS-08,GIUR-05/A Diritto costituzionale e pubblico,IUS
+272,IUS-09,IUS/09 Istituzioni di diritto pubblico,IUS
+273,IUS-10,GIUR-06/A Diritto amministrativo e pubblico,IUS
+274,IUS-11,GIUR-07/A Diritto e religione,IUS
+275,IUS-12,GIUR-08/A Diritto tributario,IUS
+276,IUS-13,GIUR-09/A Diritto internazionale,IUS
+277,IUS-14,GIUR-10/A Diritto dell'Unione europea,IUS
+278,IUS-15,GIUR-12/A Diritto processuale civile,IUS
+279,IUS-16,GIUR-13/A Diritto processuale penale,IUS
+280,IUS-17,GIUR-14/A Diritto penale,IUS
+281,IUS-18,GIUR-15/A Diritto romano e fondamenti del diritto europeo,IUS
+282,IUS-19,GIUR-16/A Storia del diritto medievale e moderno,IUS
+283,IUS-20,GIUR-17/A Filosofia del diritto,IUS
+284,IUS-21,GIUR-11/B Diritto pubblico comparato,IUS
+285,L-ANT,"Area 10 - Scienze dell'antichità, filologico-letterarie e storico-artistiche",old_subjects
+286,L-ANT-01,ARCH-01/A Preistoria e protostoria,L-ANT
+287,L-ANT-02,STAN-01/A Storia greca,L-ANT
+288,L-ANT-03,STAN-01/B Storia romana,L-ANT
+289,L-ANT-04,ARCH-01/B Numismatica,L-ANT
+290,L-ANT-05,FICP-01/C Papirologia,L-ANT
+291,L-ANT-06,ARCH-01/C Civiltà dell'Italia preromana ed etruscologia,L-ANT
+292,L-ANT-07,ARCH-01/D Archeologia classica,L-ANT
+293,L-ANT-08,"ARCH-01/E Archeologia cristiana, tardoantica e medievale",L-ANT
+294,L-ANT-09,ARCH-01/F Topografia antica,L-ANT
+295,L-ANT-10,ARCH-01/G Metodologie della ricerca archeologica,L-ANT
+296,L-ART-01,ARTE-01/A Storia dell'arte medievale,L-ANT
+297,L-ART-02,ARTE-01/B Storia dell'arte moderna,L-ANT
+298,L-ART-03,ARTE-01/C Storia dell'arte contemporanea,L-ANT
+299,L-ART-04,ARTE-01/D Museologia e critica artistica e del restauro,L-ANT
+300,L-ART-05,PEMM-01/A Discipline dello spettacolo,L-ANT
+301,L-ART-06,"PEMM-01/B Cinema, fotografia, radio, televisione e media digitali",L-ANT
+302,L-ART-07,PEMM-01/C Musicologia e storia della musica,L-ANT
+303,L-ART-08,PEMM-01/D Etnomusicologia,L-ANT
+304,L-FIL-LET-01,HELL-01/A Filologia e civiltà dell'Egeo e del Mediterraneo preclassico,L-ANT
+305,L-FIL-LET-02,HELL-01/B Lingua e letteratura greca,L-ANT
+306,L-FIL-LET-03,"L-FIL-LET/03 Filologia italica, illirica, celtica",L-ANT
+307,L-FIL-LET-04,LATI-01/A Lingua e letteratura latina,L-ANT
+308,L-FIL-LET-05,FICP-01/A Filologia greca e latina,L-ANT
+309,L-FIL-LET-06,FICP-01/B Letteratura cristiana antica,L-ANT
+310,L-FIL-LET-07,HELL-01/C Civiltà bizantina,L-ANT
+311,L-FIL-LET-08,FLMR-01/A Letteratura latina medievale e umanistica,L-ANT
+312,L-FIL-LET-09,FLMR-01/B Filologia e linguistica romanza,L-ANT
+313,L-FIL-LET-10,ITAL-01/A Letteratura italiana,L-ANT
+314,L-FIL-LET-11,LICO-01/A Letteratura italiana contemporanea,L-ANT
+315,L-FIL-LET-12,LIFI-01/A Linguistica italiana,L-ANT
+316,L-FIL-LET-13,LIFI-01/B Filologia della letteratura italiana,L-ANT
+317,L-FIL-LET-14,COMP-01/A Critica letteraria e letterature comparate,L-ANT
+318,L-FIL-LET-15,GERM-01/A Filologia e linguistica germanica,L-ANT
+319,L-LIN-01,GLOT-01/A Glottologia e linguistica,L-ANT
+320,L-LIN-02,GLOT-01/B Didattica delle lingue moderne,L-ANT
+321,L-LIN-03,FRAN-01/A Letteratura francese,L-ANT
+322,L-LIN-04,"FRAN-01/B Lingua, traduzione e linguistica francese",L-ANT
+323,L-LIN-05,SPAN-01/A Letteratura spagnola,L-ANT
+324,L-LIN-06,SPAN-01/B Lingua e letterature ispanoamericane,L-ANT
+325,L-LIN-07,"SPAN-01/C Lingua, traduzione e linguistica spagnola",L-ANT
+326,L-LIN-08,"FLMR-01/C Letterature portoghese, brasiliana e di espressione lusofona",L-ANT
+327,L-LIN-09,"FLMR-01/D Lingua, traduzione e linguistica portoghese / brasiliana",L-ANT
+328,L-LIN-10,ANGL-01/A Letteratura inglese,L-ANT
+329,L-LIN-11,ANGL-01/B Letterature anglo-americane,L-ANT
+330,L-LIN-12,"ANGL-01/C Lingua, traduzione e linguistica inglese",L-ANT
+331,L-LIN-13,GERM-01/B Letteratura tedesca,L-ANT
+332,L-LIN-14,"GERM-01/C Lingua, traduzione e linguistica tedesca",L-ANT
+333,L-LIN-15,GERM-01/D Lingue e letterature nordiche,L-ANT
+334,L-LIN-16,GERM-01/E Lingua e letteratura nederlandese,L-ANT
+335,L-LIN-17,FLMR-01/E Lingua e letteratura romena,L-ANT
+336,L-LIN-18,GLOT-01/C Lingua e letteratura albanese,L-ANT
+337,L-LIN-19,GLOT-01/D Filologia ugro-finnica,L-ANT
+338,L-LIN-20,HELL-01/D Lingua e letteratura neogreca,L-ANT
+339,L-LIN-21,SLAV-01/A Slavistica,L-ANT
+340,L-OR-01,STAA-01/A Storia dell'Asia occidentale e del Mediterraneo orientale antichi,L-ANT
+341,L-OR-02,STAA-01/B Egittologia e civiltà copta,L-ANT
+342,L-OR-03,STAA-01/C Assiriologia,L-ANT
+343,L-OR-04,STAA-01/D Anatolistica,L-ANT
+344,L-OR-05,STAA-01/E Archeologia e storia dell'arte dell'Asia occidentale e del Mediterraneo orientale antichi,L-ANT
+345,L-OR-06,STAA-01/F Archeologia fenicio-punica,L-ANT
+346,L-OR-07,STAA-01/G Semitistica - lingue e letterature dell'Etiopia,L-ANT
+347,L-OR-08,STAA-01/H Ebraico,L-ANT
+348,L-OR-09,STAA-01/I Lingue e letterature dell'Africa,L-ANT
+349,L-OR-10,STAA-01/J Storia dei paesi islamici,L-ANT
+350,L-OR-11,STAA-01/K Archeologia e storia dell'arte musulmana,L-ANT
+351,L-OR-12,STAA-01/L Lingua e letteratura araba,L-ANT
+352,L-OR-13,"STAA-01/M Armenistica, caucasologia, mongolistica e turcologia",L-ANT
+353,L-OR-14,"STAA-01/N Filologia, religioni e storia dell'Iran",L-ANT
+354,L-OR-15,STAA-01/O Lingua e letteratura neopersiana e storia dell'Iran in epoca islamica,L-ANT
+355,L-OR-16,ASIA-01/A Archeologia e storia dell'arte dell'Asia centrale e dell'India,L-ANT
+356,L-OR-17,"ASIA-01/B Storia, religioni e filosofie dell'Asia meridionale e centrale",L-ANT
+357,L-OR-18,ASIA-01/C Indologia e tibetologia,L-ANT
+358,L-OR-19,ASIA-01/D Lingue e letterature moderne del subcontinente indiano,L-ANT
+359,L-OR-20,"ASIA-01/E Archeologia, storia dell'arte, religioni e filosofie dell'Asia orientale e sud-orientale",L-ANT
+360,L-OR-21,ASIA-01/F Lingue e letterature della Cina e dell'Asia sud-orientale,L-ANT
+361,L-OR-22,"ASIA-01/G Lingua e letteratura del Giappone, lingua e letteratura della Corea",L-ANT
+362,L-OR-23,ASIA-01/H Storia dell'Asia orientale e sud-orientale,L-ANT
+363,LS1,"LS1 - Molecular and Structural Biology and Biochemistry: Molecular synthesis, modification and interaction, biochemistry, biophysics, structural biology, metabolism, signal transduction",old_subjects
+364,LS1_1,LS1_1 Molecular interactions,LS1
+365,LS1_10,LS1_10 Structural biology (NMR),LS1
+366,LS1_11,LS1_11 Biochemistry and molecular mechanisms of signal transduction,LS1
+367,LS1_2,LS1_2 General biochemistry and metabolism,LS1
+368,LS1_3,"LS1_3 DNA synthesis, modification, repair, recombination and degradation",LS1
+369,LS1_4,"LS1_4 RNA synthesis, processing, modification and degradation",LS1
+370,LS1_5,"LS1_5 Protein synthesis, modification and turnover",LS1
+371,LS1_6,"LS1_6 Lipid synthesis, modification and turnover",LS1
+372,LS1_7,"LS1_7 Carbohydrate synthesis, modification and turnover",LS1
+373,LS1_8,"LS1_8 Biophysics (e.g. transport mechanisms, bioenergetics, fluorescence)",LS1
+374,LS1_9,LS1_9 Structural biology (crystallography and EM),LS1
+375,LS2,"LS2 - Genetics, Genomics, Bioinformatics and Systems Biology: Molecular and population genetics, genomics, transcriptomics, proteomics, metabolomics, bioinformatics, computational biology, biostatistics, biological modelling and simulation, systems biolog",old_subjects
+376,LS2_1,"LS2_1 Genomics, comparative genomics, functional genomics",LS2
+377,LS2_10,LS2_10 Bioinformatics,LS2
+378,LS2_11,LS2_11 Computational biology,LS2
+379,LS2_12,LS2_12 Biostatistics,LS2
+380,LS2_13,LS2_13 Systems biology,LS2
+381,LS2_14,"LS2_14 Biological systems analysis, modelling and simulation",LS2
+382,LS2_2,LS2_2 Transcriptomics,LS2
+383,LS2_3,LS2_3 Proteomics,LS2
+384,LS2_4,LS2_4 Metabolomics,LS2
+385,LS2_5,LS2_5 Glycomics,LS2
+386,LS2_6,"LS2_6 Molecular genetics, reverse genetics and RNAi",LS2
+387,LS2_7,LS2_7 Quantitative genetics,LS2
+388,LS2_8,LS2_8 Epigenetics and gene regulation,LS2
+389,LS2_9,LS2_9 Genetic epidemiology,LS2
+390,LS3,"LS3 - Cellular and Developmental Biology: Cell biology, cell physiology, signal transduction, organogenesis, developmental genetics, pattern formation in plants and animals, stem cell biology",old_subjects
+391,LS3_1,LS3_1 Morphology and functional imaging of cells,LS3
+392,LS3_10,"LS3_10 Development, developmental genetics, pattern formation and embryology in plants",LS3
+393,LS3_11,LS3_11 Cell genetics,LS3
+394,LS3_12,LS3_12 Stem cell biology,LS3
+395,LS3_2,LS3_2 Cell biology and molecular transport mechanisms,LS3
+396,LS3_3,LS3_3 Cell cycle and division,LS3
+397,LS3_4,LS3_4 Apoptosis,LS3
+398,LS3_5,"LS3_5 Cell differentiation, physiology and dynamics",LS3
+399,LS3_6,LS3_6 Organelle biology,LS3
+400,LS3_7,LS3_7 Cell signalling and cellular interactions,LS3
+401,LS3_8,LS3_8 Signal transduction,LS3
+402,LS3_9,"LS3_9 Development, developmental genetics, pattern formation and embryology in animals",LS3
+403,LS4,"LS4 - Physiology, Pathophysiology and Endocrinology: Organ physiology, pathophysiology, endocrinology, metabolism, ageing, tumorigenesis, cardiovascular disease, metabolic syndrome",old_subjects
+404,LS4_1,LS4_1 Organ physiology and pathophysiology,LS4
+405,LS4_2,LS4_2 Comparative physiology and pathophysiology,LS4
+406,LS4_3,LS4_3 Endocrinology,LS4
+407,LS4_4,LS4_4 Ageing,LS4
+408,LS4_5,"LS4_5 Metabolism, biological basis of metabolism related disorders",LS4
+409,LS4_6,LS4_6 Cancer and its biological basis,LS4
+410,LS4_7,LS4_7 Cardiovascular diseases,LS4
+411,LS4_8,"LS4_8 Non-communicable diseases (except for neural/psychiatric, immunity-related, metabolism-related disorders, cancer and cardiovascular diseases)",LS4
+412,LS5,"LS5 - Neurosciences and Neural Disorders: Neurobiology, neuroanatomy, neurophysiology, neurochemistry, neuropharmacology, neuroimaging, systems neuroscience, neurological a nd psychiatric disorders",old_subjects
+413,LS5_1,LS5_1 Neuroanatomy and neurophysiology,LS5
+414,LS5_10,LS5_10 Neuroimaging and computational neuroscience,LS5
+415,LS5_11,"LS5_11 Neurological disorders (e.g. Alzheimer’s disease, Huntington’s disease, Parkinson’s disease)",LS5
+416,LS5_12,"LS5_12 Psychiatric disorders (e.g. schizophrenia, autism, Tourette’s syndrome, obsessive compulsive disorder, depression, bipolar disorder, attention deficit hyperactivity disorder)",LS5
+417,LS5_2,LS5_2 Molecular and cellular neuroscience,LS5
+418,LS5_3,LS5_3 Neurochemistry and neuropharmacology,LS5
+419,LS5_4,"LS5_4 Sensory systems (e.g. visual system, auditory system)",LS5
+420,LS5_5,LS5_5 Mechanisms of pain,LS5
+421,LS5_6,LS5_6 Developmental neurobiology,LS5
+422,LS5_7,"LS5_7 Cognition (e.g. learning, memory, emotions, speech)",LS5
+423,LS5_8,"LS5_8 Behavioural neuroscience (e.g. sleep, consciousness, handedness)",LS5
+424,LS5_9,LS5_9 Systems neuroscience,LS5
+425,LS6,"LS6 - Immunity and Infection: The immune system and related disorders, infectious agents and diseases, prevention and treatment of infection",old_subjects
+426,LS6_1,LS6_1 Innate immunity and inflammation,LS6
+427,LS6_10,LS6_10 Parasitology,LS6
+428,LS6_11,"LS6_11 Prevention and treatment of infection by pathogens (e.g. vaccination, antibiotics, fungicide)",LS6
+429,LS6_12,LS6_12 Biological basis of immunity related disorders (e.g. autoimmunity),LS6
+430,LS6_13,LS6_13 Veterinary medicine and infectious diseases in animals,LS6
+431,LS6_2,LS6_2 Adaptive immunity,LS6
+432,LS6_3,LS6_3 Phagocytosis and cellular immunity,LS6
+433,LS6_4,LS6_4 Immunosignalling,LS6
+434,LS6_5,LS6_5 Immunological memory and tolerance,LS6
+435,LS6_6,LS6_6 Immunogenetics,LS6
+436,LS6_7,LS6_7 Microbiology,LS6
+437,LS6_8,LS6_8 Virology,LS6
+438,LS6_9,LS6_9 Bacteriology,LS6
+439,LS7,"LS7 - Diagnostic Tools, Therapies and Public Health: Aetiology, diagnosis and treatment of disease, public health, epidemiology, pharmacology, clinical medicine, regenerative medicine, medical ethics",old_subjects
+440,LS7_1,LS7_1 Medical engineering and technology,LS7
+441,LS7_10,"LS7_10 Environment and health risks, occupational medicine",LS7
+442,LS7_11,LS7_11 Medical ethics,LS7
+443,LS7_2,"LS7_2 Diagnostic tools (e.g. genetic, imaging)",LS7
+444,LS7_3,"LS7_3 Pharmacology, pharmacogenomics, drug discovery and design, drug therapy",LS7
+445,LS7_4,LS7_4 Analgesia and Surgery,LS7
+446,LS7_5,LS7_5 Toxicology,LS7
+447,LS7_6,"LS7_6 Gene therapy, cell therapy, regenerative medicine",LS7
+448,LS7_7,LS7_7 Radiation therapy,LS7
+449,LS7_8,"LS7_8 Health services, health care research metabolism-related disorders, cancer and cardiovascular diseases)",LS7
+450,LS7_9,LS7_9 Public health and epidemiology,LS7
+451,LS8,"LS8 - Evolutionary, Population and Environmental Biology: Evolution, ecology, animal behaviour ,",old_subjects
+452,LS8_1,"LS8_1 Ecology (theoretical and experimental; population, species and community level)",LS8
+453,LS8_10,LS8_10 Microbial ecology and evolution,LS8
+454,LS8_11,"LS8_11 Species interactions (e.g. food-webs, symbiosis, parasitism, mutualism)",LS8
+455,LS8_2,"LS8_2 Population biology, population dynamics, population genetics",LS8
+456,LS8_3,"LS8_3 Systems evolution, biological adaptation, phylogenetics, systematics, comparative biology",LS8
+457,LS8_4,"LS8_4 Biodiversity, conservation biology, conservation genetics, invasion biology",LS8
+458,LS8_5,"LS8_5 Evolutionary biology: evolutionary ecology and genetics, co-evolution",LS8
+459,LS8_6,"LS8_6 Biogeography, macro-ecology",LS8
+460,LS8_7,LS8_7 Animal behaviour,LS8
+461,LS8_8,LS8_8 Environmental and marine biology,LS8
+462,LS8_9,LS8_9 Environmental toxicology at the population and ecosystems level,LS8
+463,LS9,"LS9 - Applied life Sciences and Non-Medical Biotechnology: Agricultural, animal, fishery, forestry and food sciences; biotechnology, genetic engineering, synthetic and chemical biology, industrial biosciences; environmental biotechnology and remediation",old_subjects
+464,LS9_1,"LS9_1 Applied genetic engineering, transgenic organisms, recombinant proteins,biosensors",LS9
+465,LS9_10,LS9_10 Biomimetics,LS9
+466,LS9_11,"LS9_11 Biohazards, biological containment, biosafety, biosecurity",LS9
+467,LS9_2,"LS9_2 Synthetic biology, chemical biology and new bio-engineering concepts",LS9
+468,LS9_3,"LS9_3 Agriculture related to animal husbandry, dairying, livestock raising",LS9
+469,LS9_4,"LS9_4 Aquaculture, fisheries",LS9
+470,LS9_5,"LS9_5 Agriculture related to crop production, soil biology and cultivation, applied plant biology",LS9
+471,LS9_6,LS9_6 Food sciences,LS9
+472,LS9_7,"LS9_7 Forestry, biomass production (e.g. for biofuels)",LS9
+473,LS9_8,"LS9_8 Environmental biotechnology, bioremediation, biodegradation",LS9
+474,LS9_9,"LS9_9 Applied biotechnology (non-medical), bioreactors, applied microbiology",LS9
+475,M-STO,"Area 11 - Scienze storiche, filosofiche, pedagogiche e psicologiche",old_subjects
+476,M-DEA-01,SDEA-01/A Discipline demoetnoantropologiche,M-STO
+477,M-EDF-01,MEDF-01/A Metodi e didattiche delle attività motorie,M-STO
+478,M-EDF-02,MEDF-01/B Metodi e didattiche delle attività sportive,M-STO
+479,M-FIL-01,PHIL-01/A Filosofia teoretica,M-STO
+480,M-FIL-02,PHIL-02/A Logica e filosofia della scienza,M-STO
+481,M-FIL-03,PHIL-03/A Filosofia morale,M-STO
+482,M-FIL-04,PHIL-04/A Estetica,M-STO
+483,M-FIL-05,PHIL-04/B Filosofia e teoria dei linguaggi,M-STO
+484,M-FIL-06,PHIL-05/A Storia della filosofia,M-STO
+485,M-FIL-07,PHIL-05/B Storia della filosofia antica,M-STO
+486,M-FIL-08,PHIL-05/C Storia della filosofia medievale,M-STO
+487,M-GGR-01,GEOG-01/A Geografia,M-STO
+488,M-GGR-02,GEOG-01/B Geografia economico-politica,M-STO
+489,M-PED-01,PAED-01/A Pedagogia generale e sociale,M-STO
+490,M-PED-02,PAED-01/B Storia della pedagogia e dell'educazione,M-STO
+491,M-PED-03,PAED-02/A Didattica e pedagogia speciale,M-STO
+492,M-PED-04,PAED-02/B Pedagogia sperimentale,M-STO
+493,M-PSI-01,PSIC-01/A Psicologia generale,M-STO
+494,M-PSI-02,PSIC-01/B Neuropsicologia e neuroscienze cognitive,M-STO
+495,M-PSI-03,PSIC-01/C Psicometria,M-STO
+496,M-PSI-04,PSIC-02/A Psicologia dello sviluppo e dell'educazione,M-STO
+497,M-PSI-05,PSIC-03/A Psicologia sociale,M-STO
+498,M-PSI-06,PSIC-03/B Psicologia del lavoro e delle organizzazioni,M-STO
+499,M-PSI-07,PSIC-04/A Psicologia dinamica,M-STO
+500,M-PSI-08,PSIC-04/B Psicologia clinica,M-STO
+501,M-STO-01,HIST-01/A Storia medievale,M-STO
+502,M-STO-02,HIST-02/A Storia moderna,M-STO
+503,M-STO-03,HIST-03/B Storia dell'Europa orientale,M-STO
+504,M-STO-04,HIST-03/A Storia contemporanea,M-STO
+505,M-STO-05,PHIL-02/B Storia della scienza e delle tecniche,M-STO
+506,M-STO-06,HIST-04/A Storia delle religioni,M-STO
+507,M-STO-07,HIST-04/B Storia del cristianesimo e delle chiese,M-STO
+508,M-STO-08,"HIST-04/C Archivistica, bibliografia e biblioteconomia",M-STO
+509,M-STO-09,HIST-04/D Paleografia,M-STO
+510,MAT,Area 01 - Scienze matematiche e informatiche,old_subjects
+511,INF-01,INFO-01/A Informatica,MAT
+512,MAT-01,MATH-01/A Logica matematica,MAT
+513,MAT-02,MATH-02/A Algebra,MAT
+514,MAT-03,MATH-02/B Geometria,MAT
+515,MAT-04,MATH-01/B Didattica e storia della matematica,MAT
+516,MAT-05,MATH-03/A Analisi matematica,MAT
+517,MAT-06,MATH-03/B Probabilità e statistica matematica,MAT
+518,MAT-07,MATH-04/A Fisica matematica,MAT
+519,MAT-08,MATH-05/A Analisi numerica,MAT
+520,MAT-09,MATH-06/A Ricerca operativa,MAT
+521,MED,Area 06 - Scienze mediche,old_subjects
+522,MED-01,MEDS-24/A Statistica medica,MED
+523,MED-02,MEDS-02/C Storia della medicina,MED
+524,MED-03,MEDS-01/A Genetica medica,MED
+525,MED-04,MEDS-02/A Patologia generale,MED
+526,MED-05,MEDS-02/B Patologia clinica,MED
+527,MED-06,MEDS-09/A Oncologia medica,MED
+528,MED-07,MEDS-03/A Microbiologia e microbiologia clinica,MED
+529,MED-08,MEDS-04/A Anatomia patologica,MED
+530,MED-09,MEDS-05/A Medicina interna,MED
+531,MED-10,MEDS-07/A Malattie dell'apparato respiratorio,MED
+532,MED-11,MEDS-07/B Malattie dell'apparato cardiovascolare,MED
+533,MED-12,MEDS-10/A Gastroenterologia,MED
+534,MED-13,MEDS-08/A Endocrinologia,MED
+535,MED-14,MEDS-08/B Nefrologia,MED
+536,MED-15,MEDS-09/B Malattie del sangue,MED
+537,MED-16,MEDS-09/C Reumatologia,MED
+538,MED-17,MEDS-10/B Malattie infettive,MED
+539,MED-18,MEDS-06/A Chirurgia generale,MED
+540,MED-19,MEDS-14/A Chirurgia plastica,MED
+541,MED-20,MEDS-14/B Chirurgia pediatrica e infantile,MED
+542,MED-21,MEDS-13/A Chirurgia toracica,MED
+543,MED-22,MEDS-13/B Chirurgia vascolare,MED
+544,MED-23,MEDS-13/C Chirurgia cardiaca,MED
+545,MED-24,MEDS-14/C Urologia,MED
+546,MED-25,MEDS-11/A Psichiatria,MED
+547,MED-26,MEDS-12/A Neurologia,MED
+548,MED-27,MEDS-15/A Neurochirurgia,MED
+549,MED-28,MEDS-16/A Malattie odontostomatologiche,MED
+550,MED-29,MEDS-15/B Chirurgia maxillofacciale,MED
+551,MED-30,MEDS-17/A Malattie dell'apparato visivo,MED
+552,MED-31,MEDS-18/A Otorinolaringoiatria,MED
+553,MED-32,MEDS-18/B Audiologia e foniatria,MED
+554,MED-33,MEDS-19/A Malattie dell'apparato locomotore,MED
+555,MED-34,MEDS-19/B Medicina fisica e riabilitativa,MED
+556,MED-35,MEDS-10/C Malattie cutanee e veneree,MED
+557,MED-36,MEDS-22/A Diagnostica per immagini e radioterapia,MED
+558,MED-37,MEDS-22/B Neuroradiologia,MED
+559,MED-38,MEDS-20/A Pediatria generale e specialistica,MED
+560,MED-39,MEDS-20/B Neuropsichiatria infantile,MED
+561,MED-40,MEDS-21/A Ginecologia e ostetricia,MED
+562,MED-41,MEDS-23/A Anestesiologia,MED
+563,MED-42,MEDS-24/B Igiene generale e applicata,MED
+564,MED-43,MEDS-25/A Medicina legale,MED
+565,MED-44,MEDS-25/B Medicina del lavoro,MED
+566,MED-45,"MEDS-24/C Scienze infermieristiche generali, cliniche, pediatriche e ostetrico-ginecologiche e neonatali",MED
+567,MED-46,MEDS-26/A Scienze tecniche di medicina di laboratorio,MED
+568,MED-46,"MEDS-26/B Scienze delle professioni sanitarie tecniche diagnostiche, assistenziali e della prevenzione",MED
+569,MED-46,MEDS-26/C Scienze delle professioni sanitarie della riabilitazione,MED
+570,MED-46,MEDS-26/D Scienze tecniche mediche e chirurgiche avanzate,MED
+571,MED-47,MED/47 Scienze infermieristiche ostetrico-ginecologiche,MED
+572,MED-48,MED/48 Scienze infermieristiche e tecniche neuro-psichiatriche e riabilitative,MED
+573,MED-49,MEDS-08/C Scienza dell'alimentazione e delle tecniche dietetiche applicate,MED
+574,MED-50,MED/50 Scienze tecniche mediche applicate,MED
+575,PE1,"PE1 - Mathematics: All areas of mathematics, pure and applied, plus mathematical foundations of computer science, mathematical physics and statistics",old_subjects
+576,PE1_1,PE1_1 Logic and foundations,PE1
+577,PE1_10,PE1_10 ODE and dynamical systems,PE1
+578,PE1_11,PE1_11 Theoretical aspects of partial differential equations,PE1
+579,PE1_12,PE1_12 Mathematical physics,PE1
+580,PE1_13,PE1_13 Probability,PE1
+581,PE1_14,PE1_14 Statistics,PE1
+582,PE1_15,PE1_15 Discrete mathematics and combinatorics,PE1
+583,PE1_16,PE1_16 Mathematical aspects of computer science,PE1
+584,PE1_17,PE1_17 Numerical analysis,PE1
+585,PE1_18,PE1_18 Scientific computing and data processing,PE1
+586,PE1_19,PE1_19 Control theory and optimization,PE1
+587,PE1_2,PE1_2 Algebra,PE1
+588,PE1_20,PE1_20 Application of mathematics in sciences,PE1
+589,PE1_21,PE1_21 Application of mathematics in industry and society,PE1
+590,PE1_3,PE1_3 Number theory,PE1
+591,PE1_4,PE1_4 Algebraic and complex geometry,PE1
+592,PE1_5,PE1_5 Geometry,PE1
+593,PE1_6,PE1_6 Topology,PE1
+594,PE1_7,"PE1_7 Lie groups, Lie algebras",PE1
+595,PE1_8,PE1_8 Analysis,PE1
+596,PE1_9,PE1_9 Operator algebras and functional analysis,PE1
+597,PE10,"PE10 - Earth System Science: Physical geography, geology, geophysics, atmospheric sciences, oceanography, climatology, ecology, global environmental change, biogeochemical cycles, natural resources management",old_subjects
+598,PE10_1,"PE10_1 Atmospheric chemistry, atmospheric composition, air pollution",PE10
+599,PE10_10,"PE10_10 Mineralogy, petrology, igneous petrology, metamorphic petrology",PE10
+600,PE10_11,"PE10_11 Geochemistry, crystal chemistry, isotope geochemistry, thermodynamics",PE10
+601,PE10_12,"PE10_12 Sedimentology, soil science, palaeontology, earth evolution",PE10
+602,PE10_13,PE10_13 Physical geography,PE10
+603,PE10_14,PE10_14 Earth observations from space/remote sensing,PE10
+604,PE10_15,"PE10_15 Geomagnetism, paleomagnetism",PE10
+605,PE10_16,"PE10_16 Ozone, upper atmosphere, ionosphere",PE10
+606,PE10_17,"PE10_17 Hydrology, water and soil pollution",PE10
+607,PE10_18,"PE10_18 Cryosphere, dynamics of snow and ice cover, sea ice, permafrosts and ice sheets",PE10
+608,PE10_2,"PE10_2 Meteorology, atmospheric physics and dynamics",PE10
+609,PE10_3,PE10_3 Climatology and climate change,PE10
+610,PE10_4,"PE10_4 Terrestrial ecology, land cover change",PE10
+611,PE10_5,"PE10_5 Geology, tectonics, volcanology",PE10
+612,PE10_6,"PE10_6 Paleoclimatology, paleoecology",PE10
+613,PE10_7,"PE10_7 Physics of earth’s interior, seismology, volcanology",PE10
+614,PE10_8,"PE10_8 Oceanography (physical, chemical, biological, geological)",PE10
+615,PE10_9,"PE10_9 Biogeochemistry, biogeochemical cycles, environmental chemistry",PE10
+616,PE2,"PE2 - Fundamental Constituents of Matter: Particle, nuclear, plasma, atomic,molecular, gas, and optical physics",old_subjects
+617,PE2_1,PE2_1 Fundamental interactions and fields,PE2
+618,PE2_10,PE2_10 Quantum optics and quantum information,PE2
+619,PE2_11,"PE2_11 Lasers, ultra-short lasers and laser physics",PE2
+620,PE2_12,PE2_12 Acoustics,PE2
+621,PE2_13,PE2_13 Relativity,PE2
+622,PE2_14,PE2_14 Thermodynamics,PE2
+623,PE2_15,PE2_15 Non-linear physics,PE2
+624,PE2_16,PE2_16 General physics,PE2
+625,PE2_17,PE2_17 Metrology and measurement,PE2
+626,PE2_18,PE2_18 Statistical physics (gases),PE2
+627,PE2_2,PE2_2 Particle physics,PE2
+628,PE2_3,PE2_3 Nuclear physics,PE2
+629,PE2_4,PE2_4 Nuclear astrophysics,PE2
+630,PE2_5,PE2_5 Gas and plasma physics,PE2
+631,PE2_6,PE2_6 Electromagnetism,PE2
+632,PE2_7,"PE2_7 Atomic, molecular physics",PE2
+633,PE2_8,PE2_8 Ultra-cold atoms and molecules,PE2
+634,PE2_9,"PE2_9 Optics, non-linear optics and nano-optics",PE2
+635,PE3,"PE3 - Condensed Matter Physics: Structure, electronic properties, fluids, nanosciences, biophysics",old_subjects
+636,PE3_1,PE3_1 Structure of solids and liquids,PE3
+637,PE3_10,"PE3_10 Nanophysics: nanoelectronics, nanophotonics, nanomagnetism, nanoelectromechanicsÔÇª",PE3
+638,PE3_11,PE3_11 Mesoscopic physics,PE3
+639,PE3_12,PE3_12 Molecular electronics,PE3
+640,PE3_13,"PE3_13 Structure and dynamics of disordered systems: soft matter (gels, colloids, liquid crystalsÔÇª), glasses, defectsÔÇª",PE3
+641,PE3_14,PE3_14 Fluid dynamics (physics),PE3
+642,PE3_15,"PE3_15 Statistical physics: phase transitions, noise and fluctuations, models of complex systemsÔÇª",PE3
+643,PE3_16,PE3_16 Physics of biological systems,PE3
+644,PE3_2,"PE3_2 Mechanical and acoustical properties of condensed matter, Lattice dynamics",PE3
+645,PE3_3,PE3_3 Transport properties of condensed matter,PE3
+646,PE3_4,"PE3_4 Electronic properties of materials, surfaces, interfaces, nanostructuresÔÇª",PE3
+647,PE3_5,"PE3_5 Semiconductors and insulators: material growth, physical properties",PE3
+648,PE3_6,"PE3_6 Macroscopic quantum phenomena: superconductivity, superfluidityÔÇª",PE3
+649,PE3_7,PE3_7 Spintronics,PE3
+650,PE3_8,PE3_8 Magnetism and strongly correlated systems,PE3
+651,PE3_9,"PE3_9 Condensed matter – beam interactions (photons, electronsÔÇª)",PE3
+652,PE4,"PE4 - Physical and Analytical Chemical Sciences: Analytical chemistry, chemical theory, physical chemistry/chemical physics",old_subjects
+653,PE4_1,PE4_1 Physical chemistry,PE4
+654,PE4_10,PE4_10 Heterogeneous catalysis,PE4
+655,PE4_11,PE4_11 Physical chemistry of biological systems,PE4
+656,PE4_12,"PE4_12 Chemical reactions: mechanisms, dynamics, kinetics and catalytic reactions",PE4
+657,PE4_13,PE4_13 Theoretical and computational chemistry,PE4
+658,PE4_14,PE4_14 Radiation and Nuclear chemistry,PE4
+659,PE4_15,PE4_15 Photochemistry,PE4
+660,PE4_16,PE4_16 Corrosion,PE4
+661,PE4_17,PE4_17 Characterization methods of materials,PE4
+662,PE4_18,PE4_18 Environment chemistry,PE4
+663,PE4_2,PE4_2 Spectroscopic and spectrometric techniques,PE4
+664,PE4_3,PE4_3 Molecular architecture and Structure,PE4
+665,PE4_4,PE4_4 Surface science and nanostructures,PE4
+666,PE4_5,PE4_5 Analytical chemistry,PE4
+667,PE4_6,PE4_6 Chemical physics,PE4
+668,PE4_7,PE4_7 Chemical instrumentation,PE4
+669,PE4_8,"PE4_8 Electrochemistry, electrodialysis, microfluidics, sensors",PE4
+670,PE4_9,PE4_9 Method development in chemistry,PE4
+671,PE5,"PE5 - Synthetic Chemistry and Materials: Materials synthesis, structure-properties relations, functional and advanced materials, molecular architecture, organic chemistry",old_subjects
+672,PE5_1,PE5_1 Structural properties of materials,PE5
+673,PE5_10,PE5_10 Colloid chemistry,PE5
+674,PE5_11,PE5_11 Biological chemistry,PE5
+675,PE5_12,PE5_12 Chemistry of condensed matter,PE5
+676,PE5_13,PE5_13 Homogeneous catalysis,PE5
+677,PE5_14,PE5_14 Macromolecular chemistry,PE5
+678,PE5_15,PE5_15 Polymer chemistry,PE5
+679,PE5_16,PE5_16 Supramolecular chemistry,PE5
+680,PE5_17,PE5_17 Organic chemistry,PE5
+681,PE5_18,PE5_18 Molecular chemistry,PE5
+682,PE5_19,PE5_19 Combinatorial chemistry,PE5
+683,PE5_2,PE5_2 Solid state materials,PE5
+684,PE5_3,PE5_3 Surface modification,PE5
+685,PE5_4,PE5_4 Thin films,PE5
+686,PE5_5,PE5_5 Ionic liquids,PE5
+687,PE5_6,"PE5_6 New materials: oxides, alloys, composite, organic-inorganic hybrid, nanoparticles",PE5
+688,PE5_7,PE5_7 Biomaterials synthesis,PE5
+689,PE5_8,PE5_8 Intelligent materials – self assembled materials,PE5
+690,PE5_9,PE5_9 Coordination chemistry,PE5
+691,PE6,"PE6 - Computer Science and Informatics: Informatics and information systems, computer science, scientific computing, intelligent systems",old_subjects
+692,PE6_1,"PE6_1 Computer architecture, pervasive computing, ubiquitous computing",PE6
+693,PE6_10,"PE6_10 Web and information systems, database systems, information retrieval and digital libraries, data fusion",PE6
+694,PE6_11,"PE6_11 Machine learning, statistical data processing and applications using signal processing (e.g. speech, image, video)",PE6
+695,PE6_12,"PE6_12 Scientific computing, simulation and modelling tools",PE6
+696,PE6_13,"PE6_13 Bioinformatics, biocomputing, and DNA and molecular computation",PE6
+697,PE6_2,"PE6_2 Computer systems, parallel/distributed systems, sensor networks, embedded systems, cyber-physical systems",PE6
+698,PE6_3,"PE6_3 Software engineering, operating systems, computer languages",PE6
+699,PE6_4,"PE6_4 Theoretical computer science, formal methods, and quantum computing",PE6
+700,PE6_5,"PE6_5 Cryptology, security, privacy, quantum crypto",PE6
+701,PE6_6,"PE6_6 Algorithms, distributed, parallel and network algorithms, algorithmic game theory",PE6
+702,PE6_7,"PE6_7 Artificial intelligence, intelligent systems, multi agent systems",PE6
+703,PE6_8,"PE6_8 Computer graphics, computer vision, multi media, computer games",PE6
+704,PE6_9,"PE6_9 Human computer interaction and interface, visualization and natural language processing",PE6
+705,PE7,"PE7 - Systems and Communication Engineering: Electronic, communication, optical and systems engineering",old_subjects
+706,PE7_1,PE7_1 Control engineering,PE7
+707,PE7_10,PE7_10 Robotics,PE7
+708,PE7_2,"PE7_2 Electrical and electronic engineering: semiconductors, components, systems",PE7
+709,PE7_3,PE7_3 Simulation engineering and modelling,PE7
+710,PE7_4,"PE7_4 Systems engineering, sensorics, actorics, automation",PE7
+711,PE7_5,"PE7_5 Micro- and nanoelectronics, optoelectronics",PE7
+712,PE7_6,"PE7_6 Communication technology, high-frequency technology",PE7
+713,PE7_7,PE7_7 Signal processing,PE7
+714,PE7_8,"PE7_8 Networks (communication networks, sensor networks, networks of robots...)",PE7
+715,PE7_9,PE7_9 Man-machine-interfaces,PE7
+716,PE8,"PE8 - Products and Processes Engineering: Product design, proces s design and control, construction methods, civil engineering, energy systems, material engineering",old_subjects
+717,PE8_1,PE8_1 Aerospace engineering,PE8
+718,PE8_10,"PE8_10 Production technology, process engineering",PE8
+719,PE8_11,"PE8_11 Industrial design (product design, ergonomics, man-machine interfacesÔÇª)",PE8
+720,PE8_12,"PE8_12 Sustainable design (for recycling, for environment, eco-design)",PE8
+721,PE8_13,"PE8_13 Lightweight construction, textile technology",PE8
+722,PE8_14,PE8_14 Industrial bioengineering,PE8
+723,PE8_15,PE8_15 Industrial biofuel production,PE8
+724,PE8_16,PE8_16 Architectural engineering,PE8
+725,PE8_2,"PE8_2 Chemical engineering, technical chemistry",PE8
+726,PE8_3,"PE8_3 Civil engineering, maritime/hydraulic engineering, geotechnics, waste treatment",PE8
+727,PE8_4,PE8_4 Computational engineering,PE8
+728,PE8_5,"PE8_5 Fluid mechanics, hydraulic-, turbo-, and piston engines",PE8
+729,PE8_6,"PE8_6 Energy systems (production, distribution, application)",PE8
+730,PE8_7,PE8_7 Micro (system) engineering,PE8
+731,PE8_8,"PE8_8 Mechanical and manufacturing engineering (shaping, mounting, joining, separation)",PE8
+732,PE8_9,"PE8_9 Materials engineering (biomaterials, metals, ceramics, polymers, compositesÔÇª)",PE8
+733,PE9,"PE9 - Universe Sciences: Astro-physics/chemistry/biology; solar system; stellar, galactic and extragalactic astronomy, planetary systems, cosmology, space science, instrumentation",old_subjects
+734,PE9_1,PE9_1 Solar and interplanetary physics,PE9
+735,PE9_10,"PE9_10 High energy and particles astronomy – X-rays, cosmic rays, gamma rays, neutrinos",PE9
+736,PE9_11,PE9_11 Relativistic astrophysics,PE9
+737,PE9_12,"PE9_12 Dark matter, dark energy",PE9
+738,PE9_13,PE9_13 Gravitational astronomy,PE9
+739,PE9_14,PE9_14 Cosmology,PE9
+740,PE9_15,PE9_15 Space Sciences,PE9
+741,PE9_16,"PE9_16 Very large data bases: archiving, handling and analysis",PE9
+742,PE9_17,"PE9_17 Instrumentation - telescopes, detectors and techniques",PE9
+743,PE9_2,PE9_2 Planetary systems sciences,PE9
+744,PE9_3,PE9_3 Interstellar medium,PE9
+745,PE9_4,PE9_4 Formation of stars and planets,PE9
+746,PE9_5,PE9_5 Astrobiology,PE9
+747,PE9_6,PE9_6 Stars and stellar systems,PE9
+748,PE9_7,PE9_7 The Galaxy,PE9
+749,PE9_8,PE9_8 Formation and evolution of galaxies,PE9
+750,PE9_9,PE9_9 Clusters of galaxies and large scale structures,PE9
+751,SECS,Area 13 - Scienze economiche e statistiche,old_subjects
+752,SECS-P-01,ECON-01/A Economia politica,SECS
+753,SECS-P-02,ECON-02/A Politica economica,SECS
+754,SECS-P-03,ECON-03/A Scienza delle finanze,SECS
+755,SECS-P-04,STEC-01/A Storia del pensiero economico,SECS
+756,SECS-P-05,ECON-05/A Econometria,SECS
+757,SECS-P-06,ECON-04/A Economia applicata,SECS
+758,SECS-P-07,ECON-06/A Economia aziendale,SECS
+759,SECS-P-08,ECON-07/A Economia e gestione delle imprese,SECS
+760,SECS-P-09,ECON-09/A Finanza aziendale,SECS
+761,SECS-P-10,ECON-08/A Organizzazione aziendale,SECS
+762,SECS-P-11,ECON-09/B Economia degli intermediari finanziari,SECS
+763,SECS-P-12,STEC-01/B Storia economica,SECS
+764,SECS-P-13,ECON-10/A Scienze merceologiche,SECS
+765,SECS-S-01,STAT-01/A Statistica,SECS
+766,SECS-S-02,STAT-01/B Statistica per la ricerca sperimentale e tecnologica,SECS
+767,SECS-S-03,STAT-02/A Statistica economica,SECS
+768,SECS-S-04,STAT-03/A Demografia,SECS
+769,SECS-S-05,STAT-03/B Statistica sociale,SECS
+770,SECS-S-06,STAT-04/A Metodi matematici dell'economia e delle scienze attuariali e finanziarie,SECS
+771,SH1,"SH1 - Individuals, Institutions and Markets: Economics, finance and management",old_subjects
+772,SH1_1,SH1_1 Macroeconomics,SH1
+773,SH1_10,"SH1_10 Organization studies: theory & strategy, industrial organization",SH1
+774,SH1_11,"SH1_11 Labour economics, income distribution and poverty",SH1
+775,SH1_12,SH1_12 Public economics,SH1
+776,SH1_13,SH1_13 International trade,SH1
+777,SH1_14,SH1_14 History of economic thought and quantitative economic history,SH1
+778,SH1_2,"SH1_2 Development, economic growth",SH1
+779,SH1_3,"SH1_3 Microeconomics, behavioural economics",SH1
+780,SH1_4,SH1_4 Marketing,SH1
+781,SH1_5,"SH1_5 Political economy, institutional economics, law and economics",SH1
+782,SH1_6,"SH1_6 Econometrics, statistical methods",SH1
+783,SH1_7,"SH1_7 Financial markets, asset prices, international finance",SH1
+784,SH1_8,"SH1_8 Banking, corporate finance, accounting",SH1
+785,SH1_9,"SH1_9 Competitiveness, innovation, research and development",SH1
+786,SH2,"SH2 - Institutions, Values, Beliefs and Behaviour: Sociology, social anthropology, political science, law, communication, social studies of science and technology",old_subjects
+787,SH2_1,"SH2_1 Social structure, inequalities, social mobility, interethnic relations",SH2
+788,SH2_10,"SH2_10 Communication networks, media, information society",SH2
+789,SH2_11,SH2_11 Social studies of science and technology,SH2
+790,SH2_2,"SH2_2 Social policies, work and welfare",SH2
+791,SH2_3,"SH2_3 Kinship, cultural dimensions of classification and cognition, identity, gender",SH2
+792,SH2_4,"SH2_4 Myth, ritual, symbolic representations, religious studies",SH2
+793,SH2_5,"SH2_5 Democratization, social movements",SH2
+794,SH2_6,"SH2_6 Violence, conflict and conflict resolution",SH2
+795,SH2_7,"SH2_7 Political systems and institutions, governance",SH2
+796,SH2_8,"SH2_8 Legal studies, constitutions, comparative law, human rights",SH2
+797,SH2_9,"SH2_9 Global and transnational governance, international studies",SH2
+798,SH3,"SH3 - Environment, Space and Population: Environmental studies, geography, demography, migration, regional and urban studies",old_subjects
+799,SH3_1,"SH3_1 Environment, resources and sustainability",SH3
+800,SH3_10,"SH3_10 Urban studies, regional studies",SH3
+801,SH3_11,"SH3_11 Social geography, infrastructure,",SH3
+802,SH3_12,SH3_12 Geo-information and spatial data analysis,SH3
+803,SH3_2,SH3_2 Environmental change and society,SH3
+804,SH3_3,SH3_3 Environmental regulations and climate negotiations,SH3
+805,SH3_4,SH3_4 Social and industrial ecology,SH3
+806,SH3_5,"SH3_5 Population dynamics, aging, health and society",SH3
+807,SH3_6,"SH3_6 Households, family and fertility",SH3
+808,SH3_7,SH3_7 Migration,SH3
+809,SH3_8,"SH3_8 Mobility, tourism, transportation and logistics",SH3
+810,SH3_9,"SH3_9 Spatial development and architecture, land use, regional planning",SH3
+811,SH4,"SH4 - The Human Mind and Its Complexity: Cognitive science, psychology, linguistics, education",old_subjects
+812,SH4_1,"SH4_1 Evolution of mind and cognitive functions, animal communication",SH4
+813,SH4_10,"SH4_10 Philosophy of mind, epistemology and logic",SH4
+814,SH4_11,"SH4_11 Education: systems and institutions, teaching and learning Environmental studies, geography, demography, migration, regional and urban studies",SH4
+815,SH4_2,SH4_2 Human life-span development,SH4
+816,SH4_3,SH4_3 Neuropsychology,SH4
+817,SH4_4,"SH4_4 Cognitive and experimental psychology: perception, action, and higher cognitive processes",SH4
+818,SH4_5,SH4_5 Social and clinical psychology,SH4
+819,SH4_6,"SH4_6 Linguistics: formal, cognitive, functional and computational linguistics",SH4
+820,SH4_7,"SH4_7 Linguistics: typological, historical and comparative linguistics",SH4
+821,SH4_8,"SH4_8 Psycholinguistics and neurolinguistics: acquisition and knowledge of language, language pathologies",SH4
+822,SH4_9,"SH4_9 Use of language: pragmatics, sociolinguistics, discourse analysis, second language teaching and learning, lexicography, terminology",SH4
+823,SH5,"SH5 - Cultures and Cultural Production: Literature and philosophy, visual and performing arts, music, cultural and comparative studies",old_subjects
+824,SH5_1,"SH5_1 Classics, ancient Greek and Latin literature and art",SH5
+825,SH5_10,"SH5_10 Cultural studies, cultural diversity",SH5
+826,SH5_11,"SH5_11 Cultural heritage, cultural memory",SH5
+827,SH5_2,SH5_2 History of literature,SH5
+828,SH5_3,"SH5_3 Literary theory and comparative literature, literary styles",SH5
+829,SH5_4,"SH5_4 Textual philology, palaeography and epigraphy",SH5
+830,SH5_5,"SH5_5 Visual arts, performing arts, design",SH5
+831,SH5_6,"SH5_6 Philosophy, history of philosophy",SH5
+832,SH5_7,SH5_7 Museums and exhibitions,SH5
+833,SH5_8,"SH5_8 Music and musicology, history of music",SH5
+834,SH5_9,SH5_9 History of art and architecture,SH5
+835,SH6,"SH6 - The Study of the Human Past: Archaeology, history and memory",old_subjects
+836,SH6_1,"SH6_1 Archaeology, archaeometry, landscape archaeology",SH6
+837,SH6_10,"SH6_10 History of ideas, intellectual history, history of sciences and techniques",SH6
+838,SH6_11,"SH6_11 Cultural history, history of collective identities and memories",SH6
+839,SH6_12,"SH6_12 Historiography, theory and methods of history",SH6
+840,SH6_2,SH6_2 Prehistory and protohistory,SH6
+841,SH6_3,SH6_3 Ancient history,SH6
+842,SH6_4,SH6_4 Medieval history,SH6
+843,SH6_5,SH6_5 Early modern history,SH6
+844,SH6_6,SH6_6 Modern and contemporary history,SH6
+845,SH6_7,"SH6_7 Colonial and post-colonial history, global and transnational history, entangled histories",SH6
+846,SH6_8,SH6_8 Social and economic history,SH6
+847,SH6_9,SH6_9 gender history,SH6
+848,SPS,Area 14 - Scienze politiche e sociali,old_subjects
+849,SPS-01,GSPS-01/A Filosofia politica,SPS
+850,SPS-02,GSPS-03/A Storia del pensiero politico,SPS
+851,SPS-03,GSPS-03/B Storia delle istituzioni politiche,SPS
+852,SPS-04,GSPS-02/A Scienza politica,SPS
+853,SPS-05,GSPS-04/A Storia e istituzioni delle Americhe,SPS
+854,SPS-06,GSPS-04/B Storia delle relazioni internazionali,SPS
+855,SPS-07,GSPS-05/A Sociologia generale,SPS
+856,SPS-08,GSPS-06/A Sociologia dei processi culturali e comunicativi,SPS
+857,SPS-09,GSPS-08/A Sociologia dei processi economici e del lavoro,SPS
+858,SPS-10,GSPS-08/B Sociologia dell'ambiente e del territorio,SPS
+859,SPS-11,GSPS-07/A Sociologia dei fenomeni politici,SPS
+860,SPS-12,GSPS-07/B Sociologia del diritto e della devianza,SPS
+861,SPS-13,GSPS-04/C Storia e istituzioni dell'Africa,SPS
+862,SPS-14,GSPS-04/D Storia e istituzioni dell'Asia,SPS
+863,ERC-2024,ERC Panels,subjects
+864,ERC-2024_PE1,PE1 - Physical Sciences and Engineering: Mathematics,ERC-2024
+865,ERC-2024_PE1_1,PE1_1 Logic and foundations,ERC-2024_PE1
+866,ERC-2024_PE1_2,PE1_2 Algebra,ERC-2024_PE1
+867,ERC-2024_PE1_3,PE1_3 Number theory,ERC-2024_PE1
+868,ERC-2024_PE1_4,PE1_4 Algebraic and complex geometry,ERC-2024_PE1
+869,ERC-2024_PE1_5,"PE1_5 Lie groups, Lie algebras",ERC-2024_PE1
+870,ERC-2024_PE1_6,PE1_6 Geometry and global analysis,ERC-2024_PE1
+871,ERC-2024_PE1_7,PE1_7 Topology,ERC-2024_PE1
+872,ERC-2024_PE1_8,PE1_8 Analysis,ERC-2024_PE1
+873,ERC-2024_PE1_9,PE1_9 Operator algebras and functional analysis,ERC-2024_PE1
+874,ERC-2024_PE1_10,PE1_10 ODE and dynamical systems,ERC-2024_PE1
+875,ERC-2024_PE1_11,PE1_11 Theoretical aspects of partial differential equations,ERC-2024_PE1
+876,ERC-2024_PE1_12,PE1_12 Mathematical physics,ERC-2024_PE1
+877,ERC-2024_PE1_13,PE1_13 Probability,ERC-2024_PE1
+878,ERC-2024_PE1_14,PE1_14 Mathematical statistics,ERC-2024_PE1
+879,ERC-2024_PE1_15,PE1_15 Generic statistical methodology and modelling,ERC-2024_PE1
+880,ERC-2024_PE1_16,PE1_16 Discrete mathematics and combinatorics,ERC-2024_PE1
+881,ERC-2024_PE1_17,PE1_17 Mathematical aspects of computer science,ERC-2024_PE1
+882,ERC-2024_PE1_18,PE1_18 Numerical analysis,ERC-2024_PE1
+883,ERC-2024_PE1_19,PE1_19 Scientific computing and data processing,ERC-2024_PE1
+884,ERC-2024_PE1_20,"PE1_20 Control theory, optimisation and operational research",ERC-2024_PE1
+885,ERC-2024_PE1_21,PE1_21 Application of mathematics in sciences,ERC-2024_PE1
+886,ERC-2024_PE1_22,PE1_22 Application of mathematics in industry and society,ERC-2024_PE1
+887,ERC-2024_PE2,PE2 - Physical Sciences and Engineering: Fundamental Constituents of Matter,ERC-2024
+888,ERC-2024_PE2_1,PE2_1 Theory of fundamental interactions,ERC-2024_PE2
+889,ERC-2024_PE2_2,PE2_2 Phenomenology of fundamental interactions,ERC-2024_PE2
+890,ERC-2024_PE2_3,PE2_3 Experimental particle physics with accelerators,ERC-2024_PE2
+891,ERC-2024_PE2_4,PE2_4 Experimental particle physics without accelerators,ERC-2024_PE2
+892,ERC-2024_PE2_5,PE2_5 Classical and quantum physics of gravitational interactions,ERC-2024_PE2
+893,ERC-2024_PE2_6,"PE2_6 Nuclear, hadron and heavy ion physics",ERC-2024_PE2
+894,ERC-2024_PE2_7,PE2_7 Nuclear and particle astrophysics,ERC-2024_PE2
+895,ERC-2024_PE2_8,PE2_8 Gas and plasma physics,ERC-2024_PE2
+896,ERC-2024_PE2_9,PE2_9 Electromagnetism,ERC-2024_PE2
+897,ERC-2024_PE2_10,"PE2_10 Atomic, molecular physics",ERC-2024_PE2
+898,ERC-2024_PE2_11,PE2_11 Ultra-cold atoms and molecules,ERC-2024_PE2
+899,ERC-2024_PE2_12,"PE2_12 Optics, non-linear optics and nano-optics",ERC-2024_PE2
+900,ERC-2024_PE2_13,PE2_13 Quantum optics and quantum information,ERC-2024_PE2
+901,ERC-2024_PE2_14,"PE2_14 Lasers, ultra-short lasers and laser physics",ERC-2024_PE2
+902,ERC-2024_PE2_15,PE2_15 Thermodynamics,ERC-2024_PE2
+903,ERC-2024_PE2_16,PE2_16 Non-linear physics,ERC-2024_PE2
+904,ERC-2024_PE2_17,PE2_17 Metrology and measurement,ERC-2024_PE2
+905,ERC-2024_PE2_18,PE2_18 Equilibrium and non-equilibrium statistical mechanics: steady states and dynamics,ERC-2024_PE2
+906,ERC-2024_PE3,PE3 - Physical Sciences and Engineering: Condensed Matter Physics,ERC-2024
+907,ERC-2024_PE3_1,"PE3_1 Structure of solids, material growth and characterisation",ERC-2024_PE3
+908,ERC-2024_PE3_2,"PE3_2 Mechanical and acoustical properties of condensed matter, lattice dynamics",ERC-2024_PE3
+909,ERC-2024_PE3_3,PE3_3 Transport properties of condensed matter,ERC-2024_PE3
+910,ERC-2024_PE3_4,"PE3_4 Electronic properties of materials, surfaces, interfaces, nanostructures",ERC-2024_PE3
+911,ERC-2024_PE3_5,PE3_5 Physical properties of semiconductors and insulators,ERC-2024_PE3
+912,ERC-2024_PE3_6,"PE3_6 Macroscopic quantum phenomena, e.g. superconductivity, superfluidity, quantum Hall effect",ERC-2024_PE3
+913,ERC-2024_PE3_7,PE3_7 Spintronics,ERC-2024_PE3
+914,ERC-2024_PE3_8,PE3_8 Magnetism and strongly correlated systems,ERC-2024_PE3
+915,ERC-2024_PE3_9,"PE3_9 Condensed matter – beam interactions (photons, electrons, etc.)",ERC-2024_PE3
+916,ERC-2024_PE3_10,"PE3_10 Nanophysics, e.g. nanoelectronics, nanophotonics, nanomagnetism, nanoelectromechanics",ERC-2024_PE3
+917,ERC-2024_PE3_11,PE3_11 Mesoscopic quantum physics and solid-state quantum technologies,ERC-2024_PE3
+918,ERC-2024_PE3_12,PE3_12 Molecular electronics,ERC-2024_PE3
+919,ERC-2024_PE3_13,"PE3_13 Structure and dynamics of disordered systems, e.g. soft matter (gels, colloids, liquid crystals), granular matter, liquids, glasses, defects",ERC-2024_PE3
+920,ERC-2024_PE3_14,PE3_14 Fluid dynamics (physics),ERC-2024_PE3
+921,ERC-2024_PE3_15,"PE3_15 Statistical physics: phase transitions, condensed matter systems, models of complex systems, interdisciplinary applications",ERC-2024_PE3
+922,ERC-2024_PE3_16,PE3_16 Physics of biological systems,ERC-2024_PE3
+923,ERC-2024_PE4,PE4 - Physical Sciences and Engineering: Physical and Analytical Chemical Sciences,ERC-2024
+924,ERC-2024_PE4_1,PE4_1 Physical chemistry,ERC-2024_PE4
+925,ERC-2024_PE4_2,PE4_2 Spectroscopic and spectrometric techniques,ERC-2024_PE4
+926,ERC-2024_PE4_3,PE4_3 Molecular architecture and Structure,ERC-2024_PE4
+927,ERC-2024_PE4_4,PE4_4 Surface science and nanostructures,ERC-2024_PE4
+928,ERC-2024_PE4_5,PE4_5 Analytical chemistry,ERC-2024_PE4
+929,ERC-2024_PE4_6,PE4_6 Chemical physics,ERC-2024_PE4
+930,ERC-2024_PE4_7,PE4_7 Chemical instrumentation,ERC-2024_PE4
+931,ERC-2024_PE4_8,"PE4_8 Electrochemistry, electrodialysis, microfluidics, sensors",ERC-2024_PE4
+932,ERC-2024_PE4_9,PE4_9 Method development in chemistry,ERC-2024_PE4
+933,ERC-2024_PE4_10,PE4_10 Heterogeneous catalysis,ERC-2024_PE4
+934,ERC-2024_PE4_11,PE4_11 Physical chemistry of biological systems,ERC-2024_PE4
+935,ERC-2024_PE4_12,"PE4_12 Chemical reactions: mechanisms, dynamics, kinetics and catalytic reactions",ERC-2024_PE4
+936,ERC-2024_PE4_13,PE4_13 Theoretical and computational chemistry,ERC-2024_PE4
+937,ERC-2024_PE4_14,PE4_14 Radiation and Nuclear chemistry,ERC-2024_PE4
+938,ERC-2024_PE4_15,PE4_15 Photochemistry,ERC-2024_PE4
+939,ERC-2024_PE4_16,PE4_16 Corrosion,ERC-2024_PE4
+940,ERC-2024_PE4_17,PE4_17 Characterisation methods of materials,ERC-2024_PE4
+941,ERC-2024_PE4_18,PE4_18 Environment chemistry,ERC-2024_PE4
+942,ERC-2024_PE5,PE5 - Physical Sciences and Engineering: Synthetic Chemistry and Materials,ERC-2024
+943,ERC-2024_PE5_1,PE5_1 Structural properties of materials,ERC-2024_PE5
+944,ERC-2024_PE5_2,PE5_2 Solid state materials chemistry,ERC-2024_PE5
+945,ERC-2024_PE5_3,PE5_3 Surface modification,ERC-2024_PE5
+946,ERC-2024_PE5_4,PE5_4 Thin films,ERC-2024_PE5
+947,ERC-2024_PE5_5,PE5_5 Ionic liquids,ERC-2024_PE5
+948,ERC-2024_PE5_6,"PE5_6 New materials: oxides, alloys, composite, organic-inorganic hybrid, nanoparticles",ERC-2024_PE5
+949,ERC-2024_PE5_7,PE5_7 Biomaterials synthesis,ERC-2024_PE5
+950,ERC-2024_PE5_8,PE5_8 Intelligent materials synthesis – self assembled materials,ERC-2024_PE5
+951,ERC-2024_PE5_9,PE5_9 Coordination chemistry,ERC-2024_PE5
+952,ERC-2024_PE5_10,PE5_10 Colloid chemistry,ERC-2024_PE5
+953,ERC-2024_PE5_11,PE5_11 Biological chemistry and chemical biology,ERC-2024_PE5
+954,ERC-2024_PE5_12,PE5_12 Chemistry of condensed matter,ERC-2024_PE5
+955,ERC-2024_PE5_13,PE5_13 Homogeneous catalysis,ERC-2024_PE5
+956,ERC-2024_PE5_14,PE5_14 Macromolecular chemistry,ERC-2024_PE5
+957,ERC-2024_PE5_15,PE5_15 Polymer chemistry,ERC-2024_PE5
+958,ERC-2024_PE5_16,PE5_16 Supramolecular chemistry,ERC-2024_PE5
+959,ERC-2024_PE5_17,PE5_17 Organic chemistry,ERC-2024_PE5
+960,ERC-2024_PE5_18,PE5_18 Medicinal chemistry,ERC-2024_PE5
+961,ERC-2024_PE6,PE6 - Physical Sciences and Engineering: Computer Science and Informatics,ERC-2024
+962,ERC-2024_PE6_1,"PE6_1 Computer architecture, embedded systems, operating systems",ERC-2024_PE6
+963,ERC-2024_PE6_2,"PE6_2 Distributed systems, parallel computing, sensor networks, cyber-physical systems",ERC-2024_PE6
+964,ERC-2024_PE6_3,"PE6_3 Software engineering, programming languages and systems",ERC-2024_PE6
+965,ERC-2024_PE6_4,"PE6_4 Theoretical computer science, formal methods, automata",ERC-2024_PE6
+966,ERC-2024_PE6_5,"PE6_5 Security, privacy, cryptology, quantum cryptography",ERC-2024_PE6
+967,ERC-2024_PE6_6,"PE6_6 Algorithms and complexity, distributed, parallel and network algorithms, algorithmic game theory",ERC-2024_PE6
+968,ERC-2024_PE6_7,"PE6_7 Artificial intelligence, intelligent systems, natural language processing",ERC-2024_PE6
+969,ERC-2024_PE6_8,"PE6_8 Computer graphics, computer vision, multimedia, computer games",ERC-2024_PE6
+970,ERC-2024_PE6_9,"PE6_9 Human computer interaction and interface, visualisation",ERC-2024_PE6
+971,ERC-2024_PE6_10,"PE6_10 Web and information systems, data management systems, information retrieval and digital libraries, data fusion",ERC-2024_PE6
+972,ERC-2024_PE6_11,"PE6_11 Machine learning, statistical data processing and applications using signal processing (e.g. speech, image, video)",ERC-2024_PE6
+973,ERC-2024_PE6_12,"PE6_12 Scientific computing, simulation and modelling tools",ERC-2024_PE6
+974,ERC-2024_PE6_13,"PE6_13 Bioinformatics, bio-inspired computing, and natural computing",ERC-2024_PE6
+975,ERC-2024_PE6_14,"PE6_14 Quantum computing (formal methods, algorithms and other computer science aspects)",ERC-2024_PE6
+976,ERC-2024_PE7,PE7 - Physical Sciences and Engineering: Systems and Communication Engineering,ERC-2024
+977,ERC-2024_PE7_1,PE7_1 Control engineering,ERC-2024_PE7
+978,ERC-2024_PE7_2,PE7_2 Electrical engineering: power components and/or systems,ERC-2024_PE7
+979,ERC-2024_PE7_3,PE7_3 Simulation engineering and modelling,ERC-2024_PE7
+980,ERC-2024_PE7_4,PE7_4 (Micro- and nano-) systems engineering,ERC-2024_PE7
+981,ERC-2024_PE7_5,"PE7_5 (Micro- and nano-) electronic, optoelectronic and photonic components",ERC-2024_PE7
+982,ERC-2024_PE7_6,"PE7_6 Communication systems, wireless technology, high-frequency technology",ERC-2024_PE7
+983,ERC-2024_PE7_7,PE7_7 Signal processing,ERC-2024_PE7
+984,ERC-2024_PE7_8,"PE7_8 Networks, e.g. communication networks and nodes, Internet of Things, sensor networks, networks of robots",ERC-2024_PE7
+985,ERC-2024_PE7_9,PE7_9 Man-machine interfaces,ERC-2024_PE7
+986,ERC-2024_PE7_10,PE7_10 Robotics,ERC-2024_PE7
+987,ERC-2024_PE7_11,"PE7_11 Components and systems for applications (in e.g. medicine, biology, environment)",ERC-2024_PE7
+988,ERC-2024_PE7_12,"PE7_12 Electrical energy production, distribution, applications",ERC-2024_PE7
+989,ERC-2024_PE8,PE8 - Physical Sciences and Engineering: Products and Processes Engineering,ERC-2024
+990,ERC-2024_PE8_1,PE8_1 Aerospace engineering,ERC-2024_PE8
+991,ERC-2024_PE8_2,"PE8_2 Chemical engineering, technical chemistry",ERC-2024_PE8
+992,ERC-2024_PE8_3,"PE8_3 Civil engineering, architecture, offshore construction, lightweight construction, geotechnics",ERC-2024_PE8
+993,ERC-2024_PE8_4,PE8_4 Computational engineering,ERC-2024_PE8
+994,ERC-2024_PE8_5,PE8_5 Fluid mechanics,ERC-2024_PE8
+995,ERC-2024_PE8_6,PE8_6 Energy processes engineering,ERC-2024_PE8
+996,ERC-2024_PE8_7,PE8_7 Mechanical engineering,ERC-2024_PE8
+997,ERC-2024_PE8_8,"PE8_8 Propulsion engineering, e.g. hydraulic, turbo, piston, hybrid engines",ERC-2024_PE8
+998,ERC-2024_PE8_9,"PE8_9 Production technology, process engineering",ERC-2024_PE8
+999,ERC-2024_PE8_10,PE8_10 Manufacturing engineering and industrial design,ERC-2024_PE8
+1000,ERC-2024_PE8_11,"PE8_11 Environmental engineering, e.g. sustainable design, waste and water treatment, recycling, regeneration or recovery of compounds, carbon capture & storage",ERC-2024_PE8
+1001,ERC-2024_PE8_12,PE8_12 Naval/marine engineering,ERC-2024_PE8
+1002,ERC-2024_PE8_13,PE8_13 Industrial bioengineering,ERC-2024_PE8
+1003,ERC-2024_PE8_14,PE8_14 Automotive and rail engineering; multi-/inter-modal transport engineering,ERC-2024_PE8
+1004,ERC-2024_PE9,PE9 - Physical Sciences and Engineering: Universe Sciences,ERC-2024
+1005,ERC-2024_PE9_1,PE9_1 Solar physics – the Sun and the heliosphere,ERC-2024_PE9
+1006,ERC-2024_PE9_2,PE9_2 Solar system science,ERC-2024_PE9
+1007,ERC-2024_PE9_3,"PE9_3 Exoplanetary science, formation and characterization of extrasolar planets",ERC-2024_PE9
+1008,ERC-2024_PE9_4,PE9_4 Astrobiology,ERC-2024_PE9
+1009,ERC-2024_PE9_5,PE9_5 Interstellar medium and star formation,ERC-2024_PE9
+1010,ERC-2024_PE9_6,"PE9_6 Stars – stellar physics, stellar systems",ERC-2024_PE9
+1011,ERC-2024_PE9_7,PE9_7 The Milky Way,ERC-2024_PE9
+1012,ERC-2024_PE9_8,"PE9_8 Galaxies – formation, evolution, clusters",ERC-2024_PE9
+1013,ERC-2024_PE9_9,"PE9_9 Cosmology and large-scale structure, dark matter, dark energy",ERC-2024_PE9
+1014,ERC-2024_PE9_10,PE9_10 Relativistic astrophysics and compact objects,ERC-2024_PE9
+1015,ERC-2024_PE9_11,PE9_11 Gravitational wave astronomy,ERC-2024_PE9
+1016,ERC-2024_PE9_12,PE9_12 High-energy and particle astronomy,ERC-2024_PE9
+1017,ERC-2024_PE9_13,"PE9_13 Astronomical instrumentation and data, e.g. telescopes, detectors, techniques, archives, analyses",ERC-2024_PE9
+1018,ERC-2024_PE10,PE10 - Physical Sciences and Engineering: Earth System Science,ERC-2024
+1019,ERC-2024_PE10_1,"PE10_1 Atmospheric chemistry, atmospheric composition, air pollution",ERC-2024_PE10
+1020,ERC-2024_PE10_2,"PE10_2 Meteorology, atmospheric physics and dynamics",ERC-2024_PE10
+1021,ERC-2024_PE10_3,PE10_3 Climatology and climate change,ERC-2024_PE10
+1022,ERC-2024_PE10_4,"PE10_4 Terrestrial ecology, land cover change",ERC-2024_PE10
+1023,ERC-2024_PE10_5,"PE10_5 Geology, tectonics, volcanology",ERC-2024_PE10
+1024,ERC-2024_PE10_6,"PE10_6 Palaeoclimatology, palaeoecology",ERC-2024_PE10
+1025,ERC-2024_PE10_7,"PE10_7 Physics of earth’s interior, seismology, geodynamics",ERC-2024_PE10
+1026,ERC-2024_PE10_8,"PE10_8 Oceanography (physical, chemical, biological, geological)",ERC-2024_PE10
+1027,ERC-2024_PE10_9,"PE10_9 Biogeochemistry, biogeochemical cycles, environmental chemistry",ERC-2024_PE10
+1028,ERC-2024_PE10_10,"PE10_10 Mineralogy, petrology, igneous petrology, metamorphic petrology",ERC-2024_PE10
+1029,ERC-2024_PE10_11,"PE10_11 Geochemistry, cosmochemistry, crystal chemistry, isotope geochemistry, thermodynamics",ERC-2024_PE10
+1030,ERC-2024_PE10_12,"PE10_12 Sedimentology, soil science, palaeontology, earth evolution",ERC-2024_PE10
+1031,ERC-2024_PE10_13,"PE10_13 Physical geography, geomorphology",ERC-2024_PE10
+1032,ERC-2024_PE10_14,PE10_14 Earth observations from space/remote sensing,ERC-2024_PE10
+1033,ERC-2024_PE10_15,"PE10_15 Geomagnetism, palaeomagnetism",ERC-2024_PE10
+1034,ERC-2024_PE10_16,"PE10_16 Ozone, upper atmosphere, ionosphere",ERC-2024_PE10
+1035,ERC-2024_PE10_17,"PE10_17 Hydrology, hydrogeology, engineering and environmental geology, water and soil pollution",ERC-2024_PE10
+1036,ERC-2024_PE10_18,"PE10_18 Cryosphere, dynamics of snow and ice cover, sea ice, permafrosts and ice sheets",ERC-2024_PE10
+1037,ERC-2024_PE10_19,PE10_19 Planetary geology and geophysics,ERC-2024_PE10
+1038,ERC-2024_PE10_20,PE10_20 Geohazards,ERC-2024_PE10
+1039,ERC-2024_PE10_21,PE10_21 Earth system modelling and interactions,ERC-2024_PE10
+1040,ERC-2024_PE11,PE11 - Physical Sciences and Engineering: Materials Engineering,ERC-2024
+1041,ERC-2024_PE11_1,"PE11_1 Engineering of biomaterials, biomimetic, bioinspired and bio-enabled materials",ERC-2024_PE11
+1042,ERC-2024_PE11_2,PE11_2 Engineering of metals and alloys,ERC-2024_PE11
+1043,ERC-2024_PE11_3,PE11_3 Engineering of ceramics and glasses,ERC-2024_PE11
+1044,ERC-2024_PE11_4,PE11_4 Engineering of polymers and plastics,ERC-2024_PE11
+1045,ERC-2024_PE11_5,PE11_5 Engineering of composites and hybrid materials,ERC-2024_PE11
+1046,ERC-2024_PE11_6,PE11_6 Engineering of carbon materials,ERC-2024_PE11
+1047,ERC-2024_PE11_7,PE11_7 Engineering of metal oxides,ERC-2024_PE11
+1048,ERC-2024_PE11_8,PE11_8 Engineering of alternative established or emergent materials,ERC-2024_PE11
+1049,ERC-2024_PE11_9,"PE11_9 Nanomaterials engineering, e.g. nanoparticles, nanoporous materials, 1D & 2D nanomaterials",ERC-2024_PE11
+1050,ERC-2024_PE11_10,"PE11_10 Soft materials engineering, e.g. gels, foams, colloids",ERC-2024_PE11
+1051,ERC-2024_PE11_11,"PE11_11 Porous materials engineering, e.g. covalent-organic, metal-organic, porous aromatic frameworks",ERC-2024_PE11
+1052,ERC-2024_PE11_12,PE11_12 Semi-conducting and magnetic materials engineering,ERC-2024_PE11
+1053,ERC-2024_PE11_13,PE11_13 Metamaterials engineering,ERC-2024_PE11
+1054,ERC-2024_PE11_14,PE11_14 Computational methods for materials engineering,ERC-2024_PE11
+1055,ERC-2024_LS1,"LS1 - Life Sciences: Molecules of Life: Biological Mechanisms, Structures and Functions",ERC-2024
+1056,ERC-2024_LS1_1,"LS1_1 Macromolecular complexes including interactions involving nucleic acids, proteins, lipids and carbohydrates",ERC-2024_LS1
+1057,ERC-2024_LS1_2,LS1_2 Biochemistry,ERC-2024_LS1
+1058,ERC-2024_LS1_3,LS1_3 DNA and RNA biology,ERC-2024_LS1
+1059,ERC-2024_LS1_4,LS1_4 Protein biology,ERC-2024_LS1
+1060,ERC-2024_LS1_5,LS1_5 Lipid biology,ERC-2024_LS1
+1061,ERC-2024_LS1_6,LS1_6 Glycobiology,ERC-2024_LS1
+1062,ERC-2024_LS1_7,"LS1_7 Molecular biophysics, biomechanics, bioenergetics",ERC-2024_LS1
+1063,ERC-2024_LS1_8,LS1_8 Structural biology,ERC-2024_LS1
+1064,ERC-2024_LS1_9,LS1_9 Molecular mechanisms of signalling processes,ERC-2024_LS1
+1065,ERC-2024_LS1_10,LS1_10 Synthetic biology,ERC-2024_LS1
+1066,ERC-2024_LS1_11,LS1_11 Chemical biology,ERC-2024_LS1
+1067,ERC-2024_LS1_12,LS1_12 Protein design,ERC-2024_LS1
+1068,ERC-2024_LS1_13,LS1_13 Early translational research and drug design,ERC-2024_LS1
+1069,ERC-2024_LS1_14,"LS1_14 Innovative methods and modelling in molecular, structural and synthetic biology",ERC-2024_LS1
+1070,ERC-2024_LS2,LS2 - Life Sciences: Integrative Biology: from Genes and Genomes to Systems,ERC-2024
+1071,ERC-2024_LS2_1,LS2_1 Genetics,ERC-2024_LS2
+1072,ERC-2024_LS2_2,LS2_2 Gene editing,ERC-2024_LS2
+1073,ERC-2024_LS2_3,LS2_3 Epigenetics,ERC-2024_LS2
+1074,ERC-2024_LS2_4,LS2_4 Gene regulation,ERC-2024_LS2
+1075,ERC-2024_LS2_5,LS2_5 Genomics,ERC-2024_LS2
+1076,ERC-2024_LS2_6,LS2_6 Metagenomics,ERC-2024_LS2
+1077,ERC-2024_LS2_7,LS2_7 Transcriptomics,ERC-2024_LS2
+1078,ERC-2024_LS2_8,LS2_8 Proteomics,ERC-2024_LS2
+1079,ERC-2024_LS2_9,LS2_9 Metabolomics,ERC-2024_LS2
+1080,ERC-2024_LS2_10,LS2_10 Glycomics/Lipidomics,ERC-2024_LS2
+1081,ERC-2024_LS2_11,LS2_11 Bioinformatics and computational biology,ERC-2024_LS2
+1082,ERC-2024_LS2_12,LS2_12 Biostatistics,ERC-2024_LS2
+1083,ERC-2024_LS2_13,LS2_13 Systems biology,ERC-2024_LS2
+1084,ERC-2024_LS2_14,LS2_14 Genetic diseases,ERC-2024_LS2
+1085,ERC-2024_LS2_15,LS2_15 Integrative biology for personalised medicine,ERC-2024_LS2
+1086,ERC-2024_LS2_16,LS2_16 Innovative methods and modelling in integrative biology,ERC-2024_LS2
+1087,ERC-2024_LS3,"LS3 - Life Sciences: Cell Biology, Development, Stem Cells and Regeneration",ERC-2024
+1088,ERC-2024_LS3_1,"LS3_1 Cell cycle, cell division and growth",ERC-2024_LS3
+1089,ERC-2024_LS3_2,"LS3_2 Cell senescence, cell death, autophagy, cell ageing",ERC-2024_LS3
+1090,ERC-2024_LS3_3,"LS3_3 Cell behaviour, including control of cell shape, cell migration",ERC-2024_LS3
+1091,ERC-2024_LS3_4,"LS3_4 Cell junctions, cell adhesion, the extracellular matrix, cell communication",ERC-2024_LS3
+1092,ERC-2024_LS3_5,"LS3_5 Cell signalling and signal transduction, exosome biology",ERC-2024_LS3
+1093,ERC-2024_LS3_6,LS3_6 Organelle biology and trafficking,ERC-2024_LS3
+1094,ERC-2024_LS3_7,"LS3_7 Mechanobiology of cells, tissues and organs",ERC-2024_LS3
+1095,ERC-2024_LS3_8,"LS3_8 Embryogenesis, pattern formation, morphogenesis",ERC-2024_LS3
+1096,ERC-2024_LS3_9,"LS3_9 Cell differentiation, formation of tissues and organs",ERC-2024_LS3
+1097,ERC-2024_LS3_10,LS3_10 Developmental genetics,ERC-2024_LS3
+1098,ERC-2024_LS3_11,LS3_11 Evolution of developmental strategies,ERC-2024_LS3
+1099,ERC-2024_LS3_12,LS3_12 Organoids,ERC-2024_LS3
+1100,ERC-2024_LS3_13,LS3_13 Stem cells,ERC-2024_LS3
+1101,ERC-2024_LS3_14,LS3_14 Regeneration,ERC-2024_LS3
+1102,ERC-2024_LS3_15,LS3_15 Development of cell-based therapeutic approaches for tissue regeneration,ERC-2024_LS3
+1103,ERC-2024_LS3_16,LS3_16 Functional imaging of cells and tissues,ERC-2024_LS3
+1104,ERC-2024_LS3_17,"LS3_17 Theoretical modelling in cellular, developmental and regenerative biology",ERC-2024_LS3
+1105,ERC-2024_LS4,"LS4 - Life Sciences: Physiology in Health, Disease and Ageing",ERC-2024
+1106,ERC-2024_LS4_1,LS4_1 Organ and tissue physiology and pathophysiology,ERC-2024_LS4
+1107,ERC-2024_LS4_2,LS4_2 Comparative physiology,ERC-2024_LS4
+1108,ERC-2024_LS4_3,LS4_3 Physiology of ageing,ERC-2024_LS4
+1109,ERC-2024_LS4_4,LS4_4 Endocrinology,ERC-2024_LS4
+1110,ERC-2024_LS4_5,LS4_5 Non-hormonal mechanisms of inter-organ and tissue communication,ERC-2024_LS4
+1111,ERC-2024_LS4_6,LS4_6 Microbiome and host physiology,ERC-2024_LS4
+1112,ERC-2024_LS4_7,LS4_7 Nutrition and exercise physiology,ERC-2024_LS4
+1113,ERC-2024_LS4_8,LS4_8 Impact of stress (including environmental stress) on physiology,ERC-2024_LS4
+1114,ERC-2024_LS4_9,"LS4_9 Metabolism and metabolic disorders, including diabetes and obesity",ERC-2024_LS4
+1115,ERC-2024_LS4_10,LS4_10 The cardiovascular system and cardiovascular diseases,ERC-2024_LS4
+1116,ERC-2024_LS4_11,LS4_11 Haematopoiesis and blood diseases,ERC-2024_LS4
+1117,ERC-2024_LS4_12,LS4_12 Cancer,ERC-2024_LS4
+1118,ERC-2024_LS4_13,LS4_13 Other non-communicable diseases (except disorders of the nervous system and immunity-related diseases),ERC-2024_LS4
+1119,ERC-2024_LS5,LS5 - Life Sciences: Neuroscience and Disorders of the Nervous System,ERC-2024
+1120,ERC-2024_LS5_1,LS5_1 Neuronal cells,ERC-2024_LS5
+1121,ERC-2024_LS5_2,LS5_2 Glial cells and neuronal-glial communication,ERC-2024_LS5
+1122,ERC-2024_LS5_3,LS5_3 Neural development and related disorders,ERC-2024_LS5
+1123,ERC-2024_LS5_4,LS5_4 Neural stem cells,ERC-2024_LS5
+1124,ERC-2024_LS5_5,LS5_5 Neural networks and plasticity,ERC-2024_LS5
+1125,ERC-2024_LS5_6,LS5_6 Neurovascular biology and blood-brain barrier,ERC-2024_LS5
+1126,ERC-2024_LS5_7,"LS5_7 Sensory systems, sensation and perception, including pain",ERC-2024_LS5
+1127,ERC-2024_LS5_8,"LS5_8 Neural basis of behaviour (e.g. sleep, consciousness, addiction)",ERC-2024_LS5
+1128,ERC-2024_LS5_9,"LS5_9 Neural basis of cognition (e.g. learning, memory, attention, emotions, speech)",ERC-2024_LS5
+1129,ERC-2024_LS5_10,LS5_10 Ageing of the nervous system,ERC-2024_LS5
+1130,ERC-2024_LS5_11,LS5_11 Neurological and neurodegenerative disorders,ERC-2024_LS5
+1131,ERC-2024_LS5_12,LS5_12 Mental disorders,ERC-2024_LS5
+1132,ERC-2024_LS5_13,"LS5_13 Nervous system injuries and trauma, stroke",ERC-2024_LS5
+1133,ERC-2024_LS5_14,LS5_14 Repair and regeneration of the nervous system,ERC-2024_LS5
+1134,ERC-2024_LS5_15,"LS5_15 Neuroimmunology, neuroinflammation",ERC-2024_LS5
+1135,ERC-2024_LS5_16,"LS5_16 Systems and computational neuroscience (e.g. modelling, simulation, brain oscillations, connectomics)",ERC-2024_LS5
+1136,ERC-2024_LS5_17,LS5_17 Imaging in neuroscience,ERC-2024_LS5
+1137,ERC-2024_LS5_18,LS5_18 Innovative methods and tools for neuroscience,ERC-2024_LS5
+1138,ERC-2024_LS6,"LS6 - Life Sciences: Immunity, Infection and Immunotherapy",ERC-2024
+1139,ERC-2024_LS6_1,LS6_1 Innate immunity,ERC-2024_LS6
+1140,ERC-2024_LS6_2,LS6_2 Adaptive immunity,ERC-2024_LS6
+1141,ERC-2024_LS6_3,LS6_3 Regulation of the immune response,ERC-2024_LS6
+1142,ERC-2024_LS6_4,LS6_4 Immune-related diseases,ERC-2024_LS6
+1143,ERC-2024_LS6_5,"LS6_5 Biology of pathogens (e.g. bacteria, viruses, parasites, fungi)",ERC-2024_LS6
+1144,ERC-2024_LS6_6,LS6_6 Infectious diseases,ERC-2024_LS6
+1145,ERC-2024_LS6_7,LS6_7 Mechanisms of infection,ERC-2024_LS6
+1146,ERC-2024_LS6_8,LS6_8 Biological basis of prevention and treatment of infection,ERC-2024_LS6
+1147,ERC-2024_LS6_9,"LS6_9 Antimicrobials, antimicrobial resistance",ERC-2024_LS6
+1148,ERC-2024_LS6_10,LS6_10 Vaccine development,ERC-2024_LS6
+1149,ERC-2024_LS6_11,"LS6_11 Innovative immunological tools and approaches, including therapies",ERC-2024_LS6
+1150,ERC-2024_LS7,"LS7 - Life Sciences: Prevention, Diagnosis and Treatment of Human Diseases",ERC-2024
+1151,ERC-2024_LS7_1,"LS7_1 Medical imaging for prevention, diagnosis and monitoring of diseases",ERC-2024_LS7
+1152,ERC-2024_LS7_2,"LS7_2 Medical technologies and tools (including genetic tools and biomarkers) for prevention, diagnosis, monitoring and treatment of diseases",ERC-2024_LS7
+1153,ERC-2024_LS7_3,LS7_3 Nanomedicine,ERC-2024_LS7
+1154,ERC-2024_LS7_4,LS7_4 Regenerative medicine,ERC-2024_LS7
+1155,ERC-2024_LS7_5,"LS7_5 Applied gene, cell and immune therapies",ERC-2024_LS7
+1156,ERC-2024_LS7_6,"LS7_6 Other medical therapeutic interventions, including transplantation",ERC-2024_LS7
+1157,ERC-2024_LS7_7,LS7_7 Pharmacology and toxicology,ERC-2024_LS7
+1158,ERC-2024_LS7_8,"LS7_8 Effectiveness of interventions, including resistance to therapies",ERC-2024_LS7
+1159,ERC-2024_LS7_9,LS7_9 Public health and epidemiology,ERC-2024_LS7
+1160,ERC-2024_LS7_10,LS7_10 Preventative and prognostic medicine,ERC-2024_LS7
+1161,ERC-2024_LS7_11,"LS7_11 Environmental health, occupational medicine",ERC-2024_LS7
+1162,ERC-2024_LS7_12,"LS7_12 Health care, including care for the ageing population",ERC-2024_LS7
+1163,ERC-2024_LS7_13,LS7_13 Palliative medicine,ERC-2024_LS7
+1164,ERC-2024_LS7_14,"LS7_14 Digital medicine, e-medicine, medical applications of artificial intelligence",ERC-2024_LS7
+1165,ERC-2024_LS7_15,LS7_15 Medical ethics,ERC-2024_LS7
+1166,ERC-2024_LS8,"LS8 - Life Sciences: Environmental Biology, Ecology and Evolution",ERC-2024
+1167,ERC-2024_LS8_1,"LS8_1 Ecosystem and community ecology, macroecology",ERC-2024_LS8
+1168,ERC-2024_LS8_2,LS8_2 Biodiversity,ERC-2024_LS8
+1169,ERC-2024_LS8_3,LS8_3 Conservation biology,ERC-2024_LS8
+1170,ERC-2024_LS8_4,"LS8_4 Population biology, population dynamics, population genetics",ERC-2024_LS8
+1171,ERC-2024_LS8_5,"LS8_5 Biological aspects of environmental change, including climate change",ERC-2024_LS8
+1172,ERC-2024_LS8_6,LS8_6 Evolutionary ecology,ERC-2024_LS8
+1173,ERC-2024_LS8_7,LS8_7 Evolutionary genetics,ERC-2024_LS8
+1174,ERC-2024_LS8_8,"LS8_8 Phylogenetics, systematics, comparative biology",ERC-2024_LS8
+1175,ERC-2024_LS8_9,LS8_9 Macroevolution and paleobiology,ERC-2024_LS8
+1176,ERC-2024_LS8_10,LS8_10 Ecology and evolution of species interactions,ERC-2024_LS8
+1177,ERC-2024_LS8_11,LS8_11 Behavioural ecology and evolution,ERC-2024_LS8
+1178,ERC-2024_LS8_12,LS8_12 Microbial ecology and evolution,ERC-2024_LS8
+1179,ERC-2024_LS8_13,LS8_13 Marine biology and ecology,ERC-2024_LS8
+1180,ERC-2024_LS8_14,"LS8_14 Ecophysiology, from organisms to ecosystems",ERC-2024_LS8
+1181,ERC-2024_LS8_15,"LS8_15 Theoretical developments and modelling in environmental biology, ecology, and evolution",ERC-2024_LS8
+1182,ERC-2024_LS9,LS9 - Life Sciences: Biotechnology and Biosystems Engineering,ERC-2024
+1183,ERC-2024_LS9_1,LS9_1 Bioengineering for synthetic and chemical biology,ERC-2024_LS9
+1184,ERC-2024_LS9_2,"LS9_2 Applied genetics, gene editing and transgenic organisms",ERC-2024_LS9
+1185,ERC-2024_LS9_3,"LS9_3 Bioengineering of cells, tissues, organs and organisms",ERC-2024_LS9
+1186,ERC-2024_LS9_4,LS9_4 Microbial biotechnology and bioengineering,ERC-2024_LS9
+1187,ERC-2024_LS9_5,LS9_5 Food biotechnology and bioengineering,ERC-2024_LS9
+1188,ERC-2024_LS9_6,LS9_6 Marine biotechnology and bioengineering,ERC-2024_LS9
+1189,ERC-2024_LS9_7,LS9_7 Environmental biotechnology and bioengineering,ERC-2024_LS9
+1190,ERC-2024_LS9_8,"LS9_8 Applied plant sciences, plant breeding, agroecology and soil biology",ERC-2024_LS9
+1191,ERC-2024_LS9_9,LS9_9 Plant pathology and pest resistance,ERC-2024_LS9
+1192,ERC-2024_LS9_10,LS9_10 Veterinary and applied animal sciences,ERC-2024_LS9
+1193,ERC-2024_LS9_11,"LS9_11 Biomass production and utilisation, biofuels",ERC-2024_LS9
+1194,ERC-2024_LS9_12,"LS9_12 Ecotoxicology, biohazards and biosafety",ERC-2024_LS9
+1195,ERC-2024_SH1,"SH1 - Social Sciences and Humanities: Individuals, Markets and Organisations",ERC-2024
+1196,ERC-2024_SH1_1,"SH1_1 Macroeconomics; monetary economics; economic growth, labour economics",ERC-2024_SH1
+1197,ERC-2024_SH1_2,SH1_2 International trade; international business; spatial economics,ERC-2024_SH1
+1198,ERC-2024_SH1_3,SH1_3 Development economics political economics,ERC-2024_SH1
+1199,ERC-2024_SH1_4,SH1_4 Finance; financial markets,ERC-2024_SH1
+1200,ERC-2024_SH1_5,SH1_5 Corporate finance; international finance,ERC-2024_SH1
+1201,ERC-2024_SH1_6,"SH1_6 Banking, insurance",ERC-2024_SH1
+1202,ERC-2024_SH1_7,"SH1_7 Accounting, asset prices, auditing",ERC-2024_SH1
+1203,ERC-2024_SH1_8,"SH1_8 Econometrics, game theory, decision theory",ERC-2024_SH1
+1204,ERC-2024_SH1_9,SH1_9 Behavioural economics; experimental economics; neuro-economics,ERC-2024_SH1
+1205,ERC-2024_SH1_10,"SH1_10 Microeconomics, industrial organisation, applied microeconomics",ERC-2024_SH1
+1206,ERC-2024_SH1_11,"SH1_11 Innovation, research & development, entrepreneurship",ERC-2024_SH1
+1207,ERC-2024_SH1_12,"SH1_12 Management; operations management, international management",ERC-2024_SH1
+1208,ERC-2024_SH1_13,SH1_13 Human resource management; organisational behaviour,ERC-2024_SH1
+1209,ERC-2024_SH1_14,"SH1_14 Strategy, operation research",ERC-2024_SH1
+1210,ERC-2024_SH1_15,"SH1_15 Marketing, consumer behaviour",ERC-2024_SH1
+1211,ERC-2024_SH1_16,"SH1_16 Quantitative economic history, economic systems, institutional economics",ERC-2024_SH1
+1212,ERC-2024_SH2,"SH2 - Social Sciences and Humanities: Institutions, Governance and Legal Systems",ERC-2024
+1213,ERC-2024_SH2_1,"SH2_1 Political systems, governance",ERC-2024_SH2
+1214,ERC-2024_SH2_2,SH2_2 Democratisation and social movements,ERC-2024_SH2
+1215,ERC-2024_SH2_3,"SH2_3 Conflict resolution, war, peace building",ERC-2024_SH2
+1216,ERC-2024_SH2_4,"SH2_4 Legal studies, comparative law, law and economics",ERC-2024_SH2
+1217,ERC-2024_SH2_5,"SH2_5 Constitutions, human rights, international law",ERC-2024_SH2
+1218,ERC-2024_SH2_6,"SH2_6 International relations, global and transnational governance",ERC-2024_SH2
+1219,ERC-2024_SH2_7,SH2_7 Humanitarian assistance and development,ERC-2024_SH2
+1220,ERC-2024_SH2_8,SH2_8 Political and legal philosophy,ERC-2024_SH2
+1221,ERC-2024_SH2_9,SH2_9 Digital approaches to political science and law,ERC-2024_SH2
+1222,ERC-2024_SH3,SH3 - Social Sciences and Humanities: The Social World and Its Interactions,ERC-2024
+1223,ERC-2024_SH3_1,"SH3_1 Social structure, social mobility, social innovation",ERC-2024_SH3
+1224,ERC-2024_SH3_2,"SH3_2 Inequalities, discrimination, prejudice",ERC-2024_SH3
+1225,ERC-2024_SH3_3,"SH3_3 Aggression and violence, antisocial behaviour, crime",ERC-2024_SH3
+1226,ERC-2024_SH3_4,"SH3_4 Social integration, exclusion, prosocial behaviour",ERC-2024_SH3
+1227,ERC-2024_SH3_5,SH3_5 Social attitudes and beliefs,ERC-2024_SH3
+1228,ERC-2024_SH3_6,SH3_6 Social influence; power and group behaviour,ERC-2024_SH3
+1229,ERC-2024_SH3_7,"SH3_7 Social policies, welfare, work and employment",ERC-2024_SH3
+1230,ERC-2024_SH3_8,SH3_8 Poverty and poverty alleviation,ERC-2024_SH3
+1231,ERC-2024_SH3_9,"SH3_9 Social aspects of teaching and learning, curriculum studies, education and educational policies",ERC-2024_SH3
+1232,ERC-2024_SH3_10,"SH3_10 Communication and information, networks, media",ERC-2024_SH3
+1233,ERC-2024_SH3_11,SH3_11 Digital social research,ERC-2024_SH3
+1234,ERC-2024_SH3_12,SH3_12 Social studies of science and technology,ERC-2024_SH3
+1235,ERC-2024_SH4,SH4 - Social Sciences and Humanities: The Human Mind and Its Complexity,ERC-2024
+1236,ERC-2024_SH4_1,"SH4_1 Cognitive basis of human development, developmental disorders; comparative cognition",ERC-2024_SH4
+1237,ERC-2024_SH4_2,SH4_2 Personality and social cognition; emotion,ERC-2024_SH4
+1238,ERC-2024_SH4_3,SH4_3 Clinical and health psychology,ERC-2024_SH4
+1239,ERC-2024_SH4_4,SH4_4 Neurocognitive psychology,ERC-2024_SH4
+1240,ERC-2024_SH4_5,"SH4_5 Attention, perception, action, consciousness",ERC-2024_SH4
+1241,ERC-2024_SH4_6,"SH4_6 Learning, memory; cognition in ageing",ERC-2024_SH4
+1242,ERC-2024_SH4_7,"SH4_7 Reasoning, decision-making; intelligence",ERC-2024_SH4
+1243,ERC-2024_SH4_8,SH4_8 Language learning and processing (first and second languages),ERC-2024_SH4
+1244,ERC-2024_SH4_9,SH4_9 Theoretical linguistics; computational linguistics,ERC-2024_SH4
+1245,ERC-2024_SH4_10,SH4_10 Language typology; historical linguistics,ERC-2024_SH4
+1246,ERC-2024_SH4_11,"SH4_11 Pragmatics, sociolinguistics, linguistic anthropology, discourse analysis",ERC-2024_SH4
+1247,ERC-2024_SH5,SH5 - Social Sciences and Humanities: Texts and Concepts,ERC-2024
+1248,ERC-2024_SH5_1,"SH5_1 Classics, ancient literature",ERC-2024_SH5
+1249,ERC-2024_SH5_2,"SH5_2 Theory and history of literature, comparative literature",ERC-2024_SH5
+1250,ERC-2024_SH5_3,SH5_3 Book studies,ERC-2024_SH5
+1251,ERC-2024_SH5_4,SH5_4 Philology; text and image studies,ERC-2024_SH5
+1252,ERC-2024_SH5_5,SH5_5 Palaeography and codicology,ERC-2024_SH5
+1253,ERC-2024_SH5_6,"SH5_6 Philosophy of mind, philosophy of language",ERC-2024_SH5
+1254,ERC-2024_SH5_7,"SH5_7 Philosophy of science, epistemology, logic",ERC-2024_SH5
+1255,ERC-2024_SH5_8,"SH5_8 Metaphysics, philosophical anthropology; aesthetics",ERC-2024_SH5
+1256,ERC-2024_SH5_9,SH5_9 Ethics and its applications; social philosophy,ERC-2024_SH5
+1257,ERC-2024_SH5_10,SH5_10 History of philosophy,ERC-2024_SH5
+1258,ERC-2024_SH5_11,SH5_11 Digital humanities; digital approaches to literary studies and philosophy,ERC-2024_SH5
+1259,ERC-2024_SH6,SH6 - Social Sciences and Humanities: The Study of the Human Past,ERC-2024
+1260,ERC-2024_SH6_1,"SH6_1 Archaeological methods and theory, history of archaeology",ERC-2024_SH6
+1261,ERC-2024_SH6_2,"SH6_2 Prehistoric archaeology, archaeology of non-literate societies",ERC-2024_SH6
+1262,ERC-2024_SH6_3,SH6_3 Archaeology of early literate societies and early civilizations,ERC-2024_SH6
+1263,ERC-2024_SH6_4,SH6_4 Medieval and post-medieval archaeologies,ERC-2024_SH6
+1264,ERC-2024_SH6_5,"SH6_5 Archaeological science, bioarchaeology, environmental archaeology, geoarchaeology",ERC-2024_SH6
+1265,ERC-2024_SH6_6,"SH6_6 Digital, computational, virtual and geospatial archaeologies",ERC-2024_SH6
+1266,ERC-2024_SH6_7,"SH6_7 Historiography, theory and methods of history, including the analysis of digital data",ERC-2024_SH6
+1267,ERC-2024_SH6_8,"SH6_8 Ancient history, medieval history",ERC-2024_SH6
+1268,ERC-2024_SH6_9,"SH6_9 Early modern, modern, and contemporary history",ERC-2024_SH6
+1269,ERC-2024_SH6_10,SH6_10 Colonial and post-colonial history,ERC-2024_SH6
+1270,ERC-2024_SH6_11,"SH6_11 Global, transnational, and comparative history",ERC-2024_SH6
+1271,ERC-2024_SH6_12,SH6_12 Social and economic history,ERC-2024_SH6
+1272,ERC-2024_SH6_13,"SH6_13 Cultural history, intellectual history",ERC-2024_SH6
+1273,ERC-2024_SH6_14,"SH6_14 History of science and technologies, environmental history",ERC-2024_SH6
+1274,ERC-2024_SH7,"SH7 - Social Sciences and Humanities: Human Mobility, Environment, and Space",ERC-2024
+1275,ERC-2024_SH7_1,"SH7_1 Human, economic and social geography",ERC-2024_SH7
+1276,ERC-2024_SH7_2,SH7_2 Migration,ERC-2024_SH7
+1277,ERC-2024_SH7_3,"SH7_3 Population dynamics: households, family and fertility",ERC-2024_SH7
+1278,ERC-2024_SH7_4,"SH7_4 Social aspects of health, ageing and society",ERC-2024_SH7
+1279,ERC-2024_SH7_5,"SH7_5 Sustainability sciences, environment and resources, ecosystem services",ERC-2024_SH7
+1280,ERC-2024_SH7_6,"SH7_6 Environmental and climate change, societal impact and policy",ERC-2024_SH7
+1281,ERC-2024_SH7_7,"SH7_7 Cities; urban, regional and rural studies",ERC-2024_SH7
+1282,ERC-2024_SH7_8,SH7_8 Land use and planning,ERC-2024_SH7
+1283,ERC-2024_SH7_9,"SH7_9 Energy, transportation and mobility",ERC-2024_SH7
+1284,ERC-2024_SH7_10,"SH7_10 GIS, spatial analysis; digital geography",ERC-2024_SH7
+1285,ERC-2024_SH8,SH8 - Social Sciences and Humanities: Studies of Cultures and Arts,ERC-2024
+1286,ERC-2024_SH8_1,"SH8_1 Kinship; diversity and identities, gender, interethnic relations",ERC-2024_SH8
+1287,ERC-2024_SH8_2,"SH8_2 Religious studies, ritual; symbolic representation",ERC-2024_SH8
+1288,ERC-2024_SH8_3,"SH8_3 Cultural studies and theory, cultural identities and memories, cultural heritage",ERC-2024_SH8
+1289,ERC-2024_SH8_4,"SH8_4 Museums, exhibitions, conservation and restoration",ERC-2024_SH8
+1290,ERC-2024_SH8_5,SH8_5 History of art and of architecture,ERC-2024_SH8
+1291,ERC-2024_SH8_6,"SH8_6 Architecture, design, craft, creative industries",ERC-2024_SH8
+1292,ERC-2024_SH8_7,SH8_7 Music and musicology; history of music,ERC-2024_SH8
+1293,ERC-2024_SH8_8,"SH8_8 Visual and performing arts, screen, arts-based research",ERC-2024_SH8
+1294,ERC-2024_SH8_9,"SH8_9 Digital approaches to anthropology, cultural studies and art",ERC-2024_SH8
+1295,SSD-2024,Settori scientifico-disciplinari,subjects
+1296,AREE-2024_01,Area 01 - Scienze matematiche e informatiche,SSD-2024
+1297,SSD-2024_MATH-01-A,MATH-01/A Logica matematica,AREE-2024_01
+1298,SSD-2024_MATH-01-B,MATH-01/B Didattica e storia della matematica,AREE-2024_01
+1299,SSD-2024_MATH-02-A,MATH-02/A Algebra,AREE-2024_01
+1300,SSD-2024_MATH-02-B,MATH-02/B Geometria,AREE-2024_01
+1301,SSD-2024_MATH-03-A,MATH-03/A Analisi matematica,AREE-2024_01
+1302,SSD-2024_MATH-03-B,MATH-03/B Probabilità e statistica matematica,AREE-2024_01
+1303,SSD-2024_MATH-04-A,MATH-04/A Fisica matematica,AREE-2024_01
+1304,SSD-2024_MATH-05-A,MATH-05/A Analisi numerica,AREE-2024_01
+1305,SSD-2024_MATH-06-A,MATH-06/A Ricerca operativa,AREE-2024_01
+1306,SSD-2024_INFO-01-A,INFO-01/A Informatica,AREE-2024_01
+1307,AREE-2024_02,Area 02 - Scienze fisiche,SSD-2024
+1308,SSD-2024_PHYS-01-A,PHYS-01/A Fisica sperimentale delle interazioni fondamentali e applicazioni,AREE-2024_02
+1309,SSD-2024_PHYS-02-A,"PHYS-02/A Fisica teorica delle interazioni fondamentali, modelli, metodi matematici e applicazioni",AREE-2024_02
+1310,SSD-2024_PHYS-03-A,PHYS-03/A Fisica sperimentale della materia e applicazioni,AREE-2024_02
+1311,SSD-2024_PHYS-04-A,"PHYS-04/A Fisica teorica della materia, modelli, metodi matematici e applicazioni",AREE-2024_02
+1312,SSD-2024_PHYS-05-A,"PHYS-05/A Astrofisica, cosmologia e scienza dello spazio",AREE-2024_02
+1313,SSD-2024_PHYS-05-B,"PHYS-05/B Fisica del sistema terra, dei pianeti, dello spazio e del clima",AREE-2024_02
+1314,SSD-2024_PHYS-06-A,"PHYS-06/A Fisica per le scienze della vita, l'ambiente e i beni culturali",AREE-2024_02
+1315,SSD-2024_PHYS-06-B,PHYS-06/B Didattica e storia della fisica,AREE-2024_02
+1316,AREE-2024_03,Area 03 - Scienze chimiche,SSD-2024
+1317,SSD-2024_CHEM-01-A,CHEM-01/A Chimica analitica,AREE-2024_03
+1318,SSD-2024_CHEM-01-B,CHEM-01/B Chimica dell'ambiente e dei beni culturali,AREE-2024_03
+1319,SSD-2024_CHEM-02-A,CHEM-02/A Chimica fisica,AREE-2024_03
+1320,SSD-2024_CHEM-03-A,CHEM-03/A Chimica generale e inorganica,AREE-2024_03
+1321,SSD-2024_CHEM-04-A,CHEM-04/A Chimica industriale,AREE-2024_03
+1322,SSD-2024_CHEM-05-A,CHEM-05/A Chimica organica,AREE-2024_03
+1323,SSD-2024_CHEM-06-A,CHEM-06/A Fondamenti chimici delle tecnologie,AREE-2024_03
+1324,SSD-2024_CHEM-07-A,CHEM-07/A Chimica farmaceutica,AREE-2024_03
+1325,SSD-2024_CHEM-07-B,CHEM-07/B Chimica degli alimenti,AREE-2024_03
+1326,SSD-2024_CHEM-07-C,CHEM-07/C Chimica e biotecnologia delle fermentazioni,AREE-2024_03
+1327,SSD-2024_CHEM-08-A,"CHEM-08/A Tecnologia, socioeconomia e normativa dei medicinali e dei prodotti per il benessere e per la salute",AREE-2024_03
+1328,AREE-2024_04,Area 04 - Scienze della terra,SSD-2024
+1329,SSD-2024_GEOS-01-A,GEOS-01/A Mineralogia,AREE-2024_04
+1330,SSD-2024_GEOS-01-B,GEOS-01/B Petrologia,AREE-2024_04
+1331,SSD-2024_GEOS-01-C,GEOS-01/C Geochimica e vulcanologia,AREE-2024_04
+1332,SSD-2024_GEOS-01-D,GEOS-01/D Georisorse minerarie e applicazioni mineralogico-petrografiche per l'ambiente e per i beni culturali,AREE-2024_04
+1333,SSD-2024_GEOS-02-A,GEOS-02/A Paleontologia e paleoecologia,AREE-2024_04
+1334,SSD-2024_GEOS-02-B,GEOS-02/B Geologia stratigrafica e sedimentologia,AREE-2024_04
+1335,SSD-2024_GEOS-02-C,GEOS-02/C Geologia strutturale e tettonica,AREE-2024_04
+1336,SSD-2024_GEOS-03-A,GEOS-03/A Geografia fisica e geomorfologia,AREE-2024_04
+1337,SSD-2024_GEOS-03-B,GEOS-03/B Geologia applicata,AREE-2024_04
+1338,SSD-2024_GEOS-04-A,GEOS-04/A Geofisica della terra solida,AREE-2024_04
+1339,SSD-2024_GEOS-04-B,GEOS-04/B Geofisica applicata,AREE-2024_04
+1340,SSD-2024_GEOS-04-C,"GEOS-04/C Oceanografia, meteorologia e climatologia",AREE-2024_04
+1341,AREE-2024_05,Area 05 - Scienze biologiche,SSD-2024
+1342,SSD-2024_BIOS-01-A,BIOS-01/A Botanica generale,AREE-2024_05
+1343,SSD-2024_BIOS-01-B,BIOS-01/B Botanica sistematica,AREE-2024_05
+1344,SSD-2024_BIOS-01-C,BIOS-01/C Botanica ambientale e applicata,AREE-2024_05
+1345,SSD-2024_BIOS-01-D,BIOS-01/D Biologia farmaceutica,AREE-2024_05
+1346,SSD-2024_BIOS-02-A,BIOS-02/A Fisiologia vegetale,AREE-2024_05
+1347,SSD-2024_BIOS-03-A,BIOS-03/A Zoologia,AREE-2024_05
+1348,SSD-2024_BIOS-03-B,BIOS-03/B Antropologia,AREE-2024_05
+1349,SSD-2024_BIOS-04-A,"BIOS-04/A Anatomia, biologia cellulare e biologia dello sviluppo comparate",AREE-2024_05
+1350,SSD-2024_BIOS-05-A,BIOS-05/A Ecologia,AREE-2024_05
+1351,SSD-2024_BIOS-06-A,BIOS-06/A Fisiologia,AREE-2024_05
+1352,SSD-2024_BIOS-07-A,BIOS-07/A Biochimica,AREE-2024_05
+1353,SSD-2024_BIOS-08-A,BIOS-08/A Biologia molecolare,AREE-2024_05
+1354,SSD-2024_BIOS-09-A,BIOS-09/A Biochimica clinica e biologia molecolare clinica,AREE-2024_05
+1355,SSD-2024_BIOS-10-A,BIOS-10/A Biologia cellulare e applicata,AREE-2024_05
+1356,SSD-2024_BIOS-11-A,BIOS-11/A Farmacologia,AREE-2024_05
+1357,SSD-2024_BIOS-12-A,BIOS-12/A Anatomia umana,AREE-2024_05
+1358,SSD-2024_BIOS-13-A,BIOS-13/A Istologia ed embriologia umana,AREE-2024_05
+1359,SSD-2024_BIOS-14-A,BIOS-14/A Genetica,AREE-2024_05
+1360,SSD-2024_BIOS-15-A,BIOS-15/A Microbiologia,AREE-2024_05
+1361,AREE-2024_06,Area 06 - Scienze mediche,SSD-2024
+1362,SSD-2024_MEDS-01-A,MEDS-01/A Genetica medica,AREE-2024_06
+1363,SSD-2024_MEDS-02-A,MEDS-02/A Patologia generale,AREE-2024_06
+1364,SSD-2024_MEDS-02-B,MEDS-02/B Patologia clinica,AREE-2024_06
+1365,SSD-2024_MEDS-02-C,MEDS-02/C Storia della medicina,AREE-2024_06
+1366,SSD-2024_MEDS-03-A,MEDS-03/A Microbiologia e microbiologia clinica,AREE-2024_06
+1367,SSD-2024_MEDS-04-A,MEDS-04/A Anatomia patologica,AREE-2024_06
+1368,SSD-2024_MEDS-05-A,MEDS-05/A Medicina interna,AREE-2024_06
+1369,SSD-2024_MEDS-06-A,MEDS-06/A Chirurgia generale,AREE-2024_06
+1370,SSD-2024_MEDS-07-A,MEDS-07/A Malattie dell'apparato respiratorio,AREE-2024_06
+1371,SSD-2024_MEDS-07-B,MEDS-07/B Malattie dell'apparato cardiovascolare,AREE-2024_06
+1372,SSD-2024_MEDS-08-A,MEDS-08/A Endocrinologia,AREE-2024_06
+1373,SSD-2024_MEDS-08-B,MEDS-08/B Nefrologia,AREE-2024_06
+1374,SSD-2024_MEDS-08-C,MEDS-08/C Scienza dell'alimentazione e delle tecniche dietetiche applicate,AREE-2024_06
+1375,SSD-2024_MEDS-09-A,MEDS-09/A Oncologia medica,AREE-2024_06
+1376,SSD-2024_MEDS-09-B,MEDS-09/B Malattie del sangue,AREE-2024_06
+1377,SSD-2024_MEDS-09-C,MEDS-09/C Reumatologia,AREE-2024_06
+1378,SSD-2024_MEDS-10-A,MEDS-10/A Gastroenterologia,AREE-2024_06
+1379,SSD-2024_MEDS-10-B,MEDS-10/B Malattie infettive,AREE-2024_06
+1380,SSD-2024_MEDS-10-C,MEDS-10/C Malattie cutanee e veneree,AREE-2024_06
+1381,SSD-2024_MEDS-11-A,MEDS-11/A Psichiatria,AREE-2024_06
+1382,SSD-2024_MEDS-12-A,MEDS-12/A Neurologia,AREE-2024_06
+1383,SSD-2024_MEDS-13-A,MEDS-13/A Chirurgia toracica,AREE-2024_06
+1384,SSD-2024_MEDS-13-B,MEDS-13/B Chirurgia vascolare,AREE-2024_06
+1385,SSD-2024_MEDS-13-C,MEDS-13/C Chirurgia cardiaca,AREE-2024_06
+1386,SSD-2024_MEDS-14-A,MEDS-14/A Chirurgia plastica,AREE-2024_06
+1387,SSD-2024_MEDS-14-B,MEDS-14/B Chirurgia pediatrica e infantile,AREE-2024_06
+1388,SSD-2024_MEDS-14-C,MEDS-14/C Urologia,AREE-2024_06
+1389,SSD-2024_MEDS-15-A,MEDS-15/A Neurochirurgia,AREE-2024_06
+1390,SSD-2024_MEDS-15-B,MEDS-15/B Chirurgia maxillofacciale,AREE-2024_06
+1391,SSD-2024_MEDS-16-A,MEDS-16/A Malattie odontostomatologiche,AREE-2024_06
+1392,SSD-2024_MEDS-17-A,MEDS-17/A Malattie dell'apparato visivo,AREE-2024_06
+1393,SSD-2024_MEDS-18-A,MEDS-18/A Otorinolaringoiatria,AREE-2024_06
+1394,SSD-2024_MEDS-18-B,MEDS-18/B Audiologia e foniatria,AREE-2024_06
+1395,SSD-2024_MEDS-19-A,MEDS-19/A Malattie dell'apparato locomotore,AREE-2024_06
+1396,SSD-2024_MEDS-19-B,MEDS-19/B Medicina fisica e riabilitativa,AREE-2024_06
+1397,SSD-2024_MEDS-20-A,MEDS-20/A Pediatria generale e specialistica,AREE-2024_06
+1398,SSD-2024_MEDS-20-B,MEDS-20/B Neuropsichiatria infantile,AREE-2024_06
+1399,SSD-2024_MEDS-21-A,MEDS-21/A Ginecologia e ostetricia,AREE-2024_06
+1400,SSD-2024_MEDS-22-A,MEDS-22/A Diagnostica per immagini e radioterapia,AREE-2024_06
+1401,SSD-2024_MEDS-22-B,MEDS-22/B Neuroradiologia,AREE-2024_06
+1402,SSD-2024_MEDS-23-A,MEDS-23/A Anestesiologia,AREE-2024_06
+1403,SSD-2024_MEDS-24-A,MEDS-24/A Statistica medica,AREE-2024_06
+1404,SSD-2024_MEDS-24-B,MEDS-24/B Igiene generale e applicata,AREE-2024_06
+1405,SSD-2024_MEDS-24-C,"MEDS-24/C Scienze infermieristiche generali, cliniche, pediatriche e ostetrico-ginecologiche e neonatali",AREE-2024_06
+1406,SSD-2024_MEDS-25-A,MEDS-25/A Medicina legale,AREE-2024_06
+1407,SSD-2024_MEDS-25-B,MEDS-25/B Medicina del lavoro,AREE-2024_06
+1408,SSD-2024_MEDS-26-A,MEDS-26/A Scienze tecniche di medicina di laboratorio,AREE-2024_06
+1409,SSD-2024_MEDS-26-B,"MEDS-26/B Scienze delle professioni sanitarie tecniche diagnostiche, assistenziali e della prevenzione",AREE-2024_06
+1410,SSD-2024_MEDS-26-C,MEDS-26/C Scienze delle professioni sanitarie della riabilitazione,AREE-2024_06
+1411,SSD-2024_MEDS-26-D,MEDS-26/D Scienze tecniche mediche e chirurgiche avanzate,AREE-2024_06
+1412,SSD-2024_MEDF-01-A,MEDF-01/A Metodi e didattiche delle attività motorie,AREE-2024_06
+1413,SSD-2024_MEDF-01-B,MEDF-01/B Metodi e didattiche delle attività sportive,AREE-2024_06
+1414,AREE-2024_07,Area 07 - Scienze agrarie e veterinarie,SSD-2024
+1415,SSD-2024_AGRI-01-A,"AGRI-01/A Economia agraria, alimentare ed estimo rurale",AREE-2024_07
+1416,SSD-2024_AGRI-02-A,AGRI-02/A Agronomia e coltivazioni erbacee,AREE-2024_07
+1417,SSD-2024_AGRI-02-B,AGRI-02/B Orticoltura e floricoltura,AREE-2024_07
+1418,SSD-2024_AGRI-03-A,AGRI-03/A Arboricoltura generale e coltivazioni arboree,AREE-2024_07
+1419,SSD-2024_AGRI-03-B,"AGRI-03/B Selvicoltura, pianificazione ed ecologia forestale",AREE-2024_07
+1420,SSD-2024_AGRI-03-C,AGRI-03/C Tecnologia del legno e utilizzazioni forestali,AREE-2024_07
+1421,SSD-2024_AGRI-04-A,AGRI-04/A Idraulica agraria e sistemazioni idraulico-forestali,AREE-2024_07
+1422,SSD-2024_AGRI-04-B,AGRI-04/B Meccanica agraria,AREE-2024_07
+1423,SSD-2024_AGRI-04-C,AGRI-04/C Costruzioni rurali e territorio agroforestale,AREE-2024_07
+1424,SSD-2024_AGRI-05-A,AGRI-05/A Entomologia generale e applicata,AREE-2024_07
+1425,SSD-2024_AGRI-05-B,AGRI-05/B Patologia vegetale,AREE-2024_07
+1426,SSD-2024_AGRI-06-A,AGRI-06/A Genetica agraria,AREE-2024_07
+1427,SSD-2024_AGRI-06-B,AGRI-06/B Chimica agraria,AREE-2024_07
+1428,SSD-2024_AGRI-06-C,AGRI-06/C Pedologia,AREE-2024_07
+1429,SSD-2024_AGRI-07-A,AGRI-07/A Scienze e tecnologie alimentari,AREE-2024_07
+1430,SSD-2024_AGRI-08-A,"AGRI-08/A Microbiologia agraria, alimentare e ambientale",AREE-2024_07
+1431,SSD-2024_AGRI-09-A,AGRI-09/A Zootecnia generale e miglioramento genetico,AREE-2024_07
+1432,SSD-2024_AGRI-09-B,AGRI-09/B Nutrizione e alimentazione animale,AREE-2024_07
+1433,SSD-2024_AGRI-09-C,AGRI-09/C Zootecnia speciale,AREE-2024_07
+1434,SSD-2024_AGRI-09-D,AGRI-09/D Zoocolture,AREE-2024_07
+1435,SSD-2024_MVET-01-A,MVET-01/A Anatomia veterinaria,AREE-2024_07
+1436,SSD-2024_MVET-01-B,MVET-01/B Fisiologia veterinaria,AREE-2024_07
+1437,SSD-2024_MVET-02-A,MVET-02/A Patologia generale e anatomia patologica veterinaria,AREE-2024_07
+1438,SSD-2024_MVET-02-B,MVET-02/B Ispezione degli alimenti di origine animale,AREE-2024_07
+1439,SSD-2024_MVET-03-A,MVET-03/A Malattie infettive degli animali,AREE-2024_07
+1440,SSD-2024_MVET-03-B,MVET-03/B Parassitologia e malattie parassitarie degli animali e dell'uomo,AREE-2024_07
+1441,SSD-2024_MVET-04-A,MVET-04/A Farmacologia e tossicologia veterinaria,AREE-2024_07
+1442,SSD-2024_MVET-04-B,MVET-04/B Clinica medica veterinaria,AREE-2024_07
+1443,SSD-2024_MVET-05-A,MVET-05/A Clinica chirurgica veterinaria,AREE-2024_07
+1444,SSD-2024_MVET-05-B,"MVET-05/B Clinica ostetrica, ginecologica, andrologica e neonatologia veterinaria",AREE-2024_07
+1445,AREE-2024_08,Area 08 - Ingegneria civile e architettura,SSD-2024
+1446,SSD-2024_CEAR-01-A,CEAR-01/A Idraulica,AREE-2024_08
+1447,SSD-2024_CEAR-01-B,CEAR-01/B Costruzioni idrauliche e marittime e idrologia,AREE-2024_08
+1448,SSD-2024_CEAR-02-A,CEAR-02/A Ingegneria sanitaria-ambientale,AREE-2024_08
+1449,SSD-2024_CEAR-02-B,CEAR-02/B Ingegneria e sicurezza degli scavi,AREE-2024_08
+1450,SSD-2024_CEAR-02-C,CEAR-02/C Ingegneria delle materie prime,AREE-2024_08
+1451,SSD-2024_CEAR-02-D,CEAR-02/D Idrocarburi e fluidi nel sottosuolo,AREE-2024_08
+1452,SSD-2024_CEAR-03-A,"CEAR-03/A Strade, ferrovie e aeroporti",AREE-2024_08
+1453,SSD-2024_CEAR-03-B,CEAR-03/B Trasporti,AREE-2024_08
+1454,SSD-2024_CEAR-03-C,CEAR-03/C Estimo e valutazione,AREE-2024_08
+1455,SSD-2024_CEAR-04-A,CEAR-04/A Geomatica,AREE-2024_08
+1456,SSD-2024_CEAR-05-A,CEAR-05/A Geotecnica,AREE-2024_08
+1457,SSD-2024_CEAR-06-A,CEAR-06/A Scienza delle costruzioni,AREE-2024_08
+1458,SSD-2024_CEAR-07-A,CEAR-07/A Tecnica delle costruzioni,AREE-2024_08
+1459,SSD-2024_CEAR-08-A,CEAR-08/A Architettura tecnica,AREE-2024_08
+1460,SSD-2024_CEAR-08-B,CEAR-08/B Produzione e gestione dell'ambiente costruito,AREE-2024_08
+1461,SSD-2024_CEAR-08-C,CEAR-08/C Progettazione tecnologica e ambientale dell'architettura,AREE-2024_08
+1462,SSD-2024_CEAR-08-D,CEAR-08/D Design,AREE-2024_08
+1463,SSD-2024_CEAR-09-A,CEAR-09/A Composizione architettonica e urbana,AREE-2024_08
+1464,SSD-2024_CEAR-09-B,CEAR-09/B Architettura del paesaggio,AREE-2024_08
+1465,SSD-2024_CEAR-09-C,CEAR-09/C Architettura degli interni e allestimento,AREE-2024_08
+1466,SSD-2024_CEAR-10-A,CEAR-10/A Disegno,AREE-2024_08
+1467,SSD-2024_CEAR-11-A,CEAR-11/A Storia dell'architettura,AREE-2024_08
+1468,SSD-2024_CEAR-11-B,CEAR-11/B Restauro dell'architettura,AREE-2024_08
+1469,SSD-2024_CEAR-12-A,CEAR-12/A Tecnica e pianificazione urbanistica,AREE-2024_08
+1470,SSD-2024_CEAR-12-B,CEAR-12/B Urbanistica,AREE-2024_08
+1471,AREE-2024_09,Area 09 - Ingegneria industriale e dell'informazione,SSD-2024
+1472,SSD-2024_IBIO-01-A,IBIO-01/A Bioingegneria,AREE-2024_09
+1473,SSD-2024_ICHI-01-A,ICHI-01/A Chimica fisica applicata,AREE-2024_09
+1474,SSD-2024_ICHI-01-B,ICHI-01/B Principi di ingegneria chimica,AREE-2024_09
+1475,SSD-2024_ICHI-01-C,ICHI-01/C Teoria dello sviluppo dei processi chimici,AREE-2024_09
+1476,SSD-2024_ICHI-02-A,ICHI-02/A Impianti chimici,AREE-2024_09
+1477,SSD-2024_ICHI-02-B,ICHI-02/B Chimica industriale tecnologica,AREE-2024_09
+1478,SSD-2024_IEGE-01-A,IEGE-01/A Ingegneria economico-gestionale,AREE-2024_09
+1479,SSD-2024_IIET-01-A,IIET-01/A Elettrotecnica,AREE-2024_09
+1480,SSD-2024_IIND-01-A,IIND-01/A Architettura navale,AREE-2024_09
+1481,SSD-2024_IIND-01-B,IIND-01/B Costruzioni e impianti navali,AREE-2024_09
+1482,SSD-2024_IIND-01-C,IIND-01/C Meccanica del volo,AREE-2024_09
+1483,SSD-2024_IIND-01-D,IIND-01/D Costruzioni e strutture aerospaziali,AREE-2024_09
+1484,SSD-2024_IIND-01-E,IIND-01/E Impianti e sistemi aerospaziali,AREE-2024_09
+1485,SSD-2024_IIND-01-F,IIND-01/F Fluidodinamica,AREE-2024_09
+1486,SSD-2024_IIND-01-G,IIND-01/G Propulsione aerospaziale,AREE-2024_09
+1487,SSD-2024_IIND-02-A,IIND-02/A Meccanica applicata alle macchine,AREE-2024_09
+1488,SSD-2024_IIND-03-A,IIND-03/A Progettazione meccanica e costruzione di macchine,AREE-2024_09
+1489,SSD-2024_IIND-03-B,IIND-03/B Disegno e metodi dell'ingegneria industriale,AREE-2024_09
+1490,SSD-2024_IIND-03-C,IIND-03/C Metallurgia,AREE-2024_09
+1491,SSD-2024_IIND-04-A,IIND-04/A Tecnologie e sistemi di lavorazione,AREE-2024_09
+1492,SSD-2024_IIND-05-A,IIND-05/A Impianti industriali meccanici,AREE-2024_09
+1493,SSD-2024_IIND-06-A,IIND-06/A Macchine a fluido,AREE-2024_09
+1494,SSD-2024_IIND-06-B,IIND-06/B Sistemi per l'energia e l'ambiente,AREE-2024_09
+1495,SSD-2024_IIND-07-A,IIND-07/A Fisica tecnica industriale,AREE-2024_09
+1496,SSD-2024_IIND-07-B,IIND-07/B Fisica tecnica ambientale,AREE-2024_09
+1497,SSD-2024_IIND-07-C,IIND-07/C Fisica dei reattori nucleari,AREE-2024_09
+1498,SSD-2024_IIND-07-D,IIND-07/D Impianti nucleari,AREE-2024_09
+1499,SSD-2024_IIND-07-E,IIND-07/E Misure e strumentazione nucleari,AREE-2024_09
+1500,SSD-2024_IIND-08-A,"IIND-08/A Convertitori, macchine e azionamenti elettrici",AREE-2024_09
+1501,SSD-2024_IIND-08-B,IIND-08/B Sistemi elettrici per l'energia,AREE-2024_09
+1502,SSD-2024_IINF-01-A,IINF-01/A Elettronica,AREE-2024_09
+1503,SSD-2024_IINF-02-A,IINF-02/A Campi elettromagnetici,AREE-2024_09
+1504,SSD-2024_IINF-03-A,IINF-03/A Telecomunicazioni,AREE-2024_09
+1505,SSD-2024_IINF-04-A,IINF-04/A Automatica,AREE-2024_09
+1506,SSD-2024_IINF-05-A,IINF-05/A Sistemi di elaborazione delle informazioni,AREE-2024_09
+1507,SSD-2024_IMAT-01-A,IMAT-01/A Scienza e tecnologia dei materiali,AREE-2024_09
+1508,SSD-2024_IMIS-01-A,IMIS-01/A Misure meccaniche e termiche,AREE-2024_09
+1509,SSD-2024_IMIS-01-B,IMIS-01/B Misure elettriche ed elettroniche,AREE-2024_09
+1510,AREE-2024_10,"Area 10 - Scienze dell'antichità, filologico-letterarie e storico-artistiche",SSD-2024
+1511,SSD-2024_ANGL-01-A,ANGL-01/A Letteratura inglese,AREE-2024_10
+1512,SSD-2024_ANGL-01-B,ANGL-01/B Letterature anglo-americane,AREE-2024_10
+1513,SSD-2024_ANGL-01-C,"ANGL-01/C Lingua, traduzione e linguistica inglese",AREE-2024_10
+1514,SSD-2024_ARCH-01-A,ARCH-01/A Preistoria e protostoria,AREE-2024_10
+1515,SSD-2024_ARCH-01-B,ARCH-01/B Numismatica,AREE-2024_10
+1516,SSD-2024_ARCH-01-C,ARCH-01/C Civiltà dell'italia preromana ed etruscologia,AREE-2024_10
+1517,SSD-2024_ARCH-01-D,ARCH-01/D Archeologia classica,AREE-2024_10
+1518,SSD-2024_ARCH-01-E,"ARCH-01/E Archeologia cristiana, tardoantica e medievale",AREE-2024_10
+1519,SSD-2024_ARCH-01-F,ARCH-01/F Topografia antica,AREE-2024_10
+1520,SSD-2024_ARCH-01-G,ARCH-01/G Metodologie della ricerca archeologica,AREE-2024_10
+1521,SSD-2024_ARTE-01-A,ARTE-01/A Storia dell'arte medievale,AREE-2024_10
+1522,SSD-2024_ARTE-01-B,ARTE-01/B Storia dell'arte moderna,AREE-2024_10
+1523,SSD-2024_ARTE-01-C,ARTE-01/C Storia dell'arte contemporanea,AREE-2024_10
+1524,SSD-2024_ARTE-01-D,ARTE-01/D Museologia e critica artistica e del restauro,AREE-2024_10
+1525,SSD-2024_ASIA-01-A,ASIA-01/A Archeologia e storia dell'arte dell'asia centrale e dell'india,AREE-2024_10
+1526,SSD-2024_ASIA-01-B,"ASIA-01/B Storia, religioni e filosofie dell'asia meridionale e centrale",AREE-2024_10
+1527,SSD-2024_ASIA-01-C,ASIA-01/C Indologia e tibetologia,AREE-2024_10
+1528,SSD-2024_ASIA-01-D,ASIA-01/D Lingue e letterature moderne del subcontinente indiano,AREE-2024_10
+1529,SSD-2024_ASIA-01-E,"ASIA-01/E Archeologia, storia dell'arte, religioni e filosofie dell'asia orientale e sud-orientale",AREE-2024_10
+1530,SSD-2024_ASIA-01-F,ASIA-01/F Lingue e letterature della cina e dell'asia sud-orientale,AREE-2024_10
+1531,SSD-2024_ASIA-01-G,"ASIA-01/G Lingua e letteratura del giappone, lingua e letteratura della corea",AREE-2024_10
+1532,SSD-2024_ASIA-01-H,ASIA-01/H Storia dell'asia orientale e sud-orientale,AREE-2024_10
+1533,SSD-2024_COMP-01-A,COMP-01/A Critica letteraria e letterature comparate,AREE-2024_10
+1534,SSD-2024_FICP-01-A,FICP-01/A Filologia greca e latina,AREE-2024_10
+1535,SSD-2024_FICP-01-B,FICP-01/B Letteratura cristiana antica,AREE-2024_10
+1536,SSD-2024_FICP-01-C,FICP-01/C Papirologia,AREE-2024_10
+1537,SSD-2024_FLMR-01-A,FLMR-01/A Letteratura latina medievale e umanistica,AREE-2024_10
+1538,SSD-2024_FLMR-01-B,FLMR-01/B Filologia e linguistica romanza,AREE-2024_10
+1539,SSD-2024_FLMR-01-C,"FLMR-01/C Letterature portoghese, brasiliana e di espressione lusofona",AREE-2024_10
+1540,SSD-2024_FLMR-01-D,"FLMR-01/D Lingua, traduzione e linguistica portoghese / brasiliana",AREE-2024_10
+1541,SSD-2024_FLMR-01-E,FLMR-01/E Lingua e letteratura romena,AREE-2024_10
+1542,SSD-2024_FRAN-01-A,FRAN-01/A Letteratura francese,AREE-2024_10
+1543,SSD-2024_FRAN-01-B,"FRAN-01/B Lingua, traduzione e linguistica francese",AREE-2024_10
+1544,SSD-2024_GERM-01-A,GERM-01/A Filologia e linguistica germanica,AREE-2024_10
+1545,SSD-2024_GERM-01-B,GERM-01/B Letteratura tedesca,AREE-2024_10
+1546,SSD-2024_GERM-01-C,"GERM-01/C Lingua, traduzione e linguistica tedesca",AREE-2024_10
+1547,SSD-2024_GERM-01-D,GERM-01/D Lingue e letterature nordiche,AREE-2024_10
+1548,SSD-2024_GERM-01-E,GERM-01/E Lingua e letteratura nederlandese,AREE-2024_10
+1549,SSD-2024_GLOT-01-A,GLOT-01/A Glottologia e linguistica,AREE-2024_10
+1550,SSD-2024_GLOT-01-B,GLOT-01/B Didattica delle lingue moderne,AREE-2024_10
+1551,SSD-2024_GLOT-01-C,GLOT-01/C Lingua e letteratura albanese,AREE-2024_10
+1552,SSD-2024_GLOT-01-D,GLOT-01/D Filologia ugro-finnica,AREE-2024_10
+1553,SSD-2024_HELL-01-A,HELL-01/A Filologia e civiltà dell'egeo e del mediterraneo preclassico,AREE-2024_10
+1554,SSD-2024_HELL-01-B,HELL-01/B Lingua e letteratura greca,AREE-2024_10
+1555,SSD-2024_HELL-01-C,HELL-01/C Civiltà bizantina,AREE-2024_10
+1556,SSD-2024_HELL-01-D,HELL-01/D Lingua e letteratura neogreca,AREE-2024_10
+1557,SSD-2024_ITAL-01-A,ITAL-01/A Letteratura italiana,AREE-2024_10
+1558,SSD-2024_LATI-01-A,LATI-01/A Lingua e letteratura latina,AREE-2024_10
+1559,SSD-2024_LICO-01-A,LICO-01/A Letteratura italiana contemporanea,AREE-2024_10
+1560,SSD-2024_LIFI-01-A,LIFI-01/A Linguistica italiana,AREE-2024_10
+1561,SSD-2024_LIFI-01-B,LIFI-01/B Filologia della letteratura italiana,AREE-2024_10
+1562,SSD-2024_PEMM-01-A,PEMM-01/A Discipline dello spettacolo,AREE-2024_10
+1563,SSD-2024_PEMM-01-B,"PEMM-01/B Cinema, fotografia, radio, televisione e media digitali",AREE-2024_10
+1564,SSD-2024_PEMM-01-C,PEMM-01/C Musicologia e storia della musica,AREE-2024_10
+1565,SSD-2024_PEMM-01-D,PEMM-01/D Etnomusicologia,AREE-2024_10
+1566,SSD-2024_SLAV-01-A,SLAV-01/A Slavistica,AREE-2024_10
+1567,SSD-2024_SPAN-01-A,SPAN-01/A Letteratura spagnola,AREE-2024_10
+1568,SSD-2024_SPAN-01-B,SPAN-01/B Lingua e letterature ispanoamericane,AREE-2024_10
+1569,SSD-2024_SPAN-01-C,"SPAN-01/C Lingua, traduzione e linguistica spagnola",AREE-2024_10
+1570,SSD-2024_STAA-01-A,STAA-01/A Storia dell'asia occidentale e del mediterraneo orientale antichi,AREE-2024_10
+1571,SSD-2024_STAA-01-B,STAA-01/B Egittologia e civiltà copta,AREE-2024_10
+1572,SSD-2024_STAA-01-C,STAA-01/C Assiriologia,AREE-2024_10
+1573,SSD-2024_STAA-01-D,STAA-01/D Anatolistica,AREE-2024_10
+1574,SSD-2024_STAA-01-E,STAA-01/E Archeologia e storia dell'arte dell'asia occidentale e del mediterraneo orientale antichi,AREE-2024_10
+1575,SSD-2024_STAA-01-F,STAA-01/F Archeologia fenicio-punica,AREE-2024_10
+1576,SSD-2024_STAA-01-G,STAA-01/G Semitistica - lingue e letterature dell'etiopia,AREE-2024_10
+1577,SSD-2024_STAA-01-H,STAA-01/H Ebraico,AREE-2024_10
+1578,SSD-2024_STAA-01-I,STAA-01/I Lingue e letterature dell'africa,AREE-2024_10
+1579,SSD-2024_STAA-01-J,STAA-01/J Storia dei paesi islamici,AREE-2024_10
+1580,SSD-2024_STAA-01-K,STAA-01/K Archeologia e storia dell'arte musulmana,AREE-2024_10
+1581,SSD-2024_STAA-01-L,STAA-01/L Lingua e letteratura araba,AREE-2024_10
+1582,SSD-2024_STAA-01-M,"STAA-01/M Armenistica, caucasologia, mongolistica e turcologia",AREE-2024_10
+1583,SSD-2024_STAA-01-N,"STAA-01/N Filologia, religioni e storia dell'iran",AREE-2024_10
+1584,SSD-2024_STAA-01-O,STAA-01/O Lingua e letteratura neopersiana e storia dell'iran in epoca islamica,AREE-2024_10
+1585,SSD-2024_STAN-01-A,STAN-01/A Storia greca,AREE-2024_10
+1586,SSD-2024_STAN-01-B,STAN-01/B Storia romana,AREE-2024_10
+1587,AREE-2024_11,"Area 11 - Scienze storiche, filosofiche, pedagogiche e psicologiche",SSD-2024
+1588,SSD-2024_GEOG-01-A,GEOG-01/A Geografia,AREE-2024_11
+1589,SSD-2024_GEOG-01-B,GEOG-01/B Geografia economico-politica,AREE-2024_11
+1590,SSD-2024_HIST-01-A,HIST-01/A Storia medievale,AREE-2024_11
+1591,SSD-2024_HIST-02-A,HIST-02/A Storia moderna,AREE-2024_11
+1592,SSD-2024_HIST-03-A,HIST-03/A Storia contemporanea,AREE-2024_11
+1593,SSD-2024_HIST-03-B,HIST-03/B Storia dell'europa orientale,AREE-2024_11
+1594,SSD-2024_HIST-04-A,HIST-04/A Storia delle religioni,AREE-2024_11
+1595,SSD-2024_HIST-04-B,HIST-04/B Storia del cristianesimo e delle chiese,AREE-2024_11
+1596,SSD-2024_HIST-04-C,"HIST-04/C Archivistica, bibliografia e biblioteconomia",AREE-2024_11
+1597,SSD-2024_HIST-04-D,HIST-04/D Paleografia,AREE-2024_11
+1598,SSD-2024_PAED-01-A,PAED-01/A Pedagogia generale e sociale,AREE-2024_11
+1599,SSD-2024_PAED-01-B,PAED-01/B Storia della pedagogia e dell'educazione,AREE-2024_11
+1600,SSD-2024_PAED-02-A,PAED-02/A Didattica e pedagogia speciale,AREE-2024_11
+1601,SSD-2024_PAED-02-B,PAED-02/B Pedagogia sperimentale,AREE-2024_11
+1602,SSD-2024_PHIL-01-A,PHIL-01/A Filosofia teoretica,AREE-2024_11
+1603,SSD-2024_PHIL-02-A,PHIL-02/A Logica e filosofia della scienza,AREE-2024_11
+1604,SSD-2024_PHIL-02-B,PHIL-02/B Storia della scienza e delle tecniche,AREE-2024_11
+1605,SSD-2024_PHIL-03-A,PHIL-03/A Filosofia morale,AREE-2024_11
+1606,SSD-2024_PHIL-04-A,PHIL-04/A Estetica,AREE-2024_11
+1607,SSD-2024_PHIL-04-B,PHIL-04/B Filosofia e teoria dei linguaggi,AREE-2024_11
+1608,SSD-2024_PHIL-05-A,PHIL-05/A Storia della filosofia,AREE-2024_11
+1609,SSD-2024_PHIL-05-B,PHIL-05/B Storia della filosofia antica,AREE-2024_11
+1610,SSD-2024_PHIL-05-C,PHIL-05/C Storia della filosofia medievale,AREE-2024_11
+1611,SSD-2024_PSIC-01-A,PSIC-01/A Psicologia generale,AREE-2024_11
+1612,SSD-2024_PSIC-01-B,PSIC-01/B Neuropsicologia e neuroscienze cognitive,AREE-2024_11
+1613,SSD-2024_PSIC-01-C,PSIC-01/C Psicometria,AREE-2024_11
+1614,SSD-2024_PSIC-02-A,PSIC-02/A Psicologia dello sviluppo e dell'educazione,AREE-2024_11
+1615,SSD-2024_PSIC-03-A,PSIC-03/A Psicologia sociale,AREE-2024_11
+1616,SSD-2024_PSIC-03-B,PSIC-03/B Psicologia del lavoro e delle organizzazioni,AREE-2024_11
+1617,SSD-2024_PSIC-04-A,PSIC-04/A Psicologia dinamica,AREE-2024_11
+1618,SSD-2024_PSIC-04-B,PSIC-04/B Psicologia clinica,AREE-2024_11
+1619,SSD-2024_SDEA-01-A,SDEA-01/A Discipline demoetnoantropologiche,AREE-2024_11
+1620,AREE-2024_12,Area 12 - Scienze giuridiche,SSD-2024
+1621,SSD-2024_GIUR-01-A,GIUR-01/A Diritto privato,AREE-2024_12
+1622,SSD-2024_GIUR-02-A,GIUR-02/A Diritto commerciale,AREE-2024_12
+1623,SSD-2024_GIUR-02-B,GIUR-02/B Diritto della navigazione e dei trasporti,AREE-2024_12
+1624,SSD-2024_GIUR-03-A,GIUR-03/A Diritto dell'economia,AREE-2024_12
+1625,SSD-2024_GIUR-03-B,GIUR-03/B Diritto agrario e alimentare,AREE-2024_12
+1626,SSD-2024_GIUR-04-A,GIUR-04/A Diritto del lavoro,AREE-2024_12
+1627,SSD-2024_GIUR-05-A,GIUR-05/A Diritto costituzionale e pubblico,AREE-2024_12
+1628,SSD-2024_GIUR-06-A,GIUR-06/A Diritto amministrativo e pubblico,AREE-2024_12
+1629,SSD-2024_GIUR-07-A,GIUR-07/A Diritto e religione,AREE-2024_12
+1630,SSD-2024_GIUR-08-A,GIUR-08/A Diritto tributario,AREE-2024_12
+1631,SSD-2024_GIUR-09-A,GIUR-09/A Diritto internazionale,AREE-2024_12
+1632,SSD-2024_GIUR-10-A,GIUR-10/A Diritto dell'unione europea,AREE-2024_12
+1633,SSD-2024_GIUR-11-A,GIUR-11/A Diritto privato comparato,AREE-2024_12
+1634,SSD-2024_GIUR-11-B,GIUR-11/B Diritto pubblico comparato,AREE-2024_12
+1635,SSD-2024_GIUR-12-A,GIUR-12/A Diritto processuale civile,AREE-2024_12
+1636,SSD-2024_GIUR-13-A,GIUR-13/A Diritto processuale penale,AREE-2024_12
+1637,SSD-2024_GIUR-14-A,GIUR-14/A Diritto penale,AREE-2024_12
+1638,SSD-2024_GIUR-15-A,GIUR-15/A Diritto romano e fondamenti del diritto europeo,AREE-2024_12
+1639,SSD-2024_GIUR-16-A,GIUR-16/A Storia del diritto medievale e moderno,AREE-2024_12
+1640,SSD-2024_GIUR-17-A,GIUR-17/A Filosofia del diritto,AREE-2024_12
+1641,AREE-2024_13,Area 13 - Scienze economiche e statistiche,SSD-2024
+1642,SSD-2024_ECON-01-A,ECON-01/A Economia politica,AREE-2024_13
+1643,SSD-2024_ECON-02-A,ECON-02/A Politica economica,AREE-2024_13
+1644,SSD-2024_ECON-03-A,ECON-03/A Scienza delle finanze,AREE-2024_13
+1645,SSD-2024_ECON-04-A,ECON-04/A Economia applicata,AREE-2024_13
+1646,SSD-2024_ECON-05-A,ECON-05/A Econometria,AREE-2024_13
+1647,SSD-2024_ECON-06-A,ECON-06/A Economia aziendale,AREE-2024_13
+1648,SSD-2024_ECON-07-A,ECON-07/A Economia e gestione delle imprese,AREE-2024_13
+1649,SSD-2024_ECON-08-A,ECON-08/A Organizzazione aziendale,AREE-2024_13
+1650,SSD-2024_ECON-09-A,ECON-09/A Finanza aziendale,AREE-2024_13
+1651,SSD-2024_ECON-09-B,ECON-09/B Economia degli intermediari finanziari,AREE-2024_13
+1652,SSD-2024_ECON-10-A,ECON-10/A Scienze merceologiche,AREE-2024_13
+1653,SSD-2024_STAT-01-A,STAT-01/A Statistica,AREE-2024_13
+1654,SSD-2024_STAT-01-B,STAT-01/B Statistica per la ricerca sperimentale e tecnologica,AREE-2024_13
+1655,SSD-2024_STAT-02-A,STAT-02/A Statistica economica,AREE-2024_13
+1656,SSD-2024_STAT-03-A,STAT-03/A Demografia,AREE-2024_13
+1657,SSD-2024_STAT-03-B,STAT-03/B Statistica sociale,AREE-2024_13
+1658,SSD-2024_STAT-04-A,STAT-04/A Metodi matematici dell'economia e delle scienze attuariali e finanziarie,AREE-2024_13
+1659,SSD-2024_STEC-01-A,STEC-01/A Storia del pensiero economico,AREE-2024_13
+1660,SSD-2024_STEC-01-B,STEC-01/B Storia economica,AREE-2024_13
+1661,AREE-2024_14,Area 14 - Scienze politiche e sociali,SSD-2024
+1662,SSD-2024_GSPS-01-A,GSPS-01/A Filosofia politica,AREE-2024_14
+1663,SSD-2024_GSPS-02-A,GSPS-02/A Scienza politica,AREE-2024_14
+1664,SSD-2024_GSPS-03-A,GSPS-03/A Storia del pensiero politico,AREE-2024_14
+1665,SSD-2024_GSPS-03-B,GSPS-03/B Storia delle istituzioni politiche,AREE-2024_14
+1666,SSD-2024_GSPS-04-A,GSPS-04/A Storia e istituzioni delle americhe,AREE-2024_14
+1667,SSD-2024_GSPS-04-B,GSPS-04/B Storia delle relazioni internazionali,AREE-2024_14
+1668,SSD-2024_GSPS-04-C,GSPS-04/C Storia e istituzioni dell'africa,AREE-2024_14
+1669,SSD-2024_GSPS-04-D,GSPS-04/D Storia e istituzioni dell'asia,AREE-2024_14
+1670,SSD-2024_GSPS-05-A,GSPS-05/A Sociologia generale,AREE-2024_14
+1671,SSD-2024_GSPS-06-A,GSPS-06/A Sociologia dei processi culturali e comunicativi,AREE-2024_14
+1672,SSD-2024_GSPS-07-A,GSPS-07/A Sociologia dei fenomeni politici,AREE-2024_14
+1673,SSD-2024_GSPS-07-B,GSPS-07/B Sociologia del diritto e della devianza,AREE-2024_14
+1674,SSD-2024_GSPS-08-A,GSPS-08/A Sociologia dei processi economici e del lavoro,AREE-2024_14
+1675,SSD-2024_GSPS-08-B,GSPS-08/B Sociologia dell'ambiente e del territorio,AREE-2024_14

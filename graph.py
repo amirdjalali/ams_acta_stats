@@ -72,6 +72,7 @@ def map_subjects_or_structures(collection, type="subjects", df_map=None, name_ma
         else:
             df["projectacronym"] = df["projectacronym"].fillna("None")
         df = df.rename(columns={type: "cat"})
+    df["cat"] = df["cat"].fillna("")
     categories = sorted(df["cat"].unique())
     # px.colors.qualitative.Plotly
     # px.colors.qualitative.Set1

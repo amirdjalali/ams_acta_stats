@@ -9,13 +9,16 @@ import draw_collaboration_map as collab
 def create_plots(year, figures):
 
     subjects_and_structures = pd.read_csv("subject_structure_map.csv", 
-                            sep=";",
                             quotechar='"', 
                             encoding="utf-8",
                             dtype={
                                 "subjectid": "str",
-                                "name": "str"
-                            })
+                                "name": "str",
+                                "parent_id": "str"
+                            },
+                            keep_default_na=False)
+
+    print(subjects_and_structures)
 
     collection = que.connect_to_db("mongodb://localhost:27017/",  "admin", "amsacta_documenti")
 
@@ -89,6 +92,7 @@ def create_plots(year, figures):
                     figures=figures)
 
     SUBJECTS_COLOR_MAP, SUBJECTS_PATTERN_MAP = graph.map_subjects_or_structures(collection, type="subjects", df_map=subjects_and_structures)
+
     
     subjects = que.get_subjects_or_structures(collection)
     plot.subject_chart(df=subjects,
@@ -97,6 +101,7 @@ def create_plots(year, figures):
         end_year=year,
         color_map=SUBJECTS_COLOR_MAP,
         pattern_map=None,
+        names_map=subjects_and_structures,
         figures=figures)
 
     structures = que.get_subjects_or_structures(collection, type="structures")
@@ -127,13 +132,13 @@ def create_plots(year, figures):
 figures = []
 year = 2026
 create_plots(year, figures)
-graph.save_all_figures(figures, 
-                       scale=c.DEFAULT_SCALE, 
-                       png=c.SAVE_PNG, 
-                       svg=c.SAVE_SVG, 
-                       use_cached=c.USE_CACHED_IMG, 
-                       width=c.DEFAULT_WIDTH, 
-                       height=c.DEFAULT_HEIGHT, 
-                       year=year)
+# graph.save_all_figures(figures, 
+#                        scale=c.DEFAULT_SCALE, 
+#                        png=c.SAVE_PNG, 
+#                        svg=c.SAVE_SVG, 
+#                        use_cached=c.USE_CACHED_IMG, 
+#                        width=c.DEFAULT_WIDTH, 
+#                        height=c.DEFAULT_HEIGHT, 
+#                        year=year)
 graph.save_md_report(figures, report_filename=f"report_{year}.md", year=year)
 graph.save_html_dashboard(figures, dashboard_filename=f"dashboard_{year}.html", year=year)

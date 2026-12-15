@@ -8,10 +8,18 @@ def subject_chart(df, param,
                        end_year=None, 
                        color_map=None, 
                        pattern_map=None,
+                       names_map=None,
                        figures=[]):
     print(f"Plotting subject chart for {param}, {start_year}-{end_year}...")
     date_list = range(start_year, end_year+1)
     df = df.loc[df["year"].isin(date_list)]
+
+    if names_map is not None:
+        df = df.merge(names_map, how="left", left_on="subject", right_on="subjectid")
+        df["subject"] = df["name"].str.split(" ").str[0]
+        print(df)
+
+
     df["macro_sector"] = df.apply(lambda row: row.subject.split("-")[0], axis=1)
     counts_macro_sectors = df.groupby("macro_sector")["count"].sum()
     counts_subjects = df.groupby("subject")["count"].sum()

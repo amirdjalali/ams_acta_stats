@@ -1,107 +1,109 @@
-count,year,subject,macro_sector
-19,2026,CHIM-02,CHIM
-12,2026,CHIM-01,CHIM
-8,2026,VET-02,VET
-7,2026,VET-08,VET
-6,2026,ING-INF-04,ING
-6,2026,BIO-10,BIO
-5,2026,MED-07,MED
-5,2026,CHIM-03,CHIM
-5,2026,CHIM-06,CHIM
-5,2026,VET-03,VET
-4,2026,AGR-15,AGR
-4,2026,AGR-04,AGR
-4,2026,LS9,LS9
-4,2026,CHIM-04,CHIM
-4,2026,CHIM-05,CHIM
-4,2026,CHIM-09,CHIM
-3,2026,BIO-19,BIO
-3,2026,M-GGR-01,M
-3,2026,VET-05,VET
-3,2026,VET-10,VET
-3,2026,MED-17,MED
-3,2026,AGR-03,AGR
-3,2026,IUS-08,IUS
-3,2026,CHIM-12,CHIM
-3,2026,LS3,LS3
-2,2026,PE5_15,PE5_15
-2,2026,FIS-01,FIS
-2,2026,LS6,LS6
-2,2026,VET-06,VET
-2,2026,IUS-21,IUS
-2,2026,IUS-10,IUS
-2,2026,LS1,LS1
-2,2026,IUS-13,IUS
-2,2026,AGR-11,AGR
-2,2026,PE4_2,PE4_2
-2,2026,ING-IND-22,ING
-2,2026,SH5,SH5
-2,2026,LS9_6,LS9_6
-2,2026,BIO-14,BIO
-2,2026,MED-27,MED
-2,2026,PE4,PE4
-2,2026,LS7,LS7
-2,2026,CHIM-08,CHIM
-2,2026,PE4_1,PE4_1
-1,2026,FIS-02,FIS
-1,2026,PE5_14,PE5_14
-1,2026,LS1_2,LS1_2
-1,2026,ING-INF-05,ING
-1,2026,IUS-14,IUS
-1,2026,SH5_5,SH5_5
-1,2026,L-OR-20,L
-1,2026,LS9_5,LS9_5
-1,2026,IUS-17,IUS
-1,2026,BIO-05,BIO
-1,2026,LS4_6,LS4_6
-1,2026,PE4_13,PE4_13
-1,2026,LS5,LS5
-1,2026,PE4_15,PE4_15
-1,2026,ING-IND-34,ING
-1,2026,ING-IND-15,ING
-1,2026,M-STO-01,M
-1,2026,LS2_8,LS2_8
-1,2026,GEO-12,GEO
-1,2026,L-OR-21,L
-1,2026,IUS-09,IUS
-1,2026,LS3_12,LS3_12
-1,2026,FIS-07,FIS
-1,2026,FIS-05,FIS
-1,2026,IUS-16,IUS
-1,2026,MED-04,MED
-1,2026,PE2_11,PE2_11
-1,2026,PE5_1,PE5_1
-1,2026,PE5_2,PE5_2
-1,2026,MED-42,MED
-1,2026,LS3_4,LS3_4
-1,2026,CHIM-07,CHIM
-1,2026,PE5_3,PE5_3
-1,2026,PE4_5,PE4_5
-1,2026,ING-IND-31,ING
-1,2026,LS4,LS4
-1,2026,SH5_10,SH5_10
-1,2026,LS9_9,LS9_9
-1,2026,L-LIN-01,L
-1,2026,L-LIN-12,L
-1,2026,ING-IND-13,ING
-1,2026,M-PSI-04,M
-1,2026,PE2_9,PE2_9
-1,2026,SPS-04,SPS
-1,2026,VET-01,VET
-1,2026,ING-IND-09,ING
-1,2026,PE4_18,PE4_18
-1,2026,SPS-07,SPS
-1,2026,L-LIN-11,L
-1,2026,IUS-15,IUS
-1,2026,M-PSI-05,M
-1,2026,INF-01,INF
-1,2026,AGR-02,AGR
-1,2026,BIO-12,BIO
-1,2026,BIO-07,BIO
-1,2026,AGR-19,AGR
-1,2026,LS2,LS2
-1,2026,PE4_16,PE4_16
-1,2026,L-OR-22,L
-1,2026,AGR-13,AGR
-1,2026,VET-07,VET
-1,2026,LS7_3,LS7_3
+count,year,subject,Unnamed: 0,subjectid,name,parent_id,macro_sector
+19,2026,CHEM-02/A,162,CHIM-02,CHEM-02/A Chimica fisica,CHIM,CHEM
+12,2026,CHEM-01/A,161,CHIM-01,CHEM-01/A Chimica analitica,CHIM,CHEM
+8,2026,MVET-01/B,131,VET-02,MVET-01/B Fisiologia veterinaria,AGR,MVET
+7,2026,MVET-04/B,137,VET-08,MVET-04/B Clinica medica veterinaria,AGR,MVET
+6,2026,IINF-04/A,259,ING-INF-04,IINF-04/A Automatica,ING-IND,IINF
+6,2026,BIOS-07/A,150,BIO-10,BIOS-07/A Biochimica,BIO,BIOS
+5,2026,MEDS-03/A,528,MED-07,MEDS-03/A Microbiologia e microbiologia clinica,MED,MEDS
+5,2026,CHEM-03/A,163,CHIM-03,CHEM-03/A Chimica generale e inorganica,CHIM,CHEM
+5,2026,CHEM-05/A,166,CHIM-06,CHEM-05/A Chimica organica,CHIM,CHEM
+5,2026,MVET-02/A,132,VET-03,MVET-02/A Patologia generale e anatomia patologica veterinaria,AGR,MVET
+4,2026,AGRI-07/A,124,AGR-15,AGRI-07/A Scienze e tecnologie alimentari,AGR,AGRI
+4,2026,AGRI-02/B,113,AGR-04,AGRI-02/B Orticoltura e floricoltura,AGR,AGRI
+4,2026,LS9,463,LS9,"LS9 - Applied life Sciences and Non-Medical Biotechnology: Agricultural, animal, fishery, forestry and food sciences; biotechnology, genetic engineering, synthetic and chemical biology, industrial biosciences; environmental biotechnology and remediation",old_subjects,LS9
+4,2026,CHEM-04/A,164,CHIM-04,CHEM-04/A Chimica industriale,CHIM,CHEM
+4,2026,CHIM/05,165,CHIM-05,CHIM/05 Scienza e tecnologia dei materiali polimerici,CHIM,CHIM/05
+4,2026,CHEM-08/A,169,CHIM-09,"CHEM-08/A Tecnologia, socioeconomia e normativa dei medicinali e dei prodotti per il benessere e per la salute",CHIM,CHEM
+3,2026,BIOS-15/A,159,BIO-19,BIOS-15/A Microbiologia,BIO,BIOS
+3,2026,GEOG-01/A,487,M-GGR-01,GEOG-01/A Geografia,M-STO,GEOG
+3,2026,MVET-03/A,134,VET-05,MVET-03/A Malattie infettive degli animali,AGR,MVET
+3,2026,MVET-05/B,139,VET-10,"MVET-05/B Clinica ostetrica, ginecologica, andrologica e neonatologia veterinaria",AGR,MVET
+3,2026,MEDS-10/B,538,MED-17,MEDS-10/B Malattie infettive,MED,MEDS
+3,2026,AGRI-03/A,112,AGR-03,AGRI-03/A Arboricoltura generale e coltivazioni arboree,AGR,AGRI
+3,2026,GIUR-05/A,271,IUS-08,GIUR-05/A Diritto costituzionale e pubblico,IUS,GIUR
+3,2026,CHEM-01/B,172,CHIM-12,CHEM-01/B Chimica dell'ambiente e dei beni culturali,CHIM,CHEM
+3,2026,LS3,390,LS3,"LS3 - Cellular and Developmental Biology: Cell biology, cell physiology, signal transduction, organogenesis, developmental genetics, pattern formation in plants and animals, stem cell biology",old_subjects,LS3
+2,2026,PE5_15,678,PE5_15,PE5_15 Polymer chemistry,PE5,PE5_15
+2,2026,PHYS-01/A,174,FIS-01,PHYS-01/A Fisica sperimentale delle interazioni fondamentali e applicazioni,FIS,PHYS
+2,2026,PHYS-03/A,175,FIS-01,PHYS-03/A Fisica sperimentale della materia e applicazioni,FIS,PHYS
+2,2026,LS6,425,LS6,"LS6 - Immunity and Infection: The immune system and related disorders, infectious agents and diseases, prevention and treatment of infection",old_subjects,LS6
+2,2026,MVET-03/B,135,VET-06,MVET-03/B Parassitologia e malattie parassitarie degli animali e dell'uomo,AGR,MVET
+2,2026,GIUR-11/B,284,IUS-21,GIUR-11/B Diritto pubblico comparato,IUS,GIUR
+2,2026,GIUR-06/A,273,IUS-10,GIUR-06/A Diritto amministrativo e pubblico,IUS,GIUR
+2,2026,LS1,363,LS1,"LS1 - Molecular and Structural Biology and Biochemistry: Molecular synthesis, modification and interaction, biochemistry, biophysics, structural biology, metabolism, signal transduction",old_subjects,LS1
+2,2026,GIUR-09/A,276,IUS-13,GIUR-09/A Diritto internazionale,IUS,GIUR
+2,2026,AGRI-05/A,120,AGR-11,AGRI-05/A Entomologia generale e applicata,AGR,AGRI
+2,2026,PE4_2,663,PE4_2,PE4_2 Spectroscopic and spectrometric techniques,PE4,PE4_2
+2,2026,IMAT-01/A,242,ING-IND-22,IMAT-01/A Scienza e tecnologia dei materiali,ING-IND,IMAT
+2,2026,SH5,823,SH5,"SH5 - Cultures and Cultural Production: Literature and philosophy, visual and performing arts, music, cultural and comparative studies",old_subjects,SH5
+2,2026,LS9_6,471,LS9_6,LS9_6 Food sciences,LS9,LS9_6
+2,2026,BIOS-11/A,154,BIO-14,BIOS-11/A Farmacologia,BIO,BIOS
+2,2026,MEDS-15/A,548,MED-27,MEDS-15/A Neurochirurgia,MED,MEDS
+2,2026,PE4,652,PE4,"PE4 - Physical and Analytical Chemical Sciences: Analytical chemistry, chemical theory, physical chemistry/chemical physics",old_subjects,PE4
+2,2026,LS7,439,LS7,"LS7 - Diagnostic Tools, Therapies and Public Health: Aetiology, diagnosis and treatment of disease, public health, epidemiology, pharmacology, clinical medicine, regenerative medicine, medical ethics",old_subjects,LS7
+2,2026,CHEM-07/A,168,CHIM-08,CHEM-07/A Chimica farmaceutica,CHIM,CHEM
+2,2026,PE4_1,653,PE4_1,PE4_1 Physical chemistry,PE4,PE4_1
+1,2026,PHYS-02/A,176,FIS-02,"PHYS-02/A Fisica teorica delle interazioni fondamentali, modelli, metodi matematici e applicazioni",FIS,PHYS
+1,2026,PHYS-04/A,177,FIS-02,"PHYS-04/A Fisica teorica della materia, modelli, metodi matematici e applicazioni",FIS,PHYS
+1,2026,PE5_14,677,PE5_14,PE5_14 Macromolecular chemistry,PE5,PE5_14
+1,2026,LS1_2,367,LS1_2,LS1_2 General biochemistry and metabolism,LS1,LS1_2
+1,2026,IINF-05/A,260,ING-INF-05,IINF-05/A Sistemi di elaborazione delle informazioni,ING-IND,IINF
+1,2026,GIUR-10/A,277,IUS-14,GIUR-10/A Diritto dell'Unione europea,IUS,GIUR
+1,2026,SH5_5,830,SH5_5,"SH5_5 Visual arts, performing arts, design",SH5,SH5_5
+1,2026,ASIA-01/E,359,L-OR-20,"ASIA-01/E Archeologia, storia dell'arte, religioni e filosofie dell'Asia orientale e sud-orientale",L-ANT,ASIA
+1,2026,LS9_5,470,LS9_5,"LS9_5 Agriculture related to crop production, soil biology and cultivation, applied plant biology",LS9,LS9_5
+1,2026,GIUR-14/A,280,IUS-17,GIUR-14/A Diritto penale,IUS,GIUR
+1,2026,BIOS-03/A,145,BIO-05,BIOS-03/A Zoologia,BIO,BIOS
+1,2026,LS4_6,409,LS4_6,LS4_6 Cancer and its biological basis,LS4,LS4_6
+1,2026,PE4_13,657,PE4_13,PE4_13 Theoretical and computational chemistry,PE4,PE4_13
+1,2026,LS5,412,LS5,"LS5 - Neurosciences and Neural Disorders: Neurobiology, neuroanatomy, neurophysiology, neurochemistry, neuropharmacology, neuroimaging, systems neuroscience, neurological a nd psychiatric disorders",old_subjects,LS5
+1,2026,PE4_15,659,PE4_15,PE4_15 Photochemistry,PE4,PE4_15
+1,2026,ING-IND/34,254,ING-IND-34,ING-IND/34 Bioingegneria industriale,ING-IND,ING
+1,2026,IIND-03/B,235,ING-IND-15,IIND-03/B Disegno e metodi dell'ingegneria industriale,ING-IND,IIND
+1,2026,HIST-01/A,501,M-STO-01,HIST-01/A Storia medievale,M-STO,HIST
+1,2026,LS2_8,388,LS2_8,LS2_8 Epigenetics and gene regulation,LS2,LS2_8
+1,2026,GEOS-04/C,196,GEO-12,"GEOS-04/C Oceanografia, meteorologia e climatologia",GEO,GEOS
+1,2026,ASIA-01/F,360,L-OR-21,ASIA-01/F Lingue e letterature della Cina e dell'Asia sud-orientale,L-ANT,ASIA
+1,2026,IUS/09,272,IUS-09,IUS/09 Istituzioni di diritto pubblico,IUS,IUS/09
+1,2026,LS3_12,394,LS3_12,LS3_12 Stem cell biology,LS3,LS3_12
+1,2026,PHYS-06/A,182,FIS-07,"PHYS-06/A Fisica per le scienze della vita, l'ambiente e i beni culturali",FIS,PHYS
+1,2026,PHYS-05/A,180,FIS-05,"PHYS-05/A Astrofisica, cosmologia e scienza dello spazio",FIS,PHYS
+1,2026,GIUR-13/A,279,IUS-16,GIUR-13/A Diritto processuale penale,IUS,GIUR
+1,2026,MEDS-02/A,525,MED-04,MEDS-02/A Patologia generale,MED,MEDS
+1,2026,PE2_11,619,PE2_11,"PE2_11 Lasers, ultra-short lasers and laser physics",PE2,PE2_11
+1,2026,PE5_1,672,PE5_1,PE5_1 Structural properties of materials,PE5,PE5_1
+1,2026,PE5_2,683,PE5_2,PE5_2 Solid state materials,PE5,PE5_2
+1,2026,MEDS-24/B,563,MED-42,MEDS-24/B Igiene generale e applicata,MED,MEDS
+1,2026,LS3_4,397,LS3_4,LS3_4 Apoptosis,LS3,LS3_4
+1,2026,CHEM-06/A,167,CHIM-07,CHEM-06/A Fondamenti chimici delle tecnologie,CHIM,CHEM
+1,2026,PE5_3,684,PE5_3,PE5_3 Surface modification,PE5,PE5_3
+1,2026,PE4_5,666,PE4_5,PE4_5 Analytical chemistry,PE4,PE4_5
+1,2026,IIET-01/A,251,ING-IND-31,IIET-01/A Elettrotecnica,ING-IND,IIET
+1,2026,LS4,403,LS4,"LS4 - Physiology, Pathophysiology and Endocrinology: Organ physiology, pathophysiology, endocrinology, metabolism, ageing, tumorigenesis, cardiovascular disease, metabolic syndrome",old_subjects,LS4
+1,2026,SH5_10,825,SH5_10,"SH5_10 Cultural studies, cultural diversity",SH5,SH5_10
+1,2026,LS9_9,474,LS9_9,"LS9_9 Applied biotechnology (non-medical), bioreactors, applied microbiology",LS9,LS9_9
+1,2026,GLOT-01/A,319,L-LIN-01,GLOT-01/A Glottologia e linguistica,L-ANT,GLOT
+1,2026,ANGL-01/C,330,L-LIN-12,"ANGL-01/C Lingua, traduzione e linguistica inglese",L-ANT,ANGL
+1,2026,IIND-02/A,233,ING-IND-13,IIND-02/A Meccanica applicata alle macchine,ING-IND,IIND
+1,2026,PSIC-02/A,496,M-PSI-04,PSIC-02/A Psicologia dello sviluppo e dell'educazione,M-STO,PSIC
+1,2026,PE2_9,634,PE2_9,"PE2_9 Optics, non-linear optics and nano-optics",PE2,PE2_9
+1,2026,GSPS-02/A,852,SPS-04,GSPS-02/A Scienza politica,SPS,GSPS
+1,2026,MVET-01/A,130,VET-01,MVET-01/A Anatomia veterinaria,AGR,MVET
+1,2026,IIND-06/B,229,ING-IND-09,IIND-06/B Sistemi per l'energia e l'ambiente,ING-IND,IIND
+1,2026,PE4_18,662,PE4_18,PE4_18 Environment chemistry,PE4,PE4_18
+1,2026,GSPS-05/A,855,SPS-07,GSPS-05/A Sociologia generale,SPS,GSPS
+1,2026,ANGL-01/B,329,L-LIN-11,ANGL-01/B Letterature anglo-americane,L-ANT,ANGL
+1,2026,GIUR-12/A,278,IUS-15,GIUR-12/A Diritto processuale civile,IUS,GIUR
+1,2026,PSIC-03/A,497,M-PSI-05,PSIC-03/A Psicologia sociale,M-STO,PSIC
+1,2026,INFO-01/A,511,INF-01,INFO-01/A Informatica,MAT,INFO
+1,2026,AGRI-02/A,111,AGR-02,AGRI-02/A Agronomia e coltivazioni erbacee,AGR,AGRI
+1,2026,BIOS-09/A,152,BIO-12,BIOS-09/A Biochimica clinica e biologia molecolare clinica,BIO,BIOS
+1,2026,BIOS-05/A,147,BIO-07,BIOS-05/A Ecologia,BIO,BIOS
+1,2026,AGRI-09/C,128,AGR-19,AGRI-09/C Zootecnia speciale,AGR,AGRI
+1,2026,LS2,375,LS2,"LS2 - Genetics, Genomics, Bioinformatics and Systems Biology: Molecular and population genetics, genomics, transcriptomics, proteomics, metabolomics, bioinformatics, computational biology, biostatistics, biological modelling and simulation, systems biolog",old_subjects,LS2
+1,2026,PE4_16,660,PE4_16,PE4_16 Corrosion,PE4,PE4_16
+1,2026,ASIA-01/G,361,L-OR-22,"ASIA-01/G Lingua e letteratura del Giappone, lingua e letteratura della Corea",L-ANT,ASIA
+1,2026,AGRI-06/B,122,AGR-13,AGRI-06/B Chimica agraria,AGR,AGRI
+1,2026,MVET-04/A,136,VET-07,MVET-04/A Farmacologia e tossicologia veterinaria,AGR,MVET
+1,2026,LS7_3,444,LS7_3,"LS7_3 Pharmacology, pharmacogenomics, drug discovery and design, drug therapy",LS7,LS7_3
