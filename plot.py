@@ -45,13 +45,13 @@ def subject_chart(df, param,
     return fig, filename
 
 def pie_chart(df, param, 
-                   start_year=2016, 
-                   end_year=2025, 
-                   threshold=0, 
-                   color_map=None, 
-                   pattern_map=None,
-                   label_map=None,
-                   figures=[]):
+                start_year=2016, 
+                end_year=2025, 
+                threshold=0, 
+                color_map=None, 
+                pattern_map=None,
+                label_map=None,
+                figures=[]):
     df_filtered = df[df["year"].isin(range(start_year, end_year+1))]
     df_grouped = df_filtered.groupby(param)["count"].sum().reset_index()
     print(f"Plotting simple subject chart for {param}...")

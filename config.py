@@ -14,6 +14,8 @@ SAVE_SVG = True
 SAVE_PNG = True
 TYPE_LABEL_MAP = {
     "article": "Articolo",
+    "dataset": "Dataset",
+    "Software": "Software",
     "dataset/software": "Dataset e Software",
     "monograph": "Monografia",
     "conference_item": "Documento relativo a convegno o altro evento",

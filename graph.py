@@ -18,7 +18,8 @@ def save_figure(fig, filename,
                 svg=c.SAVE_SVG, 
                 use_cached=c.USE_CACHED_IMG,
                 width=None,
-                height=None):
+                height=None,
+                year=None):
     if use_cached:
         return True
     if png:
@@ -26,7 +27,7 @@ def save_figure(fig, filename,
         fig.write_image(f"{c.OUT_DIR}/{c.PNG_DIR}/{filename}.png", scale=scale, width=width, height=height)
     if svg:
         print(f"Saving figure {filename} in SVG format...")
-        fig.write_image(f"{c.OUT_DIR}/{c.SVG_DIR}/{filename}.svg", width=width, height=height)
+        fig.write_image(f"{c.OUT_DIR}/{c.PNG_DIR}/{filename}.svg", width=width, height=height)
 
 def save_all_figures(figures_dict, 
                      scale=c.DEFAULT_SCALE, 
@@ -34,9 +35,19 @@ def save_all_figures(figures_dict,
                      svg=c.SAVE_SVG, 
                      use_cached=c.USE_CACHED_IMG,
                      width=None,
-                     height=None):
+                     height=None,
+                     year=None):
+    
     for figure in figures_dict:
-        save_figure(figure["fig"], figure["filename"], scale=scale, png=png, svg=svg, use_cached=use_cached, width=width, height=height)
+        save_figure(figure["fig"], 
+                    figure["filename"], 
+                    scale=scale, 
+                    png=png, 
+                    svg=svg, 
+                    use_cached=use_cached, 
+                    width=width, 
+                    height=height,
+                    year=year)
 
 def map_subjects_or_structures(collection, type="subjects", df_map=None, name_map=None):
     print(f"Creating color and shape maps for {type}...")
@@ -96,18 +107,18 @@ def map_subjects_or_structures(collection, type="subjects", df_map=None, name_ma
 
     return color_map, shape_map
 
-def save_md_report(figures_dict, report_filename="report.md"):
+def save_md_report(figures_dict, report_filename="report.md", year=None):
     with open(report_filename, "w", encoding="utf-8") as r:
-        r.write("# Report AMS Acta\n")
+        r.write(f"# Report AMS Acta {year}\n")
         for figure in figures_dict:
             filename = figure["filename"]
             r.write(f"\n## {figure['title']}\n")
             r.write(f"![{filename}]({c.SVG_PATH}/{filename}.svg)\n\n")
             r.write(f"Scarica il file CSV: [{filename}.csv]({c.CSV_PATH}/{filename}.csv)\n")
 
-def save_html_dashboard(figures_dict, dashboard_filename="dashboard.html"):
+def save_html_dashboard(figures_dict, dashboard_filename="dashboard.html", year=None):
     print("Writing html dashboard...")
-    with open(dashboard_filename, "w") as f:
+    with open(dashboard_filename, "w", encoding="utf-8") as f:
         f.write("""
                 <html>
                 <head>
@@ -309,5 +320,5 @@ if __name__ == "__main__":
     figures = []
     create_plots(figures)
     #save_all_figures(figures, scale=c.DEFAULT_SCALE, png=c.SAVE_PNG, svg=c.SAVE_SVG, use_cached=c.USE_CACHED_IMG, width=c.DEFAULT_WIDTH, height=c.DEFAULT_HEIGHT)
-    save_md_report(figures, report_filename="report.md")
-    save_html_dashboard(figures, dashboard_filename="dashboard.html")
+    save_md_report(figures, report_filename=f"report.md")
+    save_html_dashboard(figures, dashboard_filename=f"dashboard.html")
