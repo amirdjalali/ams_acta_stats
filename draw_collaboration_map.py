@@ -7,9 +7,6 @@ import matplotlib.pyplot as plt
 import plotly.express as px
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
-import plotly.io as pio
-import numpy as np
-from itertools import cycle
 
 OWN_ROR = "01111rn36"
 
@@ -100,7 +97,7 @@ def make_coordinates_dict(rors):
             json.dump(coordinates, file, indent=4)
     return coordinates
 
-def plot_collaboration_map(df):
+def plot_collaboration_map(df, figures=[]):
     # df is the output of get_ror_ids: eprintid, date, rors (list)
     df = (df.explode("rors")
             .rename(columns={"rors": "ror"})
@@ -158,6 +155,11 @@ def plot_collaboration_map(df):
     # "carto-darkmatter"  dark minimal
     # "white-bg"          blank white background, no tiles at all
     # "open-street-map"   what you're using now
+    figures.append({
+                        "filename": f"collab_map",
+                        "fig": fig,
+                        "title": "Mappa delle collaborazioni"
+                    })
     return fig, df_map
 
 if __name__ == "__main__":

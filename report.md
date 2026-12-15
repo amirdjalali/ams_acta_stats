@@ -100,6 +100,11 @@ Scarica il file CSV: [projectacronym_2020-2022.csv](out/csv/projectacronym_2020-
 
 Scarica il file CSV: [projectacronym_2023-2025.csv](out/csv/projectacronym_2023-2025.csv)
 
+## Mappa delle collaborazioni
+![collab_map](out/svg/collab_map.svg)
+
+Scarica il file CSV: [collab_map.csv](out/csv/collab_map.csv)
+
 ## no_fund_relatedid by year, 2023-2025
 ![no_fund_relatedid_2023-2025](out/svg/no_fund_relatedid_2023-2025.svg)
 
