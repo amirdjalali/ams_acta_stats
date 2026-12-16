@@ -127,18 +127,19 @@ def create_plots(year, figures):
 
     rors = collab.get_ror_ids(collection, "dataset", year, year)
     collab.plot_collaboration_map(rors, figures)
-    
 
-figures = []
-year = 2026
-create_plots(year, figures)
-# graph.save_all_figures(figures, 
-#                        scale=c.DEFAULT_SCALE, 
-#                        png=c.SAVE_PNG, 
-#                        svg=c.SAVE_SVG, 
-#                        use_cached=c.USE_CACHED_IMG, 
-#                        width=c.DEFAULT_WIDTH, 
-#                        height=c.DEFAULT_HEIGHT, 
-#                        year=year)
-graph.save_md_report(figures, report_filename=f"report_{year}.md", year=year)
-graph.save_html_dashboard(figures, dashboard_filename=f"dashboard_{year}.html", year=year)
+if __name__ == "__main__":
+
+    figures = []
+    year = 2026
+    create_plots(year, figures)
+    graph.save_all_figures(figures, 
+                           scale=c.DEFAULT_SCALE, 
+                           png=c.SAVE_PNG, 
+                           svg=c.SAVE_SVG, 
+                           use_cached=c.USE_CACHED_IMG, 
+                           width=c.DEFAULT_WIDTH, 
+                           height=c.DEFAULT_HEIGHT, 
+                           year=year)
+    graph.save_md_report(figures, report_filename=f"report_{year}.md", year=year)
+    graph.save_html_dashboard(figures, dashboard_filename=f"dashboard_{year}.html", year=year)

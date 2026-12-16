@@ -1,22 +1,24 @@
 count,Unnamed: 0,structure,parent_id
-33,70,CHIM,departments2013
+1,68,DARvipem,departments2013
+39,70,CHIM,departments2013
 11,71,FaBiT,departments2013
-2,74,DIFA,departments2013
-2,75,DISI,departments2013
+2,72,FICLIT,departments2013
+3,74,DIFA,departments2013
+3,75,DISI,departments2013
 1,76,DICAM,departments2013
 8,77,DEI,departments2013
-4,78,DIN,departments2013
+5,78,DIN,departments2013
 2,79,LILEC,departments2013
 1,81,DIMES,departments2013
 1,83,DipSA,departments2013
-1,85,BiGeA,departments2013
-4,86,DIBINEM,departments2013
+2,85,BiGeA,departments2013
+5,86,DIBINEM,departments2013
 2,87,EDU,departments2013
-16,88,DISTAL,departments2013
-8,89,CHIMIND,departments2013
+23,88,DISTAL,departments2013
+10,89,CHIMIND,departments2013
 6,92,DIMEC,departments2013
-29,93,DIMEVET,departments2013
+32,93,DIMEVET,departments2013
 4,95,Dipartimento di Scienze politiche e sociali – SPS,departments2013
 4,98,DiSCi,departments2013
-1,99,DBC,departments2013
-2,100,DIT,departments2013
+2,99,DBC,departments2013
+5,100,DIT,departments2013

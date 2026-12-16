@@ -1,58 +1,28 @@
 {
+    "00afp2z80": {
+        "lat": 50.63373,
+        "lon": 5.56749,
+        "name": "University of Li\u00e8ge"
+    },
     "01111rn36": {
         "lat": 44.49381,
         "lon": 11.33875,
         "name": "University of Bologna"
     },
-    "00pg6eq24": {
-        "lat": 48.58392,
-        "lon": 7.74553,
-        "name": "Universit\u00e9 de Strasbourg"
-    },
-    "000xsnr85": {
-        "lat": 43.32686,
-        "lon": -2.98884,
-        "name": "University of the Basque Country"
-    },
-    "0153tk833": {
-        "lat": 38.02931,
-        "lon": -78.47668,
-        "name": "University of Virginia"
+    "00bgk9508": {
+        "lat": 45.07049,
+        "lon": 7.68682,
+        "name": "Politecnico di Torino"
     },
     "01fvbaw18": {
         "lat": 41.65541,
         "lon": -4.72353,
         "name": "Universidad de Valladolid"
     },
-    "0220mzb33": {
-        "lat": 51.50853,
-        "lon": -0.12574,
-        "name": "King's College London"
-    },
-    "0553yr311": {
-        "lat": 42.46667,
-        "lon": -2.45,
-        "name": "Universidad de La Rioja"
-    },
-    "05e0q7s59": {
-        "lat": 40.4165,
-        "lon": -3.70256,
-        "name": "Instituto de Qu\u00edmica Org\u00e1nica General"
-    },
-    "00afp2z80": {
-        "lat": 50.63373,
-        "lon": 5.56749,
-        "name": "University of Li\u00e8ge"
-    },
     "0304hq317": {
         "lat": 52.37052,
         "lon": 9.73322,
         "name": "Leibniz University Hannover"
-    },
-    "00bgk9508": {
-        "lat": 45.07049,
-        "lon": 7.68682,
-        "name": "Politecnico di Torino"
     },
     "02en5vm52": {
         "lat": 48.85341,
@@ -74,15 +44,15 @@
         "lon": 2.15899,
         "name": "Universitat Polit\u00e8cnica de Catalunya"
     },
-    "05ht0mh31": {
-        "lat": 46.0693,
-        "lon": 13.23715,
-        "name": "University of Udine"
-    },
     "0107c5v14": {
         "lat": 44.40478,
         "lon": 8.94439,
         "name": "University of Genoa"
+    },
+    "05ht0mh31": {
+        "lat": 46.0693,
+        "lon": 13.23715,
+        "name": "University of Udine"
     },
     "02xj61x84": {
         "lat": 35.82539,
@@ -204,9 +174,9 @@
         "lon": 13.04399,
         "name": "Ludwig Boltzmann Institute for Digital Health and Prevention"
     },
-    "01mbsxc64": {
-        "lat": 39.9075,
-        "lon": 116.39723,
+    "020r6p262": {
+        "lat": 59.32938,
+        "lon": 18.06871,
         "name": "IVL Swedish Environmental Research Institute"
     },
     "00a7vgh58": {
@@ -408,5 +378,90 @@
         "lat": 49.00937,
         "lon": 8.40444,
         "name": "Fraunhofer Institute for Chemical Technology"
+    },
+    "04d8ztx87": {
+        "lat": 46.94809,
+        "lon": 7.44744,
+        "name": "Agroscope"
+    },
+    "01mbsxc64": {
+        "lat": 39.9075,
+        "lon": 116.39723,
+        "name": "IVL Swedish Environmental Research Institute"
+    },
+    "03a64bh57": {
+        "lat": 37.49223,
+        "lon": 15.07041,
+        "name": "University of Catania"
+    },
+    "044k9ta02": {
+        "lat": 38.1166,
+        "lon": 13.3636,
+        "name": "University of Palermo"
+    },
+    "0534re684": {
+        "lat": 54.16202,
+        "lon": 10.42765,
+        "name": "Max Planck Institute for Evolutionary Biology"
+    },
+    "02ef88m96": {
+        "lat": 51.16557,
+        "lon": 4.98917,
+        "name": "Joint Research Center"
+    },
+    "043nxc105": {
+        "lat": 39.47391,
+        "lon": -0.37966,
+        "name": "Universitat de Val\u00e8ncia"
+    },
+    "0530bdk91": {
+        "lat": 38.88247,
+        "lon": 16.60086,
+        "name": "Magna Graecia University"
+    },
+    "02khqd465": {
+        "lat": 41.89193,
+        "lon": 12.51133,
+        "name": "ENEA Casaccia Research Centre"
+    },
+    "0190ak572": {
+        "lat": 40.71427,
+        "lon": -74.00597,
+        "name": "New York University"
+    },
+    "02b6gy972": {
+        "lat": 39.65417,
+        "lon": 66.95972,
+        "name": "Samarkand State University named after Sharof Rashidov"
+    },
+    "02p77k626": {
+        "lat": 41.89193,
+        "lon": 12.51133,
+        "name": "University of Rome Tor Vergata"
+    },
+    "02yxxe041": {
+        "lat": 52.22977,
+        "lon": 21.01178,
+        "name": "Instytut Nauk Geologicznych"
+    },
+    "035qedt02": {
+        "lat": 41.89193,
+        "lon": 12.51133,
+        "name": "Ministero della cultura"
+    },
+    "041zkgm14": {
+        "lat": 44.83804,
+        "lon": 11.62057,
+        "name": "University of Ferrara"
+    },
+    "04jr1s763": {
+        "lat": 43.77925,
+        "lon": 11.24626,
+        "name": "University of Florence"
+    },
+    "04xs57h96": {
+        "lat": 53.41058,
+        "lon": -2.97794,
+        "name": "University of Liverpool"
     }
 }

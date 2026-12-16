@@ -7,7 +7,7 @@ def connect_to_db(client_url, db_name, collection_name):
     print("Connecting to MongoDB...")
     client = MongoClient()  # or your Atlas connection string
     db = client["admin"]
-    collection = db["amsacta_documenti"]
+    collection = db["amsacta_documenti_20261203"]
     return collection
 
 def get_subjects_or_structures(collection, type="subjects"):
@@ -407,9 +407,16 @@ def get_funding_info(collection, param, start_year, end_year, get_all=False):
             ]
 
         results = list(collection.aggregate(pipeline))
-        df = pd.json_normalize(results).rename(columns={"_id.param": param, "_id.fundingprogramme": "fundingprogramme"})
-        df[param] = df[param].fillna("Nessuno").replace("None", "Nessuno")
-        df["fundingprogramme"] = df["fundingprogramme"].fillna("Nessuno").replace("None", "Nessuno")
+        df = pd.json_normalize(results).rename(
+            columns={"_id.param": param, "_id.fundingprogramme": "fundingprogramme"}
+        )
+
+        df[param] = df[param].fillna("Nessuno").astype(str).replace("None", "Nessuno")
+        df["fundingprogramme"] = (df["fundingprogramme"]
+                                  .fillna("Nessuno")
+                                  .astype(str)
+                                  .replace("None", "Nessuno")
+        )
 
         df.to_csv(f"{c.CACHE_DIR}/{param}_funding_info_{start_year}_{end_year}.csv", index=False, encoding="utf-8")
         return df
@@ -552,4 +559,5 @@ def get_related_id(collection):
         return df
 
 if __name__ == "__main__":
+
     collection = connect_to_db("mongodb://localhost:27017/",  "admin", "amsacta_documenti")
